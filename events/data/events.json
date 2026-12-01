@@ -3,10 +3,10 @@
  "app": "Phoenix Happenings",
  "area": "Phoenix",
  "zone": "America/Phoenix",
- "generatedAt": "2026-11-29T19:26:14Z",
+ "generatedAt": "2026-12-01T00:10:05Z",
  "since": "2026-10-16T07:58:53Z",
- "from": "2026-11-29",
- "until": "2027-02-21",
+ "from": "2026-11-30",
+ "until": "2027-02-22",
  "regions": [
   {
    "id": "PHOENIX",
@@ -111,7 +111,7 @@
   },
   {
    "name": "Desert Botanical Garden",
-   "events": 11
+   "events": 10
   },
   {
    "name": "Discover Gilbert",
@@ -136,16 +136,16 @@
  ],
  "events": [
   {
-   "id": "9279b442f3",
+   "id": "c80482c1fb",
    "series": "0cdcd4f74b",
    "title": "2026 Guide to AZ Holiday Happenings",
-   "start": "2026-11-27",
+   "start": "2026-11-28",
    "end": "2027-01-03",
-   "dates": "Nov 27–Jan 3",
+   "dates": "Nov 28–Jan 3",
    "category": "SEASONAL",
    "summary": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.",
    "description": "Your 2026 Guide to Holiday Events\n\nArizona is full of holiday cheer this time of year. Join these local events for a fun-filled holiday season!\n\nView the entire guide here: azparenting.com/2026-holiday-events/\n\nEvents are subject to change, and some sell out, so we encourage you to check event websites before planning your visit.",
-   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-11-27/",
+   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-11-28/",
    "image": "https://azparenting.com/wp-content/uploads/2025/11/AZP_Slider_5-2-1.jpg",
    "imageCredit": "Arizona Parenting",
    "sources": [
@@ -153,42 +153,11 @@
    ],
    "calendar": {
     "allDay": true,
-    "start": "2026-11-27",
+    "start": "2026-11-28",
     "end": "2027-01-04",
-    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-11-27/"
+    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-11-28/"
    },
-   "firstSeen": "2026-11-29T19:26:14Z"
-  },
-  {
-   "id": "9b4412843c",
-   "series": "99534e90cf",
-   "title": "Las Noches de las Luminarias",
-   "start": "2026-11-27",
-   "end": "2026-11-29",
-   "startMinute": 1020,
-   "endMinute": 1290,
-   "dates": "Nov 27–29",
-   "time": "5–9:30 PM",
-   "place": "Desert Botanical Garden, Phoenix",
-   "placeLines": "Desert Botanical Garden, Phoenix\n1201 N. Galvin Parkway, Phoenix, AZ, 85008",
-   "region": "PHOENIX",
-   "category": "SEASONAL",
-   "summary": "Experience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…",
-   "description": "Experience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias, radiant light displays, expanded live entertainment and performances and festive moments around every Garden corner.",
-   "url": "https://dbg.org/events/las-noches-de-las-luminarias/2026-11-27/",
-   "image": "https://dbg.org/wp-content/uploads/2026/08/Lumi-1.jpg",
-   "imageCredit": "Desert Botanical Garden",
-   "sources": [
-    "Desert Botanical Garden"
-   ],
-   "map": "Desert Botanical Garden, 1201 N. Galvin Parkway, Phoenix, AZ, 85008",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-27",
-    "end": "2026-11-30",
-    "notes": "Hours: 5–9:30 PM\n\nExperience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…\n\nhttps://dbg.org/events/las-noches-de-las-luminarias/2026-11-27/"
-   },
-   "firstSeen": "2026-10-23T15:47:42Z"
+   "firstSeen": "2026-12-01T00:10:05Z"
   },
   {
    "id": "51203d96fd",
