@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Phoenix Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e5974e3234-phoenix-happenings@nichkt.github.io
+DTSTAMP:20261202T090900Z
+SEQUENCE:0
+DTSTART:20261212T163000Z
+DTEND:20261213T000000Z
+SUMMARY:Happy Trails: Still in the Saddle
+LOCATION:Western Spirit: Scottsdale’s Museum of the West\, 3830 N. Marsha
+ ll Way\, Scottsdale\, AZ
+DESCRIPTION:Join for an all-day celebration of the films\, stars and storie
+ s that shaped generations of audiences’ understanding of the American We
+ st.\n\nhttps://azparenting.com/event/happy-trails-still-in-the-saddle/
+URL:https://azparenting.com/event/happy-trails-still-in-the-saddle/
+END:VEVENT
+END:VCALENDAR

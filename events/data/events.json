@@ -3,10 +3,10 @@
  "app": "Phoenix Happenings",
  "area": "Phoenix",
  "zone": "America/Phoenix",
- "generatedAt": "2026-12-01T00:10:05Z",
+ "generatedAt": "2026-12-02T09:09:00Z",
  "since": "2026-10-16T07:58:53Z",
- "from": "2026-11-30",
- "until": "2027-02-22",
+ "from": "2026-12-02",
+ "until": "2027-02-24",
  "regions": [
   {
    "id": "PHOENIX",
@@ -87,7 +87,7 @@
  "sources": [
   {
    "name": "Arizona Parenting",
-   "events": 10
+   "events": 24
   },
   {
    "name": "azmatsuri.org",
@@ -115,7 +115,7 @@
   },
   {
    "name": "Discover Gilbert",
-   "events": 7
+   "events": 6
   },
   {
    "name": "Musical Instrument Museum",
@@ -136,16 +136,16 @@
  ],
  "events": [
   {
-   "id": "c80482c1fb",
+   "id": "aeac0e374a",
    "series": "0cdcd4f74b",
    "title": "2026 Guide to AZ Holiday Happenings",
-   "start": "2026-11-28",
+   "start": "2026-11-30",
    "end": "2027-01-03",
-   "dates": "Nov 28–Jan 3",
+   "dates": "Nov 30–Jan 3",
    "category": "SEASONAL",
    "summary": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.",
    "description": "Your 2026 Guide to Holiday Events\n\nArizona is full of holiday cheer this time of year. Join these local events for a fun-filled holiday season!\n\nView the entire guide here: azparenting.com/2026-holiday-events/\n\nEvents are subject to change, and some sell out, so we encourage you to check event websites before planning your visit.",
-   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-11-28/",
+   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-11-30/",
    "image": "https://azparenting.com/wp-content/uploads/2025/11/AZP_Slider_5-2-1.jpg",
    "imageCredit": "Arizona Parenting",
    "sources": [
@@ -153,43 +153,11 @@
    ],
    "calendar": {
     "allDay": true,
-    "start": "2026-11-28",
+    "start": "2026-11-30",
     "end": "2027-01-04",
-    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-11-28/"
+    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-11-30/"
    },
-   "firstSeen": "2026-12-01T00:10:05Z"
-  },
-  {
-   "id": "51203d96fd",
-   "series": "48f3d50d43",
-   "title": "Water Tower Holiday Lighting",
-   "start": "2026-11-30",
-   "end": "2026-11-30",
-   "startMinute": 1080,
-   "endMinute": 1230,
-   "dates": "Mon, Nov 30",
-   "time": "6–8:30 PM",
-   "place": "Water Tower Plaza",
-   "placeLines": "Water Tower Plaza",
-   "region": "EAST_VALLEY",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Enjoy an evening in Gilbert's Heritage District filled with twinkling lights, festive cheer, and fun activities for the kids and the adults.",
-   "url": "https://www.discovergilbert.com/events/water-tower-holiday-lighting/",
-   "image": "https://www.discovergilbert.com/wp-content/uploads/2024/05/tower.jpeg",
-   "imageCredit": "Discover Gilbert",
-   "sources": [
-    "Discover Gilbert"
-   ],
-   "map": "Water Tower Plaza, AZ",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-01T01:00:00Z",
-    "end": "2026-12-01T03:30:00Z",
-    "notes": "Enjoy an evening in Gilbert's Heritage District filled with twinkling lights, festive cheer, and fun activities for the kids and the adults.\n\nhttps://www.discovergilbert.com/events/water-tower-holiday-lighting/"
-   },
-   "firstSeen": "2026-11-08T17:08:13Z"
+   "firstSeen": "2026-12-02T09:09:00Z"
   },
   {
    "id": "79661e29c8",
@@ -251,6 +219,36 @@
     "notes": "Agritopia Farm Night connects urban dwellers with our Certified Organic produce, offering a beautiful space where people can learn, share, and build community…\n\nhttps://www.discovergilbert.com/events/farm-night/"
    },
    "firstSeen": "2026-10-16T07:58:53Z"
+  },
+  {
+   "id": "45682cb5e1",
+   "series": "6bc8f53277",
+   "title": "The Night Before Christmas",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "dates": "Dec 3–6",
+   "place": "The Great Arizona Puppet Theater, Phoenix",
+   "placeLines": "The Great Arizona Puppet Theater, Phoenix\n302 W. Latham St., Phoenix, AZ",
+   "region": "PHOENIX",
+   "category": "SEASONAL",
+   "cost": "$10.00 – $15.00",
+   "free": false,
+   "summary": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.",
+   "description": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nRecommended for ages 3 and up.\n\nTickets must be purchased in advance: reserve here or call 602-262-2050 x 0.",
+   "url": "https://azparenting.com/event/the-night-before-christmas-2/2026-12-03/",
+   "image": "https://azparenting.com/wp-content/uploads/2026/12/thenightbefore.jpg",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "The Great Arizona Puppet Theater, 302 W. Latham St., Phoenix, AZ",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-03",
+    "end": "2026-12-07",
+    "notes": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nhttps://azparenting.com/event/the-night-before-christmas-2/2026-12-03/"
+   },
+   "firstSeen": "2026-12-02T09:09:00Z"
   },
   {
    "id": "a152bcae41",
@@ -537,6 +535,8 @@
    "placeLines": "101 Easy St, Carefree, AZ 85377, USA",
    "region": "NORTH",
    "category": "SEASONAL",
+   "summary": "For a decade, Chanukah in Carefree has brought neighbors, friends and families together beneath the desert sky to celebrate holiday traditions and community…",
+   "description": "For a decade, Chanukah in Carefree has brought neighbors, friends and families together beneath the desert sky to celebrate holiday traditions and community spirit. This year, the wonderful celebration returns to the Sanderson Lincoln Pavilion December 4–11 at 5:30 p.m. each evening for its 10th anniversary!\n\nEnjoy eight evenings of Chanukiah lightings, live music, traditional holiday treats, family-friendly activities and special anniversary festivities, with each night offering a unique experience hosted by local organizations and congregations.\n\nThis year's celebration also supports the Phoenix Holocaust Association, the 2026 Spirit in Giving recipient. On Thursday, Dec. 10, Holocaust survivor Dr. Mark Olsky, recently featured on 60 Minutes, will share his remarkable story. All proceeds from the silent auction and seventh-night raffles will benefit the organization's efforts in remembrance and education.\n\nEight Nights of Celebration:\n\n• Friday, Dec. 4: Rocking Chanukah Shabbat & 10th Anniversary Celebration\n\n• Saturday, Dec. 5: Chanukah Havdalah\n\n• Sunday, Dec. 6: Kids Light Up the Night\n\n• Monday, Dec. 7: Community Night & 10th Anniversary Celebration\n\n• Tuesday, Dec. 8: Community Family Night\n\n• Wednesday, Dec. 9: Family Chanukah Celebration\n\n• Thursday, Dec. 10: Phoenix Holocaust Association Presents Dr. Mark Olsky & Silent Auction\n\n• Friday, Dec. 11: Chanukah Shabbat & Final Night Celebration\n\nEveryone is welcome to experience the music, traditions and meaningful…",
    "url": "https://www.carefree.org/events",
    "sources": [
     "Town of Carefree"
@@ -546,9 +546,11 @@
     "allDay": true,
     "start": "2026-12-04",
     "end": "2026-12-12",
-    "notes": "Hours: 5:30 PM\n\nhttps://www.carefree.org/events"
+    "notes": "Hours: 5:30 PM\n\nFor a decade, Chanukah in Carefree has brought neighbors, friends and families together beneath the desert sky to celebrate holiday traditions and community…\n\nhttps://www.carefree.org/events"
    },
-   "firstSeen": "2026-10-16T07:58:53Z"
+   "firstSeen": "2026-10-16T07:58:53Z",
+   "revision": 1,
+   "changed": "2026-12-02T09:09:00Z"
   },
   {
    "id": "a8678ff71b",
@@ -646,6 +648,39 @@
    "firstSeen": "2026-11-22T18:35:05Z",
    "revision": 2,
    "changed": "2026-11-24T21:23:01Z"
+  },
+  {
+   "id": "c430f5da7d",
+   "series": "0f55e058a0",
+   "title": "Festival of Tales",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "startMinute": 540,
+   "endMinute": 780,
+   "dates": "Sat, Dec 5",
+   "time": "9 AM–1 PM",
+   "place": "Paradise Valley Community College, Union Hills Campus, Phoenix",
+   "placeLines": "Paradise Valley Community College, Union Hills Campus, Phoenix\n18401 N 32nd St, Phoenix, 85032",
+   "region": "PHOENIX",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "Join this free community literacy event includes live storytelling, theater and dance performances, small-group fairytale readings, a story-and-coding session,…",
+   "description": "Join this free community literacy event includes live storytelling, theater and dance performances, small-group fairytale readings, a story-and-coding session, a library Storytime with music and movement, and a sensory-friendly play space for children 5 and younger. Families can also enjoy arts and crafts, games, face painting, vendors, demonstrations, live music and food trucks. Every child goes home with free books.",
+   "url": "https://azparenting.com/event/festival-of-tales-2/",
+   "image": "https://azparenting.com/wp-content/uploads/2026/12/playfest.jpg",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "Paradise Valley Community College, Union Hills Campus, 18401 N 32nd St, Phoenix, 85032",
+   "calendar": {
+    "allDay": false,
+    "start": "2026-12-05T16:00:00Z",
+    "end": "2026-12-05T20:00:00Z",
+    "notes": "Join this free community literacy event includes live storytelling, theater and dance performances, small-group fairytale readings, a story-and-coding session,…\n\nhttps://azparenting.com/event/festival-of-tales-2/"
+   },
+   "firstSeen": "2026-12-02T09:09:00Z"
   },
   {
    "id": "a9badf538f",
@@ -906,6 +941,36 @@
    "firstSeen": "2026-11-25T20:32:03Z"
   },
   {
+   "id": "900d722b1a",
+   "series": "6bc8f53277",
+   "title": "The Night Before Christmas",
+   "start": "2026-12-10",
+   "end": "2026-12-13",
+   "dates": "Dec 10–13",
+   "place": "The Great Arizona Puppet Theater, Phoenix",
+   "placeLines": "The Great Arizona Puppet Theater, Phoenix\n302 W. Latham St., Phoenix, AZ",
+   "region": "PHOENIX",
+   "category": "SEASONAL",
+   "cost": "$10.00 – $15.00",
+   "free": false,
+   "summary": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.",
+   "description": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nRecommended for ages 3 and up.\n\nTickets must be purchased in advance: reserve here or call 602-262-2050 x 0.",
+   "url": "https://azparenting.com/event/the-night-before-christmas-2/2026-12-10/",
+   "image": "https://azparenting.com/wp-content/uploads/2026/12/thenightbefore.jpg",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "The Great Arizona Puppet Theater, 302 W. Latham St., Phoenix, AZ",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-10",
+    "end": "2026-12-14",
+    "notes": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nhttps://azparenting.com/event/the-night-before-christmas-2/2026-12-10/"
+   },
+   "firstSeen": "2026-12-02T09:09:00Z"
+  },
+  {
    "id": "f1e843cd7a",
    "series": "2b89e34a34",
    "title": "Carefree Friday Farmers Market",
@@ -1119,6 +1184,39 @@
    "firstSeen": "2026-11-17T19:55:56Z"
   },
   {
+   "id": "e5974e3234",
+   "series": "acf5b82280",
+   "title": "Happy Trails: Still in the Saddle",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "startMinute": 570,
+   "endMinute": 1020,
+   "dates": "Sat, Dec 12",
+   "time": "9:30 AM–5 PM",
+   "place": "Western Spirit: Scottsdale’s Museum of the West",
+   "placeLines": "Western Spirit: Scottsdale’s Museum of the West\n3830 N. Marshall Way, Scottsdale, AZ",
+   "region": "NORTH",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "Join for an all-day celebration of the films, stars and stories that shaped generations of audiences’ understanding of the American West.",
+   "description": "Join for an all-day celebration of the films, stars and stories that shaped generations of audiences’ understanding of the American West. See original screen-worn John Wayne costumes, iconic movie posters drawn from the world’s largest collection of Western film posters, and extraordinary pieces of Hollywood history before the exhibition rides off into the sunset.\n\n• Curator-led tours at 11 am, 1 pm, 3 pm\n• Western films on the big screen\n• Complimentary popcorn, candy and refreshments\n• Kids’ activities\n• FREE admission for guests in Western movie costumes",
+   "url": "https://azparenting.com/event/happy-trails-still-in-the-saddle/",
+   "image": "https://azparenting.com/wp-content/uploads/2026/12/happytrails.jpg",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "Western Spirit: Scottsdale’s Museum of the West, 3830 N. Marshall Way, Scottsdale, AZ",
+   "calendar": {
+    "allDay": false,
+    "start": "2026-12-12T16:30:00Z",
+    "end": "2026-12-13T00:00:00Z",
+    "notes": "Join for an all-day celebration of the films, stars and stories that shaped generations of audiences’ understanding of the American West.\n\nhttps://azparenting.com/event/happy-trails-still-in-the-saddle/"
+   },
+   "firstSeen": "2026-12-02T09:09:00Z"
+  },
+  {
    "id": "c0decb77a3",
    "series": "27533d7eb2",
    "title": "Hannukah Candles",
@@ -1297,6 +1395,36 @@
     "notes": "Hours: 5–9:30 PM\n\nExperience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…\n\nhttps://dbg.org/events/las-noches-de-las-luminarias/2026-12-16/"
    },
    "firstSeen": "2026-10-23T15:47:42Z"
+  },
+  {
+   "id": "8ab1051f5c",
+   "series": "6bc8f53277",
+   "title": "The Night Before Christmas",
+   "start": "2026-12-17",
+   "end": "2026-12-20",
+   "dates": "Dec 17–20",
+   "place": "The Great Arizona Puppet Theater, Phoenix",
+   "placeLines": "The Great Arizona Puppet Theater, Phoenix\n302 W. Latham St., Phoenix, AZ",
+   "region": "PHOENIX",
+   "category": "SEASONAL",
+   "cost": "$10.00 – $15.00",
+   "free": false,
+   "summary": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.",
+   "description": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nRecommended for ages 3 and up.\n\nTickets must be purchased in advance: reserve here or call 602-262-2050 x 0.",
+   "url": "https://azparenting.com/event/the-night-before-christmas-2/2026-12-17/",
+   "image": "https://azparenting.com/wp-content/uploads/2026/12/thenightbefore.jpg",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "The Great Arizona Puppet Theater, 302 W. Latham St., Phoenix, AZ",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-17",
+    "end": "2026-12-21",
+    "notes": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nhttps://azparenting.com/event/the-night-before-christmas-2/2026-12-17/"
+   },
+   "firstSeen": "2026-12-02T09:09:00Z"
   },
   {
    "id": "357b0ce552",
@@ -1538,6 +1666,36 @@
    "firstSeen": "2026-10-16T07:58:53Z"
   },
   {
+   "id": "b780849f78",
+   "series": "6bc8f53277",
+   "title": "The Night Before Christmas",
+   "start": "2026-12-26",
+   "end": "2026-12-27",
+   "dates": "Dec 26–27",
+   "place": "The Great Arizona Puppet Theater, Phoenix",
+   "placeLines": "The Great Arizona Puppet Theater, Phoenix\n302 W. Latham St., Phoenix, AZ",
+   "region": "PHOENIX",
+   "category": "SEASONAL",
+   "cost": "$10.00 – $15.00",
+   "free": false,
+   "summary": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.",
+   "description": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nRecommended for ages 3 and up.\n\nTickets must be purchased in advance: reserve here or call 602-262-2050 x 0.",
+   "url": "https://azparenting.com/event/the-night-before-christmas-2/2026-12-26/1/",
+   "image": "https://azparenting.com/wp-content/uploads/2026/12/thenightbefore.jpg",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "The Great Arizona Puppet Theater, 302 W. Latham St., Phoenix, AZ",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-26",
+    "end": "2026-12-28",
+    "notes": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nhttps://azparenting.com/event/the-night-before-christmas-2/2026-12-26/1/"
+   },
+   "firstSeen": "2026-12-02T09:09:00Z"
+  },
+  {
    "id": "9da882f2aa",
    "series": "17657eb51f",
    "title": "Kwanzaa Colors",
@@ -1632,6 +1790,38 @@
    "changed": "2026-11-05T00:00:26Z"
   },
   {
+   "id": "c3f4847dba",
+   "series": "6bc8f53277",
+   "title": "The Night Before Christmas",
+   "start": "2026-12-31",
+   "end": "2027-01-02",
+   "startMinute": 600,
+   "dates": "Dec 31–Jan 2",
+   "time": "10 AM",
+   "place": "The Great Arizona Puppet Theater, Phoenix",
+   "placeLines": "The Great Arizona Puppet Theater, Phoenix\n302 W. Latham St., Phoenix, AZ",
+   "region": "PHOENIX",
+   "category": "SEASONAL",
+   "cost": "$10.00 – $15.00",
+   "free": false,
+   "summary": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.",
+   "description": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nRecommended for ages 3 and up.\n\nTickets must be purchased in advance: reserve here or call 602-262-2050 x 0.",
+   "url": "https://azparenting.com/event/the-night-before-christmas-2/2026-12-31/",
+   "image": "https://azparenting.com/wp-content/uploads/2026/12/thenightbefore.jpg",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "The Great Arizona Puppet Theater, 302 W. Latham St., Phoenix, AZ",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-31",
+    "end": "2027-01-03",
+    "notes": "Hours: 10 AM\n\nA joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nhttps://azparenting.com/event/the-night-before-christmas-2/2026-12-31/"
+   },
+   "firstSeen": "2026-12-02T09:09:00Z"
+  },
+  {
    "id": "174c3a494a",
    "series": "2b89e34a34",
    "title": "Carefree Friday Farmers Market",
@@ -1694,6 +1884,38 @@
    "changed": "2026-11-26T20:17:42Z"
   },
   {
+   "id": "77e25d7a94",
+   "series": "6bc8f53277",
+   "title": "The Night Before Christmas",
+   "start": "2027-01-07",
+   "end": "2027-01-09",
+   "startMinute": 600,
+   "dates": "Jan 7–9",
+   "time": "10 AM",
+   "place": "The Great Arizona Puppet Theater, Phoenix",
+   "placeLines": "The Great Arizona Puppet Theater, Phoenix\n302 W. Latham St., Phoenix, AZ",
+   "region": "PHOENIX",
+   "category": "SEASONAL",
+   "cost": "$10.00 – $15.00",
+   "free": false,
+   "summary": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.",
+   "description": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nRecommended for ages 3 and up.\n\nTickets must be purchased in advance: reserve here or call 602-262-2050 x 0.",
+   "url": "https://azparenting.com/event/the-night-before-christmas-2/2027-01-07/",
+   "image": "https://azparenting.com/wp-content/uploads/2026/12/thenightbefore.jpg",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "The Great Arizona Puppet Theater, 302 W. Latham St., Phoenix, AZ",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-01-07",
+    "end": "2027-01-10",
+    "notes": "Hours: 10 AM\n\nA joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nhttps://azparenting.com/event/the-night-before-christmas-2/2027-01-07/"
+   },
+   "firstSeen": "2026-12-02T09:09:00Z"
+  },
+  {
    "id": "9f07d37a4d",
    "series": "2b89e34a34",
    "title": "Carefree Friday Farmers Market",
@@ -1752,6 +1974,38 @@
    "firstSeen": "2026-10-17T14:17:13Z",
    "revision": 2,
    "changed": "2026-11-26T20:17:42Z"
+  },
+  {
+   "id": "865648b8d2",
+   "series": "6bc8f53277",
+   "title": "The Night Before Christmas",
+   "start": "2027-01-14",
+   "end": "2027-01-16",
+   "startMinute": 600,
+   "dates": "Jan 14–16",
+   "time": "10 AM",
+   "place": "The Great Arizona Puppet Theater, Phoenix",
+   "placeLines": "The Great Arizona Puppet Theater, Phoenix\n302 W. Latham St., Phoenix, AZ",
+   "region": "PHOENIX",
+   "category": "SEASONAL",
+   "cost": "$10.00 – $15.00",
+   "free": false,
+   "summary": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.",
+   "description": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nRecommended for ages 3 and up.\n\nTickets must be purchased in advance: reserve here or call 602-262-2050 x 0.",
+   "url": "https://azparenting.com/event/the-night-before-christmas-2/2027-01-14/",
+   "image": "https://azparenting.com/wp-content/uploads/2026/12/thenightbefore.jpg",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "The Great Arizona Puppet Theater, 302 W. Latham St., Phoenix, AZ",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-01-14",
+    "end": "2027-01-17",
+    "notes": "Hours: 10 AM\n\nA joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nhttps://azparenting.com/event/the-night-before-christmas-2/2027-01-14/"
+   },
+   "firstSeen": "2026-12-02T09:09:00Z"
   },
   {
    "id": "35108686b8",
@@ -1877,6 +2131,38 @@
    "firstSeen": "2026-10-31T16:12:14Z"
   },
   {
+   "id": "0a3207c1bc",
+   "series": "6bc8f53277",
+   "title": "The Night Before Christmas",
+   "start": "2027-01-21",
+   "end": "2027-01-23",
+   "startMinute": 600,
+   "dates": "Jan 21–23",
+   "time": "10 AM",
+   "place": "The Great Arizona Puppet Theater, Phoenix",
+   "placeLines": "The Great Arizona Puppet Theater, Phoenix\n302 W. Latham St., Phoenix, AZ",
+   "region": "PHOENIX",
+   "category": "SEASONAL",
+   "cost": "$10.00 – $15.00",
+   "free": false,
+   "summary": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.",
+   "description": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nRecommended for ages 3 and up.\n\nTickets must be purchased in advance: reserve here or call 602-262-2050 x 0.",
+   "url": "https://azparenting.com/event/the-night-before-christmas-2/2027-01-21/",
+   "image": "https://azparenting.com/wp-content/uploads/2026/12/thenightbefore.jpg",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "The Great Arizona Puppet Theater, 302 W. Latham St., Phoenix, AZ",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-01-21",
+    "end": "2027-01-24",
+    "notes": "Hours: 10 AM\n\nA joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nhttps://azparenting.com/event/the-night-before-christmas-2/2027-01-21/"
+   },
+   "firstSeen": "2026-12-02T09:09:00Z"
+  },
+  {
    "id": "d3dece21c1",
    "series": "2b89e34a34",
    "title": "Carefree Friday Farmers Market",
@@ -1934,6 +2220,38 @@
     "notes": "Hours: 10 AM–10 PM\n\nWe’re introducing six weekends of vibrant live music from day into night, festive food and drinks, hands-on adventures and breathtaking desert beauty.\n\nhttps://dbg.org/events/desert-sol-festival/2027-01-22/"
    },
    "firstSeen": "2026-11-16T21:06:59Z"
+  },
+  {
+   "id": "f526e8e4c0",
+   "series": "6bc8f53277",
+   "title": "The Night Before Christmas",
+   "start": "2027-01-28",
+   "end": "2027-01-30",
+   "startMinute": 600,
+   "dates": "Jan 28–30",
+   "time": "10 AM",
+   "place": "The Great Arizona Puppet Theater, Phoenix",
+   "placeLines": "The Great Arizona Puppet Theater, Phoenix\n302 W. Latham St., Phoenix, AZ",
+   "region": "PHOENIX",
+   "category": "SEASONAL",
+   "cost": "$10.00 – $15.00",
+   "free": false,
+   "summary": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.",
+   "description": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nRecommended for ages 3 and up.\n\nTickets must be purchased in advance: reserve here or call 602-262-2050 x 0.",
+   "url": "https://azparenting.com/event/the-night-before-christmas-2/2027-01-28/",
+   "image": "https://azparenting.com/wp-content/uploads/2026/12/thenightbefore.jpg",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "The Great Arizona Puppet Theater, 302 W. Latham St., Phoenix, AZ",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-01-28",
+    "end": "2027-01-31",
+    "notes": "Hours: 10 AM\n\nA joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nhttps://azparenting.com/event/the-night-before-christmas-2/2027-01-28/"
+   },
+   "firstSeen": "2026-12-02T09:09:00Z"
   },
   {
    "id": "084bf79115",
@@ -2028,6 +2346,38 @@
    "changed": "2026-11-08T17:08:13Z"
   },
   {
+   "id": "5e915ff42f",
+   "series": "6bc8f53277",
+   "title": "The Night Before Christmas",
+   "start": "2027-02-04",
+   "end": "2027-02-06",
+   "startMinute": 600,
+   "dates": "Feb 4–6",
+   "time": "10 AM",
+   "place": "The Great Arizona Puppet Theater, Phoenix",
+   "placeLines": "The Great Arizona Puppet Theater, Phoenix\n302 W. Latham St., Phoenix, AZ",
+   "region": "PHOENIX",
+   "category": "SEASONAL",
+   "cost": "$10.00 – $15.00",
+   "free": false,
+   "summary": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.",
+   "description": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nRecommended for ages 3 and up.\n\nTickets must be purchased in advance: reserve here or call 602-262-2050 x 0.",
+   "url": "https://azparenting.com/event/the-night-before-christmas-2/2027-02-04/",
+   "image": "https://azparenting.com/wp-content/uploads/2026/12/thenightbefore.jpg",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "The Great Arizona Puppet Theater, 302 W. Latham St., Phoenix, AZ",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-02-04",
+    "end": "2027-02-07",
+    "notes": "Hours: 10 AM\n\nA joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nhttps://azparenting.com/event/the-night-before-christmas-2/2027-02-04/"
+   },
+   "firstSeen": "2026-12-02T09:09:00Z"
+  },
+  {
    "id": "f95f074e40",
    "series": "2b89e34a34",
    "title": "Carefree Friday Farmers Market",
@@ -2116,6 +2466,38 @@
    "firstSeen": "2026-11-14T17:13:13Z",
    "revision": 2,
    "changed": "2026-11-26T20:17:42Z"
+  },
+  {
+   "id": "98a632b1cc",
+   "series": "6bc8f53277",
+   "title": "The Night Before Christmas",
+   "start": "2027-02-11",
+   "end": "2027-02-13",
+   "startMinute": 600,
+   "dates": "Feb 11–13",
+   "time": "10 AM",
+   "place": "The Great Arizona Puppet Theater, Phoenix",
+   "placeLines": "The Great Arizona Puppet Theater, Phoenix\n302 W. Latham St., Phoenix, AZ",
+   "region": "PHOENIX",
+   "category": "SEASONAL",
+   "cost": "$10.00 – $15.00",
+   "free": false,
+   "summary": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.",
+   "description": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nRecommended for ages 3 and up.\n\nTickets must be purchased in advance: reserve here or call 602-262-2050 x 0.",
+   "url": "https://azparenting.com/event/the-night-before-christmas-2/2027-02-11/",
+   "image": "https://azparenting.com/wp-content/uploads/2026/12/thenightbefore.jpg",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "The Great Arizona Puppet Theater, 302 W. Latham St., Phoenix, AZ",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-02-11",
+    "end": "2027-02-14",
+    "notes": "Hours: 10 AM\n\nA joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nhttps://azparenting.com/event/the-night-before-christmas-2/2027-02-11/"
+   },
+   "firstSeen": "2026-12-02T09:09:00Z"
   },
   {
    "id": "7b4531f4c2",
@@ -2210,6 +2592,38 @@
    "firstSeen": "2026-11-21T18:05:29Z",
    "revision": 2,
    "changed": "2026-11-23T22:45:26Z"
+  },
+  {
+   "id": "3ad298a69b",
+   "series": "6bc8f53277",
+   "title": "The Night Before Christmas",
+   "start": "2027-02-18",
+   "end": "2027-02-20",
+   "startMinute": 600,
+   "dates": "Feb 18–20",
+   "time": "10 AM",
+   "place": "The Great Arizona Puppet Theater, Phoenix",
+   "placeLines": "The Great Arizona Puppet Theater, Phoenix\n302 W. Latham St., Phoenix, AZ",
+   "region": "PHOENIX",
+   "category": "SEASONAL",
+   "cost": "$10.00 – $15.00",
+   "free": false,
+   "summary": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.",
+   "description": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nRecommended for ages 3 and up.\n\nTickets must be purchased in advance: reserve here or call 602-262-2050 x 0.",
+   "url": "https://azparenting.com/event/the-night-before-christmas-2/2027-02-18/",
+   "image": "https://azparenting.com/wp-content/uploads/2026/12/thenightbefore.jpg",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "The Great Arizona Puppet Theater, 302 W. Latham St., Phoenix, AZ",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-02-18",
+    "end": "2027-02-21",
+    "notes": "Hours: 10 AM\n\nA joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nhttps://azparenting.com/event/the-night-before-christmas-2/2027-02-18/"
+   },
+   "firstSeen": "2026-12-02T09:09:00Z"
   },
   {
    "id": "6a07ff89ca",

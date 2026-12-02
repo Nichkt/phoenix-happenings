@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Phoenix Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c430f5da7d-phoenix-happenings@nichkt.github.io
+DTSTAMP:20261202T090900Z
+SEQUENCE:0
+DTSTART:20261205T160000Z
+DTEND:20261205T200000Z
+SUMMARY:Festival of Tales
+LOCATION:Paradise Valley Community College\, Union Hills Campus\, 18401 N 3
+ 2nd St\, Phoenix\, 85032
+DESCRIPTION:Join this free community literacy event includes live storytel
+ ling\, theater and dance performances\, small-group fairytale readings\, a
+  story-and-coding session\,…\n\nhttps://azparenting.com/event/festival-o
+ f-tales-2/
+URL:https://azparenting.com/event/festival-of-tales-2/
+END:VEVENT
+END:VCALENDAR
