@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Phoenix Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6c01d47b2d-phoenix-happenings@nichkt.github.io
+DTSTAMP:20261203T133617Z
+SEQUENCE:0
+DTSTART:20270130T170000Z
+DTEND:20270130T220000Z
+SUMMARY:11th Annual Doggie Street Festival & Adopt-A-Thon Phoenix
+LOCATION:Steele Indian School Park\, 300 E. Indian School Rd.\, Phoenix\, A
+ Z
+DESCRIPTION:You are warmly invited to a fur-tastic event celebrating belove
+ d companion animals at this exciting public service bark haven.\n\nhttps:/
+ /azparenting.com/event/11th-annual-doggie-street-festival-adopt-a-thon-pho
+ enix/
+URL:https://azparenting.com/event/11th-annual-doggie-street-festival-adopt-
+ a-thon-phoenix/
+END:VEVENT
+END:VCALENDAR

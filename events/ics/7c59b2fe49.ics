@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Phoenix Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7c59b2fe49-phoenix-happenings@nichkt.github.io
+DTSTAMP:20261203T133617Z
+SEQUENCE:0
+DTSTART:20270109T170000Z
+DTEND:20270109T210000Z
+SUMMARY:Winterfest❄️
+LOCATION:Arizona Boardwalk\, 9500 E. Via de Ventura\, AZ
+DESCRIPTION:Don’t miss this winter wonderland of fun!\n\nhttps://azparent
+ ing.com/event/winterfest%e2%9d%84%ef%b8%8f-2/
+URL:https://azparenting.com/event/winterfest%e2%9d%84%ef%b8%8f-2/
+END:VEVENT
+END:VCALENDAR

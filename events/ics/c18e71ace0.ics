@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Phoenix Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c18e71ace0-phoenix-happenings@nichkt.github.io
+DTSTAMP:20261203T133617Z
+SEQUENCE:0
+DTSTART:20261212T220000Z
+DTEND:20261213T020000Z
+SUMMARY:15th Annual Ignite Hope
+LOCATION:Phoenix Children’s Hospital\, 1919 E. Thomas Rd.\, Phoenix\, AZ
+DESCRIPTION:Join for a family-friendly festival featuring food\, entertainm
+ ent\, photos with Santa\, children’s activities and games.\n\nhttps://az
+ parenting.com/event/15th-annual-ignite-hope/
+URL:https://azparenting.com/event/15th-annual-ignite-hope/
+END:VEVENT
+END:VCALENDAR

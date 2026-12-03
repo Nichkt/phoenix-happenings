@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Phoenix Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2d3ed12b69-phoenix-happenings@nichkt.github.io
+DTSTAMP:20261203T133617Z
+SEQUENCE:0
+DTSTART:20261219T180000Z
+DTEND:20261219T210000Z
+SUMMARY:Candie’s Character Carnival
+LOCATION:Arizona Boardwalk\, 9500 E. Via de Ventura\, AZ
+DESCRIPTION:Experience a day of family fun with character meet-and-greets w
+ ith your favorite holiday characters!\n\nhttps://azparenting.com/event/can
+ dies-character-carnival-3/
+URL:https://azparenting.com/event/candies-character-carnival-3/
+END:VEVENT
+END:VCALENDAR

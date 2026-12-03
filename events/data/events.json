@@ -3,10 +3,10 @@
  "app": "Phoenix Happenings",
  "area": "Phoenix",
  "zone": "America/Phoenix",
- "generatedAt": "2026-12-02T09:09:00Z",
+ "generatedAt": "2026-12-03T13:36:17Z",
  "since": "2026-10-16T07:58:53Z",
- "from": "2026-12-02",
- "until": "2027-02-24",
+ "from": "2026-12-03",
+ "until": "2027-02-25",
  "regions": [
   {
    "id": "PHOENIX",
@@ -87,7 +87,7 @@
  "sources": [
   {
    "name": "Arizona Parenting",
-   "events": 24
+   "events": 29
   },
   {
    "name": "azmatsuri.org",
@@ -115,7 +115,7 @@
   },
   {
    "name": "Discover Gilbert",
-   "events": 6
+   "events": 7
   },
   {
    "name": "Musical Instrument Museum",
@@ -136,16 +136,16 @@
  ],
  "events": [
   {
-   "id": "aeac0e374a",
+   "id": "ec717beb51",
    "series": "0cdcd4f74b",
    "title": "2026 Guide to AZ Holiday Happenings",
-   "start": "2026-11-30",
+   "start": "2026-12-01",
    "end": "2027-01-03",
-   "dates": "Nov 30–Jan 3",
+   "dates": "Dec 1–Jan 3",
    "category": "SEASONAL",
    "summary": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.",
    "description": "Your 2026 Guide to Holiday Events\n\nArizona is full of holiday cheer this time of year. Join these local events for a fun-filled holiday season!\n\nView the entire guide here: azparenting.com/2026-holiday-events/\n\nEvents are subject to change, and some sell out, so we encourage you to check event websites before planning your visit.",
-   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-11-30/",
+   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-01/",
    "image": "https://azparenting.com/wp-content/uploads/2025/11/AZP_Slider_5-2-1.jpg",
    "imageCredit": "Arizona Parenting",
    "sources": [
@@ -153,11 +153,11 @@
    ],
    "calendar": {
     "allDay": true,
-    "start": "2026-11-30",
+    "start": "2026-12-01",
     "end": "2027-01-04",
-    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-11-30/"
+    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-01/"
    },
-   "firstSeen": "2026-12-02T09:09:00Z"
+   "firstSeen": "2026-12-03T13:36:17Z"
   },
   {
    "id": "79661e29c8",
@@ -188,37 +188,6 @@
     "notes": "Hours: 9 AM–4 PM\n\nSanta will be at the Children’s Museum this coming weekend!\n\nhttps://childrensmuseumofphoenix.org/event/letters-to-santa/2026-12-01/"
    },
    "firstSeen": "2026-11-25T20:32:03Z"
-  },
-  {
-   "id": "c8c5dcb480",
-   "series": "92bf9349ef",
-   "title": "Agritopia Farm Night",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "startMinute": 1020,
-   "endMinute": 1200,
-   "dates": "Wed, Dec 2",
-   "time": "5–8 PM",
-   "place": "West side of Barnone at Agritopia",
-   "placeLines": "West side of Barnone at Agritopia",
-   "region": "EAST_VALLEY",
-   "category": "FARMERS",
-   "summary": "Agritopia Farm Night connects urban dwellers with our Certified Organic produce, offering a beautiful space where people can learn, share, and build community…",
-   "description": "Agritopia Farm Night connects urban dwellers with our Certified Organic produce, offering a beautiful space where people can learn, share, and build community through good food and local vendors. Similar to a traditional farmers market with a unique nighttime feel. Our Farm Nights take place on the 1st and 3rd Wednesdays of each month, September through May*, from 5:00 pm to 8:00 pm (*excludes the month of January).",
-   "url": "https://www.discovergilbert.com/events/farm-night/",
-   "image": "https://www.discovergilbert.com/wp-content/uploads/2024/01/2026-5-Discover-Gilbert-Heritage-District-9159-scaled.jpg",
-   "imageCredit": "Discover Gilbert",
-   "sources": [
-    "Discover Gilbert"
-   ],
-   "map": "West side of Barnone at Agritopia, AZ",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-03T00:00:00Z",
-    "end": "2026-12-03T03:00:00Z",
-    "notes": "Agritopia Farm Night connects urban dwellers with our Certified Organic produce, offering a beautiful space where people can learn, share, and build community…\n\nhttps://www.discovergilbert.com/events/farm-night/"
-   },
-   "firstSeen": "2026-10-16T07:58:53Z"
   },
   {
    "id": "45682cb5e1",
@@ -577,7 +546,8 @@
    },
    "firstSeen": "2026-10-16T07:58:53Z",
    "revision": 2,
-   "changed": "2026-11-26T20:17:42Z"
+   "changed": "2026-11-26T20:17:42Z",
+   "keptSince": "2026-12-03T13:36:17Z"
   },
   {
    "id": "aa4178b246",
@@ -681,6 +651,39 @@
     "notes": "Join this free community literacy event includes live storytelling, theater and dance performances, small-group fairytale readings, a story-and-coding session,…\n\nhttps://azparenting.com/event/festival-of-tales-2/"
    },
    "firstSeen": "2026-12-02T09:09:00Z"
+  },
+  {
+   "id": "b7a6515999",
+   "series": "a4915b66a8",
+   "title": "Gilbert Art Walk – Verde at Cooley Station",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "startMinute": 540,
+   "endMinute": 780,
+   "dates": "Sat, Dec 5",
+   "time": "9 AM–1 PM",
+   "place": "Verde at Cooley Station",
+   "placeLines": "Verde at Cooley Station",
+   "region": "EAST_VALLEY",
+   "category": "ARTS",
+   "cost": "Free",
+   "free": true,
+   "summary": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public.",
+   "description": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public. We have a large array of art mediums such as jewelry, painting, ceramic, woodworking, photography and much more!",
+   "url": "https://www.discovergilbert.com/events/gilbert-art-walk-verde-at-cooley-station/",
+   "image": "https://www.discovergilbert.com/wp-content/uploads/2024/08/Gilbert-Art-Walk.jpg",
+   "imageCredit": "Discover Gilbert",
+   "sources": [
+    "Discover Gilbert"
+   ],
+   "map": "Verde at Cooley Station, AZ",
+   "calendar": {
+    "allDay": false,
+    "start": "2026-12-05T16:00:00Z",
+    "end": "2026-12-05T20:00:00Z",
+    "notes": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public.\n\nhttps://www.discovergilbert.com/events/gilbert-art-walk-verde-at-cooley-station/"
+   },
+   "firstSeen": "2026-12-03T13:36:17Z"
   },
   {
    "id": "a9badf538f",
@@ -814,7 +817,8 @@
    },
    "firstSeen": "2026-10-16T07:58:53Z",
    "revision": 2,
-   "changed": "2026-11-26T20:17:42Z"
+   "changed": "2026-11-26T20:17:42Z",
+   "keptSince": "2026-12-03T13:36:17Z"
   },
   {
    "id": "332e9d27bb",
@@ -969,6 +973,34 @@
     "notes": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nhttps://azparenting.com/event/the-night-before-christmas-2/2026-12-10/"
    },
    "firstSeen": "2026-12-02T09:09:00Z"
+  },
+  {
+   "id": "52dd93e4c8",
+   "series": "4cb1704421",
+   "title": "2026 Holiday Market",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "startMinute": 660,
+   "dates": "Thu, Dec 10",
+   "time": "11 AM",
+   "place": "The Catalyst at the Gilbert Chamber",
+   "placeLines": "The Catalyst at the Gilbert Chamber",
+   "region": "EAST_VALLEY",
+   "category": "NIGHT_MARKET",
+   "summary": "2026 Holiday Market Brought to you by LadyPreneur100 Shop small and celebrate community Join us this holiday season to celebrate local entrepreneurs and the…",
+   "description": "2026 Holiday Market Brought to you by LadyPreneur100 Shop small and celebrate community Join us this holiday season to celebrate local entrepreneurs and the spirit of community. Discover unique gifts, connect with amazing business owners, and make your holiday shopping count. When you shop small, you support local families, help small businesses thrive, and keep…",
+   "url": "https://www.discovergilbert.com/events/2026-holiday-market/",
+   "sources": [
+    "Discover Gilbert"
+   ],
+   "map": "The Catalyst at the Gilbert Chamber, AZ",
+   "calendar": {
+    "allDay": false,
+    "start": "2026-12-10T18:00:00Z",
+    "end": "2026-12-10T19:00:00Z",
+    "notes": "2026 Holiday Market Brought to you by LadyPreneur100 Shop small and celebrate community Join us this holiday season to celebrate local entrepreneurs and the…\n\nhttps://www.discovergilbert.com/events/2026-holiday-market/"
+   },
+   "firstSeen": "2026-12-03T13:36:17Z"
   },
   {
    "id": "f1e843cd7a",
@@ -1247,6 +1279,37 @@
    "firstSeen": "2026-11-25T20:32:03Z"
   },
   {
+   "id": "c18e71ace0",
+   "series": "e904181f81",
+   "title": "15th Annual Ignite Hope",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "startMinute": 900,
+   "endMinute": 1140,
+   "dates": "Sat, Dec 12",
+   "time": "3–7 PM",
+   "place": "Phoenix Children’s Hospital, Phoenix, AZ",
+   "placeLines": "Phoenix Children’s Hospital, Phoenix, AZ\n1919 E. Thomas Rd., Phoenix, AZ",
+   "region": "PHOENIX",
+   "category": "SEASONAL",
+   "summary": "Join for a family-friendly festival featuring food, entertainment, photos with Santa, children’s activities and games.",
+   "description": "Join for a family-friendly festival featuring food, entertainment, photos with Santa, children’s activities and games. At 5:30 p.m., participants will begin a candlelight walk to Phoenix Children’s Hospital, where they will gather for festivities and a holiday tree lighting in support of children receiving care.\n\n🕯️Festival and walk starting point: North High School Courtyard, 1101 E. Thomas Road, Phoenix\n🎄Program and tree lighting: Phoenix Children’s Hospital Thomas Campus Circle Drive, 1919 E. Thomas Road, Phoenix",
+   "url": "https://azparenting.com/event/15th-annual-ignite-hope/",
+   "image": "https://azparenting.com/wp-content/uploads/2026/12/Ignite-Hope-1.png",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "Phoenix Children’s Hospital, 1919 E. Thomas Rd., Phoenix, AZ",
+   "calendar": {
+    "allDay": false,
+    "start": "2026-12-12T22:00:00Z",
+    "end": "2026-12-13T02:00:00Z",
+    "notes": "Join for a family-friendly festival featuring food, entertainment, photos with Santa, children’s activities and games.\n\nhttps://azparenting.com/event/15th-annual-ignite-hope/"
+   },
+   "firstSeen": "2026-12-03T13:36:17Z"
+  },
+  {
    "id": "55b161fc68",
    "series": "ac5805ccd2",
    "title": "Christmas Caroling & Cookie Exchange",
@@ -1302,7 +1365,8 @@
    },
    "firstSeen": "2026-10-16T07:58:53Z",
    "revision": 2,
-   "changed": "2026-11-26T20:17:42Z"
+   "changed": "2026-11-26T20:17:42Z",
+   "keptSince": "2026-12-03T13:36:17Z"
   },
   {
    "id": "3b00a08905",
@@ -1485,7 +1549,8 @@
    },
    "firstSeen": "2026-11-24T21:23:01Z",
    "revision": 1,
-   "changed": "2026-11-26T20:17:42Z"
+   "changed": "2026-11-26T20:17:42Z",
+   "keptSince": "2026-12-03T13:36:17Z"
   },
   {
    "id": "de56269497",
@@ -1545,7 +1610,40 @@
    },
    "firstSeen": "2026-11-24T21:23:01Z",
    "revision": 1,
-   "changed": "2026-11-26T20:17:42Z"
+   "changed": "2026-11-26T20:17:42Z",
+   "keptSince": "2026-12-03T13:36:17Z"
+  },
+  {
+   "id": "2d3ed12b69",
+   "series": "c0e7f42efb",
+   "title": "Candie’s Character Carnival",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "startMinute": 660,
+   "endMinute": 840,
+   "dates": "Sat, Dec 19",
+   "time": "11 AM–2 PM",
+   "place": "Arizona Boardwalk",
+   "placeLines": "Arizona Boardwalk\n9500 E. Via de Ventura, AZ",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "Experience a day of family fun with character meet-and-greets with your favorite holiday characters!",
+   "description": "Experience a day of family fun with character meet-and-greets with your favorite holiday characters! Also meet superheroes, princesses, TV friends, fairies, mermaids, stilt walkers, and many more! Plus enjoy face painting, inflatables, live stage performances, a soft play toddler area, music, games, crafts, coloring activities, and a variety of family friendly vendors offering unique and fun products.",
+   "url": "https://azparenting.com/event/candies-character-carnival-3/",
+   "image": "https://azparenting.com/wp-content/uploads/2025/11/candies.jpg",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "Arizona Boardwalk, 9500 E. Via de Ventura, AZ",
+   "calendar": {
+    "allDay": false,
+    "start": "2026-12-19T18:00:00Z",
+    "end": "2026-12-19T21:00:00Z",
+    "notes": "Experience a day of family fun with character meet-and-greets with your favorite holiday characters!\n\nhttps://azparenting.com/event/candies-character-carnival-3/"
+   },
+   "firstSeen": "2026-12-03T13:36:17Z"
   },
   {
    "id": "45bc11c267",
@@ -1881,7 +1979,8 @@
    },
    "firstSeen": "2026-10-16T07:58:53Z",
    "revision": 2,
-   "changed": "2026-11-26T20:17:42Z"
+   "changed": "2026-11-26T20:17:42Z",
+   "keptSince": "2026-12-03T13:36:17Z"
   },
   {
    "id": "77e25d7a94",
@@ -1945,6 +2044,38 @@
    "firstSeen": "2026-10-16T07:58:53Z"
   },
   {
+   "id": "7c59b2fe49",
+   "series": "e000a47f5b",
+   "title": "Winterfest❄️",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "startMinute": 600,
+   "endMinute": 840,
+   "dates": "Sat, Jan 9",
+   "time": "10 AM–2 PM",
+   "place": "Arizona Boardwalk",
+   "placeLines": "Arizona Boardwalk\n9500 E. Via de Ventura, AZ",
+   "category": "SEASONAL",
+   "cost": "Free",
+   "free": true,
+   "summary": "Don’t miss this winter wonderland of fun!",
+   "description": "Don’t miss this winter wonderland of fun! Play in a magical Snow Blizzard and take photos with the Snow Queen and friends. Enjoy an array of exciting activities, including bounce houses, face painting, interactive games and coloring contests, while music and dancing fill the air with festive spirit.",
+   "url": "https://azparenting.com/event/winterfest%e2%9d%84%ef%b8%8f-2/",
+   "image": "https://azparenting.com/wp-content/uploads/2026/12/winterfest.jpg",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "Arizona Boardwalk, 9500 E. Via de Ventura, AZ",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-09T17:00:00Z",
+    "end": "2027-01-09T21:00:00Z",
+    "notes": "Don’t miss this winter wonderland of fun!\n\nhttps://azparenting.com/event/winterfest%e2%9d%84%ef%b8%8f-2/"
+   },
+   "firstSeen": "2026-12-03T13:36:17Z"
+  },
+  {
    "id": "fd9f86e039",
    "series": "9b614831c6",
    "title": "Movie in the Park - Minions & Monsters",
@@ -1973,7 +2104,8 @@
    },
    "firstSeen": "2026-10-17T14:17:13Z",
    "revision": 2,
-   "changed": "2026-11-26T20:17:42Z"
+   "changed": "2026-11-26T20:17:42Z",
+   "keptSince": "2026-12-03T13:36:17Z"
   },
   {
    "id": "865648b8d2",
@@ -2346,6 +2478,37 @@
    "changed": "2026-11-08T17:08:13Z"
   },
   {
+   "id": "6c01d47b2d",
+   "series": "4f974c2448",
+   "title": "11th Annual Doggie Street Festival & Adopt-A-Thon Phoenix",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "startMinute": 600,
+   "endMinute": 900,
+   "dates": "Sat, Jan 30",
+   "time": "10 AM–3 PM",
+   "place": "Steele Indian School Park, Phoenix",
+   "placeLines": "Steele Indian School Park, Phoenix\n300 E. Indian School Rd., Phoenix, AZ",
+   "region": "PHOENIX",
+   "category": "COMMUNITY",
+   "summary": "You are warmly invited to a fur-tastic event celebrating beloved companion animals at this exciting public service bark haven.",
+   "description": "You are warmly invited to a fur-tastic event celebrating beloved companion animals at this exciting public service bark haven. Being brought together are paw some pet professionals, vets, trainers, sitters, groomers, walkers, a dazzling selection of critter comforts, leashes, paw covers, bandanas, chew toys, organic treats and kibble, delish festival food, tuneful music, and—of course—plenty of wagging tails and belly rubs! 🐕",
+   "url": "https://azparenting.com/event/11th-annual-doggie-street-festival-adopt-a-thon-phoenix/",
+   "image": "https://azparenting.com/wp-content/uploads/2026/12/doggie.jpg",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "Steele Indian School Park, 300 E. Indian School Rd., Phoenix, AZ",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-30T17:00:00Z",
+    "end": "2027-01-30T22:00:00Z",
+    "notes": "You are warmly invited to a fur-tastic event celebrating beloved companion animals at this exciting public service bark haven.\n\nhttps://azparenting.com/event/11th-annual-doggie-street-festival-adopt-a-thon-phoenix/"
+   },
+   "firstSeen": "2026-12-03T13:36:17Z"
+  },
+  {
    "id": "5e915ff42f",
    "series": "6bc8f53277",
    "title": "The Night Before Christmas",
@@ -2465,7 +2628,8 @@
    },
    "firstSeen": "2026-11-14T17:13:13Z",
    "revision": 2,
-   "changed": "2026-11-26T20:17:42Z"
+   "changed": "2026-11-26T20:17:42Z",
+   "keptSince": "2026-12-03T13:36:17Z"
   },
   {
    "id": "98a632b1cc",
@@ -2713,7 +2877,40 @@
     "end": "2027-02-21T03:30:00Z",
     "notes": "Bring your blanket or lawn chair and enjoy a nice evening outside watching a fun family movie!\n\nhttps://www.apachejunctionaz.gov/calendar.aspx?EID=2611"
    },
-   "firstSeen": "2026-11-28T19:00:14Z"
+   "firstSeen": "2026-11-28T19:00:14Z",
+   "keptSince": "2026-12-03T13:36:17Z"
+  },
+  {
+   "id": "0effbac6bb",
+   "series": "6bc8f53277",
+   "title": "The Night Before Christmas",
+   "start": "2027-02-25",
+   "end": "2027-02-25",
+   "startMinute": 600,
+   "dates": "Thu, Feb 25",
+   "time": "10 AM",
+   "place": "The Great Arizona Puppet Theater, Phoenix",
+   "placeLines": "The Great Arizona Puppet Theater, Phoenix\n302 W. Latham St., Phoenix, AZ",
+   "region": "PHOENIX",
+   "category": "SEASONAL",
+   "cost": "$10.00 – $15.00",
+   "free": false,
+   "summary": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.",
+   "description": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nRecommended for ages 3 and up.\n\nTickets must be purchased in advance: reserve here or call 602-262-2050 x 0.",
+   "url": "https://azparenting.com/event/the-night-before-christmas-2/2027-02-25/",
+   "image": "https://azparenting.com/wp-content/uploads/2026/12/thenightbefore.jpg",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "The Great Arizona Puppet Theater, 302 W. Latham St., Phoenix, AZ",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-02-25T17:00:00Z",
+    "end": "2027-02-25T18:00:00Z",
+    "notes": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nhttps://azparenting.com/event/the-night-before-christmas-2/2027-02-25/"
+   },
+   "firstSeen": "2026-12-03T13:36:17Z"
   },
   {
    "id": "07eb8f9228",

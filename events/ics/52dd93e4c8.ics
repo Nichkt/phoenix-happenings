@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Phoenix Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:52dd93e4c8-phoenix-happenings@nichkt.github.io
+DTSTAMP:20261203T133617Z
+SEQUENCE:0
+DTSTART:20261210T180000Z
+DTEND:20261210T190000Z
+SUMMARY:2026 Holiday Market
+LOCATION:The Catalyst at the Gilbert Chamber\, AZ
+DESCRIPTION:2026 Holiday Market Brought to you by LadyPreneur100 Shop small
+  and celebrate community Join us this holiday season to celebrate local en
+ trepreneurs and the…\n\nhttps://www.discovergilbert.com/events/2026-holi
+ day-market/
+URL:https://www.discovergilbert.com/events/2026-holiday-market/
+END:VEVENT
+END:VCALENDAR
