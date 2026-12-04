@@ -3,10 +3,10 @@
  "app": "Phoenix Happenings",
  "area": "Phoenix",
  "zone": "America/Phoenix",
- "generatedAt": "2026-12-03T13:36:17Z",
+ "generatedAt": "2026-12-04T19:48:13Z",
  "since": "2026-10-16T07:58:53Z",
- "from": "2026-12-03",
- "until": "2027-02-25",
+ "from": "2026-12-04",
+ "until": "2027-02-26",
  "regions": [
   {
    "id": "PHOENIX",
@@ -87,7 +87,7 @@
  "sources": [
   {
    "name": "Arizona Parenting",
-   "events": 29
+   "events": 31
   },
   {
    "name": "azmatsuri.org",
@@ -95,7 +95,7 @@
   },
   {
    "name": "Children's Museum of Phoenix",
-   "events": 9
+   "events": 10
   },
   {
    "name": "City of Apache Junction",
@@ -107,7 +107,7 @@
   },
   {
    "name": "City of Phoenix",
-   "events": 5
+   "events": 4
   },
   {
    "name": "Desert Botanical Garden",
@@ -127,7 +127,7 @@
   },
   {
    "name": "Town of Carefree",
-   "events": 13
+   "events": 15
   },
   {
    "name": "Willo Historic District",
@@ -136,16 +136,42 @@
  ],
  "events": [
   {
-   "id": "ec717beb51",
+   "id": "edef6584ac",
+   "series": "b26f634bcc",
+   "title": "Have a Carefree Holiday",
+   "start": "2026-12-01",
+   "end": "2026-12-25",
+   "dates": "Dec 1–25",
+   "place": "Carefree",
+   "placeLines": "Carefree, AZ, USA",
+   "region": "NORTH",
+   "category": "SEASONAL",
+   "summary": "Skip the mall, shop small and have a Carefree holiday!",
+   "description": "Skip the mall, shop small and have a Carefree holiday!\n\nExperience the charm of small-town holiday shopping in beautiful Carefree, Arizona. Spend the day strolling through our picturesque Town Center, exploring independently owned boutiques, art galleries and specialty shops, and discovering unique gifts you won’t find at the mall or online.\n\nFrom stunning jewelry and original artwork to vintage treasures, stylish clothing, festive décor and memorable experiences, there’s something special for everyone on your holiday shopping list. Make a day of it by enjoying a delicious meal, exploring the Carefree Desert Gardens and soaking up the small-town holiday atmosphere.\n\nA little extra holiday cheer! Grab a limited-edition “Have a Carefree Holiday” tote bag with a purchase at participating retail shops, while supplies last.\n\nTake a photo of your tote bag in the business you got it and tag us on social to be entered into a fun giveaway with items donated by local businesses. #CarefreeHoliday\n\nWhether you’re an Arizona local or visiting for the holidays, discover a more memorable way to shop while supporting the small businesses that make Carefree such a special destination.\n\n• Carefree Town Center, Arizona\n\n• Throughout the holiday season - Until Dec. 25\n\n• Explore holiday shopping ideas\n\nLearn more at https://visitcarefree.com/carefree-holiday",
+   "url": "https://www.carefree.org/events",
+   "sources": [
+    "Town of Carefree"
+   ],
+   "map": "Carefree, AZ, USA",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-01",
+    "end": "2026-12-26",
+    "notes": "Skip the mall, shop small and have a Carefree holiday!\n\nhttps://www.carefree.org/events"
+   },
+   "firstSeen": "2026-12-04T19:48:13Z"
+  },
+  {
+   "id": "8fc57a81de",
    "series": "0cdcd4f74b",
    "title": "2026 Guide to AZ Holiday Happenings",
-   "start": "2026-12-01",
+   "start": "2026-12-02",
    "end": "2027-01-03",
-   "dates": "Dec 1–Jan 3",
+   "dates": "Dec 2–Jan 3",
    "category": "SEASONAL",
    "summary": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.",
    "description": "Your 2026 Guide to Holiday Events\n\nArizona is full of holiday cheer this time of year. Join these local events for a fun-filled holiday season!\n\nView the entire guide here: azparenting.com/2026-holiday-events/\n\nEvents are subject to change, and some sell out, so we encourage you to check event websites before planning your visit.",
-   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-01/",
+   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-02/",
    "image": "https://azparenting.com/wp-content/uploads/2025/11/AZP_Slider_5-2-1.jpg",
    "imageCredit": "Arizona Parenting",
    "sources": [
@@ -153,21 +179,21 @@
    ],
    "calendar": {
     "allDay": true,
-    "start": "2026-12-01",
+    "start": "2026-12-02",
     "end": "2027-01-04",
-    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-01/"
+    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-02/"
    },
-   "firstSeen": "2026-12-03T13:36:17Z"
+   "firstSeen": "2026-12-04T19:48:13Z"
   },
   {
    "id": "79661e29c8",
    "series": "8413d9e197",
    "title": "Letters to Santa",
-   "start": "2026-12-01",
+   "start": "2026-12-02",
    "end": "2026-12-06",
    "startMinute": 540,
    "endMinute": 960,
-   "dates": "Dec 1–6",
+   "dates": "Dec 2–6",
    "time": "9 AM–4 PM",
    "place": "Children’s Museum of Phoenix",
    "placeLines": "Children’s Museum of Phoenix\n215 N. 7th Street, Phoenix, AZ, 85034",
@@ -176,18 +202,20 @@
    "kids": true,
    "summary": "Santa will be at the Children’s Museum this coming weekend!",
    "description": "Santa will be at the Children’s Museum this coming weekend! Write a letter or two to this jolly ‘ole elf and we’ll make sure it gets to the North Pole!\n\nPrograms generously supported by",
-   "url": "https://childrensmuseumofphoenix.org/event/letters-to-santa/2026-12-01/",
+   "url": "https://childrensmuseumofphoenix.org/event/letters-to-santa/2026-12-02/",
    "sources": [
     "Children's Museum of Phoenix"
    ],
    "map": "Children’s Museum of Phoenix, 215 N. 7th Street, Phoenix, AZ, 85034",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-01",
+    "start": "2026-12-02",
     "end": "2026-12-07",
-    "notes": "Hours: 9 AM–4 PM\n\nSanta will be at the Children’s Museum this coming weekend!\n\nhttps://childrensmuseumofphoenix.org/event/letters-to-santa/2026-12-01/"
+    "notes": "Hours: 9 AM–4 PM\n\nSanta will be at the Children’s Museum this coming weekend!\n\nhttps://childrensmuseumofphoenix.org/event/letters-to-santa/2026-12-02/"
    },
-   "firstSeen": "2026-11-25T20:32:03Z"
+   "firstSeen": "2026-11-25T20:32:03Z",
+   "revision": 1,
+   "changed": "2026-12-04T19:48:13Z"
   },
   {
    "id": "45682cb5e1",
@@ -218,33 +246,6 @@
     "notes": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nhttps://azparenting.com/event/the-night-before-christmas-2/2026-12-03/"
    },
    "firstSeen": "2026-12-02T09:09:00Z"
-  },
-  {
-   "id": "a152bcae41",
-   "series": "d40df71467",
-   "title": "Holiday Express at South Mountain Community Library",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "startMinute": 1050,
-   "endMinute": 1110,
-   "dates": "Thu, Dec 3",
-   "time": "5:30–6:30 PM",
-   "place": "South Mountain Community Library",
-   "placeLines": "South Mountain Community Library",
-   "region": "PHOENIX",
-   "category": "SEASONAL",
-   "url": "https://www.phoenix.gov/calendar/phoenix-public-library/holiday-express-at-south-mountain-community-library.html",
-   "sources": [
-    "City of Phoenix"
-   ],
-   "map": "South Mountain Community Library, AZ",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-04T00:30:00Z",
-    "end": "2026-12-04T01:30:00Z",
-    "notes": "https://www.phoenix.gov/calendar/phoenix-public-library/holiday-express-at-south-mountain-community-library.html"
-   },
-   "firstSeen": "2026-11-25T20:32:03Z"
   },
   {
    "id": "b5367f5f9c",
@@ -449,8 +450,11 @@
    "summary": "The Museum is open from 5pm-9pm free of charge, on the first Friday of each month.",
    "description": "The Museum is open from 5pm-9pm free of charge, on the first Friday of each month. Space is very limited, and guests will be admitted on a first-come, first-served basis. Museum admission is not guaranteed due to extremely limited capacity.\n\nFirst Free Friday Nights at the Children’s Museum of Phoenix would not be possible without the generous support of:",
    "url": "https://childrensmuseumofphoenix.org/event/open-for-free-first-friday-night/2026-12-04/",
+   "image": "https://azparenting.com/wp-content/uploads/2023/10/phxart1-scaled-e1672600414867.jpeg",
+   "imageCredit": "Arizona Parenting",
    "sources": [
-    "Children's Museum of Phoenix"
+    "Children's Museum of Phoenix",
+    "Arizona Parenting"
    ],
    "map": "Children’s Museum of Phoenix, 215 N. 7th Street, Phoenix, AZ, 85034",
    "calendar": {
@@ -546,8 +550,7 @@
    },
    "firstSeen": "2026-10-16T07:58:53Z",
    "revision": 2,
-   "changed": "2026-11-26T20:17:42Z",
-   "keptSince": "2026-12-03T13:36:17Z"
+   "changed": "2026-11-26T20:17:42Z"
   },
   {
    "id": "aa4178b246",
@@ -817,8 +820,7 @@
    },
    "firstSeen": "2026-10-16T07:58:53Z",
    "revision": 2,
-   "changed": "2026-11-26T20:17:42Z",
-   "keptSince": "2026-12-03T13:36:17Z"
+   "changed": "2026-11-26T20:17:42Z"
   },
   {
    "id": "332e9d27bb",
@@ -914,6 +916,39 @@
     "notes": "This is a one-of-a-kind, multi-layered, highly interactive family event based around a bubble theme.\n\nhttps://azparenting.com/event/bubble-fest-4/2026-12-06/"
    },
    "firstSeen": "2026-10-16T07:58:53Z"
+  },
+  {
+   "id": "2f3d544d77",
+   "series": "0b81626939",
+   "title": "Grand Chanukah Menorah Lighting",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "startMinute": 1005,
+   "endMinute": 1110,
+   "dates": "Sun, Dec 6",
+   "time": "4:45–6:30 PM",
+   "place": "Plaza at Mountainside, Phoenix",
+   "placeLines": "Plaza at Mountainside, Phoenix\n4005-2 E Chandler Blvd, Phoenix, 85048",
+   "region": "PHOENIX",
+   "category": "SEASONAL",
+   "cost": "Free",
+   "free": true,
+   "summary": "Bring your family and friends to come together and celebrate the joy and light of Chanukah!",
+   "description": "Bring your family and friends to come together and celebrate the joy and light of Chanukah! This event is FREE and open to everyone plus the first 100 to RSVP get a gift!\n\nEvent Highlights:\n\n• Giant Menorah Lighting\n• Live Graffiti Art\n• Break Boyz Performance\n• Delicious Latkes & Donuts\n• Fun Chanukah Crafts\n• Live Chanukah Music\n\nAnd More Fun for All Ages!",
+   "url": "https://azparenting.com/event/grand-chanukah-menorah-lighting/",
+   "image": "https://azparenting.com/wp-content/uploads/2026/12/Chanukah.jpg",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "Plaza at Mountainside, 4005-2 E Chandler Blvd, Phoenix, 85048",
+   "calendar": {
+    "allDay": false,
+    "start": "2026-12-06T23:45:00Z",
+    "end": "2026-12-07T01:30:00Z",
+    "notes": "Bring your family and friends to come together and celebrate the joy and light of Chanukah!\n\nhttps://azparenting.com/event/grand-chanukah-menorah-lighting/"
+   },
+   "firstSeen": "2026-12-04T19:48:13Z"
   },
   {
    "id": "73c8142489",
@@ -1365,8 +1400,7 @@
    },
    "firstSeen": "2026-10-16T07:58:53Z",
    "revision": 2,
-   "changed": "2026-11-26T20:17:42Z",
-   "keptSince": "2026-12-03T13:36:17Z"
+   "changed": "2026-11-26T20:17:42Z"
   },
   {
    "id": "3b00a08905",
@@ -1549,8 +1583,7 @@
    },
    "firstSeen": "2026-11-24T21:23:01Z",
    "revision": 1,
-   "changed": "2026-11-26T20:17:42Z",
-   "keptSince": "2026-12-03T13:36:17Z"
+   "changed": "2026-11-26T20:17:42Z"
   },
   {
    "id": "de56269497",
@@ -1610,8 +1643,7 @@
    },
    "firstSeen": "2026-11-24T21:23:01Z",
    "revision": 1,
-   "changed": "2026-11-26T20:17:42Z",
-   "keptSince": "2026-12-03T13:36:17Z"
+   "changed": "2026-11-26T20:17:42Z"
   },
   {
    "id": "2d3ed12b69",
@@ -1888,6 +1920,35 @@
    "changed": "2026-11-05T00:00:26Z"
   },
   {
+   "id": "21e046493d",
+   "series": "493e09b355",
+   "title": "Happy Noon Year Celebration!",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "startMinute": 540,
+   "endMinute": 960,
+   "dates": "Thu, Dec 31",
+   "time": "9 AM–4 PM",
+   "region": "PHOENIX",
+   "category": "COMMUNITY",
+   "kids": true,
+   "summary": "Ring in the New Year at the Museum during our joyous Happy Noon Year Celebration!",
+   "description": "Ring in the New Year at the Museum during our joyous Happy Noon Year Celebration!\n\nTWO EXCLUSIVE EVENTS TO CHOOSE FROM:\n\n9:00am-Noon or 1:00pm-4:00pm\n\nSip sparkling cider, move & groove on the dance floor, create a colorful noisemaker, and count down to our festive balloon drop!\n\nTICKETS FOR THIS SPECIAL EVENT will be $29 per non-member and $10 per Museum member. Tickets to our Happy Noon Year Celebration must be purchased online in advance. Capacity is limited.\n\nTICKETS COMING SOON!\n\nGeneral admission tickets will not be valid or accepted on December 31st due to our Happy Noon Year Celebration. If you’d like to visit the Museum on December 31st, you must purchase a Happy Noon Year Celebration special event ticket. On sale soon.",
+   "url": "https://childrensmuseumofphoenix.org/event/happy-noon-year-celebration/",
+   "image": "https://childrensmuseumofphoenix.org/wp-content/uploads/2026/12/HappyNOONyear-768x769.png",
+   "imageCredit": "Children's Museum of Phoenix",
+   "sources": [
+    "Children's Museum of Phoenix"
+   ],
+   "calendar": {
+    "allDay": false,
+    "start": "2026-12-31T16:00:00Z",
+    "end": "2026-12-31T23:00:00Z",
+    "notes": "Ring in the New Year at the Museum during our joyous Happy Noon Year Celebration!\n\nhttps://childrensmuseumofphoenix.org/event/happy-noon-year-celebration/"
+   },
+   "firstSeen": "2026-12-04T19:48:13Z"
+  },
+  {
    "id": "c3f4847dba",
    "series": "6bc8f53277",
    "title": "The Night Before Christmas",
@@ -1979,8 +2040,7 @@
    },
    "firstSeen": "2026-10-16T07:58:53Z",
    "revision": 2,
-   "changed": "2026-11-26T20:17:42Z",
-   "keptSince": "2026-12-03T13:36:17Z"
+   "changed": "2026-11-26T20:17:42Z"
   },
   {
    "id": "77e25d7a94",
@@ -2104,8 +2164,7 @@
    },
    "firstSeen": "2026-10-17T14:17:13Z",
    "revision": 2,
-   "changed": "2026-11-26T20:17:42Z",
-   "keptSince": "2026-12-03T13:36:17Z"
+   "changed": "2026-11-26T20:17:42Z"
   },
   {
    "id": "865648b8d2",
@@ -2628,8 +2687,7 @@
    },
    "firstSeen": "2026-11-14T17:13:13Z",
    "revision": 2,
-   "changed": "2026-11-26T20:17:42Z",
-   "keptSince": "2026-12-03T13:36:17Z"
+   "changed": "2026-11-26T20:17:42Z"
   },
   {
    "id": "98a632b1cc",
@@ -2877,17 +2935,16 @@
     "end": "2027-02-21T03:30:00Z",
     "notes": "Bring your blanket or lawn chair and enjoy a nice evening outside watching a fun family movie!\n\nhttps://www.apachejunctionaz.gov/calendar.aspx?EID=2611"
    },
-   "firstSeen": "2026-11-28T19:00:14Z",
-   "keptSince": "2026-12-03T13:36:17Z"
+   "firstSeen": "2026-11-28T19:00:14Z"
   },
   {
    "id": "0effbac6bb",
    "series": "6bc8f53277",
    "title": "The Night Before Christmas",
    "start": "2027-02-25",
-   "end": "2027-02-25",
+   "end": "2027-02-26",
    "startMinute": 600,
-   "dates": "Thu, Feb 25",
+   "dates": "Feb 25–26",
    "time": "10 AM",
    "place": "The Great Arizona Puppet Theater, Phoenix",
    "placeLines": "The Great Arizona Puppet Theater, Phoenix\n302 W. Latham St., Phoenix, AZ",
@@ -2905,12 +2962,43 @@
    ],
    "map": "The Great Arizona Puppet Theater, 302 W. Latham St., Phoenix, AZ",
    "calendar": {
-    "allDay": false,
-    "start": "2027-02-25T17:00:00Z",
-    "end": "2027-02-25T18:00:00Z",
-    "notes": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nhttps://azparenting.com/event/the-night-before-christmas-2/2027-02-25/"
+    "allDay": true,
+    "start": "2027-02-25",
+    "end": "2027-02-27",
+    "notes": "Hours: 10 AM\n\nA joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nhttps://azparenting.com/event/the-night-before-christmas-2/2027-02-25/"
    },
-   "firstSeen": "2026-12-03T13:36:17Z"
+   "firstSeen": "2026-12-03T13:36:17Z",
+   "revision": 1,
+   "changed": "2026-12-04T19:48:13Z"
+  },
+  {
+   "id": "8232cfdfb2",
+   "series": "2b89e34a34",
+   "title": "Carefree Friday Farmers Market",
+   "start": "2027-02-26",
+   "end": "2027-02-26",
+   "startMinute": 540,
+   "endMinute": 780,
+   "dates": "Fri, Feb 26",
+   "time": "9 AM–1 PM",
+   "place": "Carefree",
+   "placeLines": "101 Easy St, Carefree, AZ 85377, USA",
+   "region": "NORTH",
+   "category": "FARMERS",
+   "summary": "Join us every Friday from 9 a.m.",
+   "description": "Join us every Friday from 9 a.m. - 1 p.m. (October - May) in the Carefree Desert Gardens and Sanderson Lincoln Pavilion!\n\nMeet local vendors at our Carefree Town Center and explore a variety of fresh produce, delectable baked goods, handcrafted jewelry, unique home goods, and so much more.\n\nFrom your grocery essentials to several handmade accessories our Carefree Famers Market has it all!\n\nLearn More at https://www.instagram.com/carefreefarmersmarket?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw%3D%3D",
+   "url": "https://www.carefree.org/events",
+   "sources": [
+    "Town of Carefree"
+   ],
+   "map": "101 Easy St, Carefree, AZ 85377, USA",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-02-26T16:00:00Z",
+    "end": "2027-02-26T20:00:00Z",
+    "notes": "Join us every Friday from 9 a.m.\n\nhttps://www.carefree.org/events"
+   },
+   "firstSeen": "2026-12-04T19:48:13Z"
   },
   {
    "id": "07eb8f9228",

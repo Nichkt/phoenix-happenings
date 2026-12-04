@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Phoenix Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2f3d544d77-phoenix-happenings@nichkt.github.io
+DTSTAMP:20261204T194813Z
+SEQUENCE:0
+DTSTART:20261206T234500Z
+DTEND:20261207T013000Z
+SUMMARY:Grand Chanukah Menorah Lighting
+LOCATION:Plaza at Mountainside\, 4005-2 E Chandler Blvd\, Phoenix\, 85048
+DESCRIPTION:Bring your family and friends to come together and celebrate th
+ e joy and light of Chanukah!\n\nhttps://azparenting.com/event/grand-chanuk
+ ah-menorah-lighting/
+URL:https://azparenting.com/event/grand-chanukah-menorah-lighting/
+END:VEVENT
+END:VCALENDAR
