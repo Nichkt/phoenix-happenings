@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Phoenix Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4487560d66-phoenix-happenings@nichkt.github.io
+DTSTAMP:20261205T192431Z
+SEQUENCE:0
+DTSTART:20270227T170000Z
+DTEND:20270227T220000Z
+SUMMARY:Tres Rios Nature Festival
+LOCATION:Base & Meridian Wildlife Area\, 7602 Jimmie Johnson Drive\, Avonda
+ le\, 85323
+DESCRIPTION:This festival is geared towards nature lovers\, showcasing the 
+ plants\, animals\, sustainability\, and ecological relationships of local 
+ nature area.\n\nhttps://azparenting.com/event/tres-rios-nature-festival-3/
+URL:https://azparenting.com/event/tres-rios-nature-festival-3/
+END:VEVENT
+END:VCALENDAR

@@ -3,10 +3,10 @@
  "app": "Phoenix Happenings",
  "area": "Phoenix",
  "zone": "America/Phoenix",
- "generatedAt": "2026-12-04T19:48:13Z",
+ "generatedAt": "2026-12-05T19:24:31Z",
  "since": "2026-10-16T07:58:53Z",
- "from": "2026-12-04",
- "until": "2027-02-26",
+ "from": "2026-12-05",
+ "until": "2027-02-27",
  "regions": [
   {
    "id": "PHOENIX",
@@ -87,7 +87,7 @@
  "sources": [
   {
    "name": "Arizona Parenting",
-   "events": 31
+   "events": 30
   },
   {
    "name": "azmatsuri.org",
@@ -95,7 +95,7 @@
   },
   {
    "name": "Children's Museum of Phoenix",
-   "events": 10
+   "events": 8
   },
   {
    "name": "City of Apache Junction",
@@ -103,7 +103,7 @@
   },
   {
    "name": "City of Litchfield Park",
-   "events": 2
+   "events": 1
   },
   {
    "name": "City of Phoenix",
@@ -115,19 +115,19 @@
   },
   {
    "name": "Discover Gilbert",
-   "events": 7
+   "events": 6
   },
   {
    "name": "Musical Instrument Museum",
-   "events": 4
+   "events": 5
   },
   {
    "name": "Sedona Arts Center",
-   "events": 3
+   "events": 2
   },
   {
    "name": "Town of Carefree",
-   "events": 15
+   "events": 14
   },
   {
    "name": "Willo Historic District",
@@ -162,16 +162,16 @@
    "firstSeen": "2026-12-04T19:48:13Z"
   },
   {
-   "id": "8fc57a81de",
+   "id": "83cd8a0eb6",
    "series": "0cdcd4f74b",
    "title": "2026 Guide to AZ Holiday Happenings",
-   "start": "2026-12-02",
+   "start": "2026-12-03",
    "end": "2027-01-03",
-   "dates": "Dec 2–Jan 3",
+   "dates": "Dec 3–Jan 3",
    "category": "SEASONAL",
    "summary": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.",
    "description": "Your 2026 Guide to Holiday Events\n\nArizona is full of holiday cheer this time of year. Join these local events for a fun-filled holiday season!\n\nView the entire guide here: azparenting.com/2026-holiday-events/\n\nEvents are subject to change, and some sell out, so we encourage you to check event websites before planning your visit.",
-   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-02/",
+   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-03/",
    "image": "https://azparenting.com/wp-content/uploads/2025/11/AZP_Slider_5-2-1.jpg",
    "imageCredit": "Arizona Parenting",
    "sources": [
@@ -179,43 +179,11 @@
    ],
    "calendar": {
     "allDay": true,
-    "start": "2026-12-02",
+    "start": "2026-12-03",
     "end": "2027-01-04",
-    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-02/"
+    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-03/"
    },
-   "firstSeen": "2026-12-04T19:48:13Z"
-  },
-  {
-   "id": "79661e29c8",
-   "series": "8413d9e197",
-   "title": "Letters to Santa",
-   "start": "2026-12-02",
-   "end": "2026-12-06",
-   "startMinute": 540,
-   "endMinute": 960,
-   "dates": "Dec 2–6",
-   "time": "9 AM–4 PM",
-   "place": "Children’s Museum of Phoenix",
-   "placeLines": "Children’s Museum of Phoenix\n215 N. 7th Street, Phoenix, AZ, 85034",
-   "region": "PHOENIX",
-   "category": "SEASONAL",
-   "kids": true,
-   "summary": "Santa will be at the Children’s Museum this coming weekend!",
-   "description": "Santa will be at the Children’s Museum this coming weekend! Write a letter or two to this jolly ‘ole elf and we’ll make sure it gets to the North Pole!\n\nPrograms generously supported by",
-   "url": "https://childrensmuseumofphoenix.org/event/letters-to-santa/2026-12-02/",
-   "sources": [
-    "Children's Museum of Phoenix"
-   ],
-   "map": "Children’s Museum of Phoenix, 215 N. 7th Street, Phoenix, AZ, 85034",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-02",
-    "end": "2026-12-07",
-    "notes": "Hours: 9 AM–4 PM\n\nSanta will be at the Children’s Museum this coming weekend!\n\nhttps://childrensmuseumofphoenix.org/event/letters-to-santa/2026-12-02/"
-   },
-   "firstSeen": "2026-11-25T20:32:03Z",
-   "revision": 1,
-   "changed": "2026-12-04T19:48:13Z"
+   "firstSeen": "2026-12-05T19:24:31Z"
   },
   {
    "id": "45682cb5e1",
@@ -248,94 +216,36 @@
    "firstSeen": "2026-12-02T09:09:00Z"
   },
   {
-   "id": "b5367f5f9c",
-   "series": "2b89e34a34",
-   "title": "Carefree Friday Farmers Market",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
+   "id": "79661e29c8",
+   "series": "8413d9e197",
+   "title": "Letters to Santa",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
    "startMinute": 540,
-   "endMinute": 780,
-   "dates": "Fri, Dec 4",
-   "time": "9 AM–1 PM",
-   "place": "Carefree",
-   "placeLines": "101 Easy St, Carefree, AZ 85377, USA",
-   "region": "NORTH",
-   "category": "FARMERS",
-   "summary": "Join us every Friday from 9 a.m.",
-   "description": "Join us every Friday from 9 a.m. - 1 p.m. (October - May) in the Carefree Desert Gardens and Sanderson Lincoln Pavilion!\n\nMeet local vendors at our Carefree Town Center and explore a variety of fresh produce, delectable baked goods, handcrafted jewelry, unique home goods, and so much more.\n\nFrom your grocery essentials to several handmade accessories our Carefree Famers Market has it all!\n\nLearn More at https://www.instagram.com/carefreefarmersmarket?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw%3D%3D",
-   "url": "https://www.carefree.org/events",
-   "sources": [
-    "Town of Carefree"
-   ],
-   "map": "101 Easy St, Carefree, AZ 85377, USA",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-04T16:00:00Z",
-    "end": "2026-12-04T20:00:00Z",
-    "notes": "Join us every Friday from 9 a.m.\n\nhttps://www.carefree.org/events"
-   },
-   "firstSeen": "2026-10-16T07:58:53Z"
-  },
-  {
-   "id": "2eafcc5bae",
-   "series": "27533d7eb2",
-   "title": "Hannukah Candles",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "startMinute": 600,
-   "endMinute": 720,
-   "dates": "Fri, Dec 4",
-   "time": "10 AM–12 PM",
+   "endMinute": 960,
+   "dates": "Dec 3–6",
+   "time": "9 AM–4 PM",
    "place": "Children’s Museum of Phoenix",
    "placeLines": "Children’s Museum of Phoenix\n215 N. 7th Street, Phoenix, AZ, 85034",
    "region": "PHOENIX",
-   "category": "COMMUNITY",
+   "category": "SEASONAL",
    "kids": true,
-   "summary": "Hanukkah is known as the Festival of Lights.",
-   "description": "Hanukkah is known as the Festival of Lights. Stop by to learn about this eight-day celebration, discover why candles are such an important part of the holiday, and create your own paper candle to take home.\n\nPrograms generously supported by",
-   "url": "https://childrensmuseumofphoenix.org/event/hannukah-candles/",
+   "summary": "Santa will be at the Children’s Museum this coming weekend!",
+   "description": "Santa will be at the Children’s Museum this coming weekend! Write a letter or two to this jolly ‘ole elf and we’ll make sure it gets to the North Pole!\n\nPrograms generously supported by",
+   "url": "https://childrensmuseumofphoenix.org/event/letters-to-santa/2026-12-03/",
    "sources": [
     "Children's Museum of Phoenix"
    ],
    "map": "Children’s Museum of Phoenix, 215 N. 7th Street, Phoenix, AZ, 85034",
    "calendar": {
-    "allDay": false,
-    "start": "2026-12-04T17:00:00Z",
-    "end": "2026-12-04T19:00:00Z",
-    "notes": "Hanukkah is known as the Festival of Lights.\n\nhttps://childrensmuseumofphoenix.org/event/hannukah-candles/"
+    "allDay": true,
+    "start": "2026-12-03",
+    "end": "2026-12-07",
+    "notes": "Hours: 9 AM–4 PM\n\nSanta will be at the Children’s Museum this coming weekend!\n\nhttps://childrensmuseumofphoenix.org/event/letters-to-santa/2026-12-03/"
    },
-   "firstSeen": "2026-11-25T20:32:03Z"
-  },
-  {
-   "id": "bddbd62841",
-   "series": "fc66ee3b10",
-   "title": "Celebrate Sedona! December 4, 2026 / 4-6pm",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "startMinute": 960,
-   "endMinute": 1080,
-   "dates": "Fri, Dec 4",
-   "time": "4–6 PM",
-   "place": "Sedona Arts Center",
-   "placeLines": "Sedona Arts Center\n15 Art Barn Rd, Sedona, AZ, 86336",
-   "region": "FARTHER",
-   "category": "COMMUNITY",
-   "summary": "December 4 th , 2026 4PM – 6PM! Live Music: TBD SAC Ceramics Department:  Demos and Ceramics Sale Exhibition Opening:  Holiday Market Celebrate Sedona engages…",
-   "description": "December 4th, 2026 4PM – 6PM!\n\n• Live Music: TBD\n• SAC Ceramics Department: Demos and Ceramics Sale\n• Exhibition Opening: Holiday Market\n\nCelebrate Sedona engages the local community while celebrating and featuring local and regional arts, food and drink! Held in the upper parking lot of Sedona Arts Center, Celebrate Sedona is a monthly celebration of the beauty and diversity of our community’s music, food, drink, and artistry..\n\nHoliday Market\n\nDecember 4th – December 6th, 2026\n\nThis festive exhibit brings together up to 40 talented artists from across the region, each offering a unique selection of work specially curated for the holiday season. Showcasing a wide variety of mediums—including painting, ceramics, jewelry, fiber art, book arts, photography, glass, woodwork, and mixed media—this annual event is a celebration of creativity, craftsmanship, and community spirit. Whether you’re looking for a one-of-a-kind gift or a special piece to add to your own collection, the exhibit offers something for everyone, with works that range from elegant and refined to playful and whimsical. Visitors can enjoy browsing an inspiring array of locally made art while supporting regional artists and makers during this meaningful time of year. Perfect for holiday shopping or simply soaking in the season’s creative energy, the exhibit is a joyful expression of artistic talent and the beauty of giving.",
-   "url": "https://sedonaartscenter.org/event/celebrate-sedona-december-4-2026-4-6pm/",
-   "image": "https://sedonaartscenter.org/wp-content/uploads/2026/06/celebratesedona26-768x538.jpg",
-   "imageCredit": "Sedona Arts Center",
-   "sources": [
-    "Sedona Arts Center"
-   ],
-   "map": "Sedona Arts Center, 15 Art Barn Rd, Sedona, AZ, 86336",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-04T23:00:00Z",
-    "end": "2026-12-05T01:00:00Z",
-    "notes": "December 4 th , 2026 4PM – 6PM! Live Music: TBD SAC Ceramics Department:  Demos and Ceramics Sale Exhibition Opening:  Holiday Market Celebrate Sedona engages…\n\nhttps://sedonaartscenter.org/event/celebrate-sedona-december-4-2026-4-6pm/"
-   },
-   "firstSeen": "2026-10-16T07:58:53Z"
+   "firstSeen": "2026-11-25T20:32:03Z",
+   "revision": 2,
+   "changed": "2026-12-05T19:24:31Z"
   },
   {
    "id": "03c228a467",
@@ -369,37 +279,6 @@
    "firstSeen": "2026-10-16T07:58:53Z"
   },
   {
-   "id": "7a7709c3b3",
-   "series": "4140151d90",
-   "title": "Annual Holiday Tree Lighting",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "startMinute": 1020,
-   "endMinute": 1110,
-   "dates": "Fri, Dec 4",
-   "time": "5–6:30 PM",
-   "place": "Tlaquepaque, Sedona",
-   "placeLines": "Tlaquepaque, Sedona\n336 SR 179, Sedona, 86336",
-   "region": "FARTHER",
-   "category": "SEASONAL",
-   "summary": "View one of Arizona’s most enchanting destinations with a festive tree-lighting celebration!",
-   "description": "View one of Arizona’s most enchanting destinations with a festive tree-lighting celebration! Enjoy the arrival of Santa, children’s activities, complimentary hot chocolate, and local holiday entertainment. The highlight of the evening will be a magnificent 26-foot Christmas tree illuminated with thousands of twinkling lights, bringing holiday magic to life for the whole family.",
-   "url": "https://azparenting.com/event/annual-holiday-tree-lighting-2/",
-   "image": "https://azparenting.com/wp-content/uploads/2026/11/tree-lighting.jpg",
-   "imageCredit": "Arizona Parenting",
-   "sources": [
-    "Arizona Parenting"
-   ],
-   "map": "Tlaquepaque, 336 SR 179, Sedona, 86336",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-05T00:00:00Z",
-    "end": "2026-12-05T01:30:00Z",
-    "notes": "View one of Arizona’s most enchanting destinations with a festive tree-lighting celebration!\n\nhttps://azparenting.com/event/annual-holiday-tree-lighting-2/"
-   },
-   "firstSeen": "2026-11-23T22:45:26Z"
-  },
-  {
    "id": "42fe2588ff",
    "series": "99534e90cf",
    "title": "Las Noches de las Luminarias",
@@ -429,71 +308,6 @@
     "notes": "Hours: 5–9:30 PM\n\nExperience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…\n\nhttps://dbg.org/events/las-noches-de-las-luminarias/2026-12-04/"
    },
    "firstSeen": "2026-10-23T15:47:42Z"
-  },
-  {
-   "id": "ce6260e930",
-   "series": "83abcf1f76",
-   "title": "Open for FREE First Friday Night",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "startMinute": 1020,
-   "endMinute": 1260,
-   "dates": "Fri, Dec 4",
-   "time": "5–9 PM",
-   "place": "Children’s Museum of Phoenix",
-   "placeLines": "Children’s Museum of Phoenix\n215 N. 7th Street, Phoenix, AZ, 85034",
-   "region": "PHOENIX",
-   "category": "ARTS",
-   "cost": "Free",
-   "free": true,
-   "kids": true,
-   "summary": "The Museum is open from 5pm-9pm free of charge, on the first Friday of each month.",
-   "description": "The Museum is open from 5pm-9pm free of charge, on the first Friday of each month. Space is very limited, and guests will be admitted on a first-come, first-served basis. Museum admission is not guaranteed due to extremely limited capacity.\n\nFirst Free Friday Nights at the Children’s Museum of Phoenix would not be possible without the generous support of:",
-   "url": "https://childrensmuseumofphoenix.org/event/open-for-free-first-friday-night/2026-12-04/",
-   "image": "https://azparenting.com/wp-content/uploads/2023/10/phxart1-scaled-e1672600414867.jpeg",
-   "imageCredit": "Arizona Parenting",
-   "sources": [
-    "Children's Museum of Phoenix",
-    "Arizona Parenting"
-   ],
-   "map": "Children’s Museum of Phoenix, 215 N. 7th Street, Phoenix, AZ, 85034",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-05T00:00:00Z",
-    "end": "2026-12-05T04:00:00Z",
-    "notes": "The Museum is open from 5pm-9pm free of charge, on the first Friday of each month.\n\nhttps://childrensmuseumofphoenix.org/event/open-for-free-first-friday-night/2026-12-04/"
-   },
-   "firstSeen": "2026-10-16T07:58:53Z"
-  },
-  {
-   "id": "b6981ecd03",
-   "series": "157f0141de",
-   "title": "Tree Lighting Ceremony",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "startMinute": 1020,
-   "endMinute": 1200,
-   "dates": "Fri, Dec 4",
-   "time": "5–8 PM",
-   "place": "Litchfield Square Park, Litchfield Park",
-   "placeLines": "Litchfield Square Park, Litchfield Park",
-   "region": "WEST_VALLEY",
-   "category": "SEASONAL",
-   "summary": "https://www.litchfieldpark.gov/calendar.aspx?EID=2957",
-   "url": "https://www.litchfieldpark.gov/calendar.aspx?EID=2957",
-   "sources": [
-    "City of Litchfield Park"
-   ],
-   "map": "Litchfield Square Park, Litchfield Square Park 279 N La Loma Ave. Litchfield Park AZ 85340",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-05T00:00:00Z",
-    "end": "2026-12-05T03:00:00Z",
-    "notes": "https://www.litchfieldpark.gov/calendar.aspx?EID=2957\n\nhttps://www.litchfieldpark.gov/calendar.aspx?EID=2957"
-   },
-   "firstSeen": "2026-10-16T07:58:53Z",
-   "revision": 2,
-   "changed": "2026-11-26T20:17:42Z"
   },
   {
    "id": "06032bfbfd",
@@ -553,39 +367,6 @@
    "changed": "2026-11-26T20:17:42Z"
   },
   {
-   "id": "aa4178b246",
-   "series": "6fa3c0b398",
-   "title": "Gilbert Art Walk – Heritage District",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "startMinute": 480,
-   "endMinute": 780,
-   "dates": "Sat, Dec 5",
-   "time": "8 AM–1 PM",
-   "place": "Gilbert Farmers Market",
-   "placeLines": "Gilbert Farmers Market",
-   "region": "EAST_VALLEY",
-   "category": "ARTS",
-   "cost": "Free",
-   "free": true,
-   "summary": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public.",
-   "description": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public. We have a large array of art mediums such as jewelry, painting, ceramic, woodworking, photography and much more!",
-   "url": "https://www.discovergilbert.com/events/gilbert-art-walk/",
-   "image": "https://www.discovergilbert.com/wp-content/uploads/2024/08/Gilbert-Art-Walk.jpg",
-   "imageCredit": "Discover Gilbert",
-   "sources": [
-    "Discover Gilbert"
-   ],
-   "map": "Gilbert Farmers Market, AZ",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-05T15:00:00Z",
-    "end": "2026-12-05T20:00:00Z",
-    "notes": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public.\n\nhttps://www.discovergilbert.com/events/gilbert-art-walk/"
-   },
-   "firstSeen": "2026-11-27T20:03:59Z"
-  },
-  {
    "id": "38b04720ae",
    "series": "704c3df79f",
    "title": "Breakfast with Santa",
@@ -595,32 +376,31 @@
    "endMinute": 660,
    "dates": "Sat, Dec 5",
    "time": "8:30–11 AM",
-   "place": "HD South, Gilbert",
-   "placeLines": "HD South, Gilbert\n10 S Gilbert Rd, Gilbert, AZ, 85296",
+   "place": "HD SOUTH — Home of The Gilbert Historical Museum",
+   "placeLines": "HD SOUTH — Home of The Gilbert Historical Museum\n10 S Gilbert Rd, Gilbert, AZ, 85296",
    "region": "EAST_VALLEY",
    "category": "SEASONAL",
    "cost": "Free",
    "free": true,
    "kids": true,
-   "summary": "Start the season with a morning the whole family can share.",
-   "description": "Start the season with a morning the whole family can share. Enjoy breakfast, meet Santa, and make holiday memories with cookie decorating, ornament making, music, face painting, and more!",
-   "url": "https://www.discovergilbert.com/events/breakfast-with-santa/",
-   "image": "https://www.discovergilbert.com/wp-content/uploads/2026/11/Breakfast-with-Santa-2025.png",
-   "imageCredit": "Discover Gilbert",
+   "summary": "Santa Claus returns for his 9th annual visit to HD SOUTH for a festive morning of fun!",
+   "description": "Santa Claus returns for his 9th annual visit to HD SOUTH for a festive morning of fun! Enjoy a tasty breakfast, meet Santa, and snap a photo to remember the day. The event also includes holiday activities like cookie decorating, ornament making, face painting, story telling, and free admission to HD SOUTH.",
+   "url": "https://azparenting.com/event/breakfast-with-santa-3/",
+   "image": "https://azparenting.com/wp-content/uploads/2022/11/Breakfast-With-Santa-HD-South1-e1763054445835.jpg",
+   "imageCredit": "Arizona Parenting",
    "sources": [
-    "Discover Gilbert",
     "Arizona Parenting"
    ],
-   "map": "HD South, 10 S Gilbert Rd, Gilbert, AZ, 85296",
+   "map": "HD SOUTH — Home of The Gilbert Historical Museum, 10 S Gilbert Rd, Gilbert, AZ, 85296",
    "calendar": {
     "allDay": false,
     "start": "2026-12-05T15:30:00Z",
     "end": "2026-12-05T18:00:00Z",
-    "notes": "Start the season with a morning the whole family can share.\n\nhttps://www.discovergilbert.com/events/breakfast-with-santa/"
+    "notes": "Santa Claus returns for his 9th annual visit to HD SOUTH for a festive morning of fun!\n\nhttps://azparenting.com/event/breakfast-with-santa-3/"
    },
    "firstSeen": "2026-11-22T18:35:05Z",
-   "revision": 2,
-   "changed": "2026-11-24T21:23:01Z"
+   "revision": 3,
+   "changed": "2026-12-05T19:24:31Z"
   },
   {
    "id": "c430f5da7d",
@@ -654,39 +434,6 @@
     "notes": "Join this free community literacy event includes live storytelling, theater and dance performances, small-group fairytale readings, a story-and-coding session,…\n\nhttps://azparenting.com/event/festival-of-tales-2/"
    },
    "firstSeen": "2026-12-02T09:09:00Z"
-  },
-  {
-   "id": "b7a6515999",
-   "series": "a4915b66a8",
-   "title": "Gilbert Art Walk – Verde at Cooley Station",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "startMinute": 540,
-   "endMinute": 780,
-   "dates": "Sat, Dec 5",
-   "time": "9 AM–1 PM",
-   "place": "Verde at Cooley Station",
-   "placeLines": "Verde at Cooley Station",
-   "region": "EAST_VALLEY",
-   "category": "ARTS",
-   "cost": "Free",
-   "free": true,
-   "summary": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public.",
-   "description": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public. We have a large array of art mediums such as jewelry, painting, ceramic, woodworking, photography and much more!",
-   "url": "https://www.discovergilbert.com/events/gilbert-art-walk-verde-at-cooley-station/",
-   "image": "https://www.discovergilbert.com/wp-content/uploads/2024/08/Gilbert-Art-Walk.jpg",
-   "imageCredit": "Discover Gilbert",
-   "sources": [
-    "Discover Gilbert"
-   ],
-   "map": "Verde at Cooley Station, AZ",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-05T16:00:00Z",
-    "end": "2026-12-05T20:00:00Z",
-    "notes": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public.\n\nhttps://www.discovergilbert.com/events/gilbert-art-walk-verde-at-cooley-station/"
-   },
-   "firstSeen": "2026-12-03T13:36:17Z"
   },
   {
    "id": "a9badf538f",
@@ -949,6 +696,37 @@
     "notes": "Bring your family and friends to come together and celebrate the joy and light of Chanukah!\n\nhttps://azparenting.com/event/grand-chanukah-menorah-lighting/"
    },
    "firstSeen": "2026-12-04T19:48:13Z"
+  },
+  {
+   "id": "1acc2fef57",
+   "series": "0ffb7fba50",
+   "title": "Menorah Lighting Ceremony at SanTan Village",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "startMinute": 1080,
+   "endMinute": 1200,
+   "dates": "Sun, Dec 6",
+   "time": "6–8 PM",
+   "place": "SanTan Village",
+   "placeLines": "SanTan Village",
+   "region": "EAST_VALLEY",
+   "category": "SEASONAL",
+   "summary": "Celebrate the Festival of Lights with the Chabad Jewish Center of Gilbert!",
+   "description": "Celebrate the Festival of Lights with the Chabad Jewish Center of Gilbert! Join us for a joyful Menorah Lighting Ceremony on Sunday, December 6, from 6 – 8pm. This year’s celebration will take place on SanTan Plaza between Kay Jewelers and Bubble Bee. Bring your family and friends for an evening filled with light, joy,…",
+   "url": "https://www.discovergilbert.com/events/menorah-lighting-ceremony-at-santan-village/",
+   "image": "https://www.discovergilbert.com/wp-content/uploads/2026/11/Menorah-Lighting.png",
+   "imageCredit": "Discover Gilbert",
+   "sources": [
+    "Discover Gilbert"
+   ],
+   "map": "SanTan Village, AZ",
+   "calendar": {
+    "allDay": false,
+    "start": "2026-12-07T01:00:00Z",
+    "end": "2026-12-07T03:00:00Z",
+    "notes": "Celebrate the Festival of Lights with the Chabad Jewish Center of Gilbert!\n\nhttps://www.discovergilbert.com/events/menorah-lighting-ceremony-at-santan-village/"
+   },
+   "firstSeen": "2026-12-05T19:24:31Z"
   },
   {
    "id": "73c8142489",
@@ -1614,6 +1392,39 @@
    "firstSeen": "2026-10-16T07:58:53Z"
   },
   {
+   "id": "6fec86d317",
+   "series": "6fa3c0b398",
+   "title": "Gilbert Art Walk – Heritage District",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "startMinute": 480,
+   "endMinute": 780,
+   "dates": "Sat, Dec 19",
+   "time": "8 AM–1 PM",
+   "place": "Gilbert Farmers Market",
+   "placeLines": "Gilbert Farmers Market",
+   "region": "EAST_VALLEY",
+   "category": "ARTS",
+   "cost": "Free",
+   "free": true,
+   "summary": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public.",
+   "description": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public. We have a large array of art mediums such as jewelry, painting, ceramic, woodworking, photography and much more!",
+   "url": "https://www.discovergilbert.com/events/gilbert-art-walk/",
+   "image": "https://www.discovergilbert.com/wp-content/uploads/2024/08/Gilbert-Art-Walk.jpg",
+   "imageCredit": "Discover Gilbert",
+   "sources": [
+    "Discover Gilbert"
+   ],
+   "map": "Gilbert Farmers Market, AZ",
+   "calendar": {
+    "allDay": false,
+    "start": "2026-12-19T15:00:00Z",
+    "end": "2026-12-19T20:00:00Z",
+    "notes": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public.\n\nhttps://www.discovergilbert.com/events/gilbert-art-walk/"
+   },
+   "firstSeen": "2026-12-05T19:24:31Z"
+  },
+  {
    "id": "af5d122a7d",
    "series": "874b9e0617",
    "title": "Photos with Santa Paws",
@@ -1933,7 +1744,7 @@
    "category": "COMMUNITY",
    "kids": true,
    "summary": "Ring in the New Year at the Museum during our joyous Happy Noon Year Celebration!",
-   "description": "Ring in the New Year at the Museum during our joyous Happy Noon Year Celebration!\n\nTWO EXCLUSIVE EVENTS TO CHOOSE FROM:\n\n9:00am-Noon or 1:00pm-4:00pm\n\nSip sparkling cider, move & groove on the dance floor, create a colorful noisemaker, and count down to our festive balloon drop!\n\nTICKETS FOR THIS SPECIAL EVENT will be $29 per non-member and $10 per Museum member. Tickets to our Happy Noon Year Celebration must be purchased online in advance. Capacity is limited.\n\nTICKETS COMING SOON!\n\nGeneral admission tickets will not be valid or accepted on December 31st due to our Happy Noon Year Celebration. If you’d like to visit the Museum on December 31st, you must purchase a Happy Noon Year Celebration special event ticket. On sale soon.",
+   "description": "Ring in the New Year at the Museum during our joyous Happy Noon Year Celebration!\n\nTWO EXCLUSIVE EVENTS TO CHOOSE FROM:\n\n9:00am-Noon or 1:00pm-4:00pm\n\nSip sparkling cider, move & groove on the dance floor, create a colorful noisemaker, and count down to our festive balloon drop!\n\nTICKETS FOR THIS SPECIAL EVENT will be $29 per non-member and $10 per Museum member. Tickets to our Happy Noon Year Celebration must be purchased online in advance. Capacity is limited.\n\nBUY TICKETS!\n\nGeneral admission tickets will not be valid or accepted on December 31st due to our Happy Noon Year Celebration. If you’d like to visit the Museum on December 31st, you must purchase a Happy Noon Year Celebration special event ticket. On sale soon.",
    "url": "https://childrensmuseumofphoenix.org/event/happy-noon-year-celebration/",
    "image": "https://childrensmuseumofphoenix.org/wp-content/uploads/2026/12/HappyNOONyear-768x769.png",
    "imageCredit": "Children's Museum of Phoenix",
@@ -2942,9 +2753,9 @@
    "series": "6bc8f53277",
    "title": "The Night Before Christmas",
    "start": "2027-02-25",
-   "end": "2027-02-26",
+   "end": "2027-02-27",
    "startMinute": 600,
-   "dates": "Feb 25–26",
+   "dates": "Feb 25–27",
    "time": "10 AM",
    "place": "The Great Arizona Puppet Theater, Phoenix",
    "placeLines": "The Great Arizona Puppet Theater, Phoenix\n302 W. Latham St., Phoenix, AZ",
@@ -2964,12 +2775,12 @@
    "calendar": {
     "allDay": true,
     "start": "2027-02-25",
-    "end": "2027-02-27",
+    "end": "2027-02-28",
     "notes": "Hours: 10 AM\n\nA joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nhttps://azparenting.com/event/the-night-before-christmas-2/2027-02-25/"
    },
    "firstSeen": "2026-12-03T13:36:17Z",
-   "revision": 1,
-   "changed": "2026-12-04T19:48:13Z"
+   "revision": 2,
+   "changed": "2026-12-05T19:24:31Z"
   },
   {
    "id": "8232cfdfb2",
@@ -3020,6 +2831,70 @@
     "notes": "https://azmatsuri.org/"
    },
    "firstSeen": "2026-11-28T19:00:14Z"
+  },
+  {
+   "id": "3312d6bada",
+   "series": "74d5d91abc",
+   "title": "Celebrate Hip Hop",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "startMinute": 540,
+   "endMinute": 1020,
+   "dates": "Sat, Feb 27",
+   "time": "9 AM–5 PM",
+   "place": "Musical Instrument Museum, Phoenix",
+   "placeLines": "Musical Instrument Museum, Phoenix\n4725 E. Mayo Blvd., Phoenix, AZ, 85050",
+   "region": "PHOENIX",
+   "category": "COMMUNITY",
+   "summary": "Celebrate the spirit of hip hop through workshops, high-energy performances by Dobra Sound and more, and dance battles featuring the Furious Styles Crew and…",
+   "description": "Celebrate the spirit of hip hop through workshops, high-energy performances by Dobra Sound and more, and dance battles featuring the Furious Styles Crew and more local icons.",
+   "url": "https://mim.org/events/celebrate-hip-hop/2027-02-27/",
+   "image": "https://mim.org/wp-content/uploads/2026/10/events-celebrate-hip-hop-2027_1-768x576.jpg",
+   "imageCredit": "Musical Instrument Museum",
+   "sources": [
+    "Musical Instrument Museum"
+   ],
+   "map": "Musical Instrument Museum, 4725 E. Mayo Blvd., Phoenix, AZ, 85050",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-02-27T16:00:00Z",
+    "end": "2027-02-28T00:00:00Z",
+    "notes": "Celebrate the spirit of hip hop through workshops, high-energy performances by Dobra Sound and more, and dance battles featuring the Furious Styles Crew and…\n\nhttps://mim.org/events/celebrate-hip-hop/2027-02-27/"
+   },
+   "firstSeen": "2026-12-05T19:24:31Z"
+  },
+  {
+   "id": "4487560d66",
+   "series": "e23ad8dead",
+   "title": "Tres Rios Nature Festival",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "startMinute": 600,
+   "endMinute": 900,
+   "dates": "Sat, Feb 27",
+   "time": "10 AM–3 PM",
+   "place": "Base & Meridian Wildlife Area, Avondale",
+   "placeLines": "Base & Meridian Wildlife Area, Avondale\n7602 Jimmie Johnson Drive, Avondale, 85323",
+   "region": "WEST_VALLEY",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "This festival is geared towards nature lovers, showcasing the plants, animals, sustainability, and ecological relationships of local nature area.",
+   "description": "This festival is geared towards nature lovers, showcasing the plants, animals, sustainability, and ecological relationships of local nature area. Between guided bird tours, beautiful eco-crafts, and endless discoveries to be made about Southwest wildlife, there is something for everyone to enjoy in Arizona’s beautiful spring season.",
+   "url": "https://azparenting.com/event/tres-rios-nature-festival-3/",
+   "image": "https://azparenting.com/wp-content/uploads/2026/10/Tres-Rios.jpg",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "Base & Meridian Wildlife Area, 7602 Jimmie Johnson Drive, Avondale, 85323",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-02-27T17:00:00Z",
+    "end": "2027-02-27T22:00:00Z",
+    "notes": "This festival is geared towards nature lovers, showcasing the plants, animals, sustainability, and ecological relationships of local nature area.\n\nhttps://azparenting.com/event/tres-rios-nature-festival-3/"
+   },
+   "firstSeen": "2026-12-05T19:24:31Z"
   }
  ],
  "gemini": {
