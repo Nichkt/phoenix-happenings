@@ -5,17 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:3312d6bada-phoenix-happenings@nichkt.github.io
-DTSTAMP:20261205T192431Z
-SEQUENCE:0
-DTSTART:20270227T160000Z
-DTEND:20270228T000000Z
+DTSTAMP:20261206T192410Z
+SEQUENCE:1
+LAST-MODIFIED:20261206T192410Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+TRANSP:TRANSPARENT
 SUMMARY:Celebrate Hip Hop
 LOCATION:Musical Instrument Museum\, 4725 E. Mayo Blvd.\, Phoenix\, AZ\, 85
  050
-DESCRIPTION:Celebrate the spirit of hip hop through workshops\, high-energy
-  performances by Dobra Sound and more\, and dance battles featuring the Fu
- rious Styles Crew and…\n\nhttps://mim.org/events/celebrate-hip-hop/2027-
- 02-27/
+DESCRIPTION:Hours: 9 AM–5 PM\n\nCelebrate the spirit of hip hop through w
+ orkshops\, high-energy performances by Dobra Sound and more\, and dance ba
+ ttles featuring the Furious Styles Crew and…\n\nhttps://mim.org/events/c
+ elebrate-hip-hop/2027-02-27/
 URL:https://mim.org/events/celebrate-hip-hop/2027-02-27/
 END:VEVENT
 END:VCALENDAR

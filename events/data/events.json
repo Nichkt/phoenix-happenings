@@ -3,10 +3,10 @@
  "app": "Phoenix Happenings",
  "area": "Phoenix",
  "zone": "America/Phoenix",
- "generatedAt": "2026-12-05T19:24:31Z",
+ "generatedAt": "2026-12-06T19:24:10Z",
  "since": "2026-10-16T07:58:53Z",
- "from": "2026-12-05",
- "until": "2027-02-27",
+ "from": "2026-12-06",
+ "until": "2027-02-28",
  "regions": [
   {
    "id": "PHOENIX",
@@ -87,7 +87,7 @@
  "sources": [
   {
    "name": "Arizona Parenting",
-   "events": 30
+   "events": 25
   },
   {
    "name": "azmatsuri.org",
@@ -99,7 +99,7 @@
   },
   {
    "name": "City of Apache Junction",
-   "events": 9
+   "events": 7
   },
   {
    "name": "City of Litchfield Park",
@@ -107,7 +107,7 @@
   },
   {
    "name": "City of Phoenix",
-   "events": 4
+   "events": 3
   },
   {
    "name": "Desert Botanical Garden",
@@ -162,16 +162,16 @@
    "firstSeen": "2026-12-04T19:48:13Z"
   },
   {
-   "id": "83cd8a0eb6",
+   "id": "f37a518f02",
    "series": "0cdcd4f74b",
    "title": "2026 Guide to AZ Holiday Happenings",
-   "start": "2026-12-03",
+   "start": "2026-12-04",
    "end": "2027-01-03",
-   "dates": "Dec 3–Jan 3",
+   "dates": "Dec 4–Jan 3",
    "category": "SEASONAL",
    "summary": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.",
    "description": "Your 2026 Guide to Holiday Events\n\nArizona is full of holiday cheer this time of year. Join these local events for a fun-filled holiday season!\n\nView the entire guide here: azparenting.com/2026-holiday-events/\n\nEvents are subject to change, and some sell out, so we encourage you to check event websites before planning your visit.",
-   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-03/",
+   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-04/",
    "image": "https://azparenting.com/wp-content/uploads/2025/11/AZP_Slider_5-2-1.jpg",
    "imageCredit": "Arizona Parenting",
    "sources": [
@@ -179,19 +179,19 @@
    ],
    "calendar": {
     "allDay": true,
-    "start": "2026-12-03",
+    "start": "2026-12-04",
     "end": "2027-01-04",
-    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-03/"
+    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-04/"
    },
-   "firstSeen": "2026-12-05T19:24:31Z"
+   "firstSeen": "2026-12-06T19:24:10Z"
   },
   {
    "id": "45682cb5e1",
    "series": "6bc8f53277",
    "title": "The Night Before Christmas",
-   "start": "2026-12-03",
+   "start": "2026-12-04",
    "end": "2026-12-06",
-   "dates": "Dec 3–6",
+   "dates": "Dec 4–6",
    "place": "The Great Arizona Puppet Theater, Phoenix",
    "placeLines": "The Great Arizona Puppet Theater, Phoenix\n302 W. Latham St., Phoenix, AZ",
    "region": "PHOENIX",
@@ -200,7 +200,7 @@
    "free": false,
    "summary": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.",
    "description": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nRecommended for ages 3 and up.\n\nTickets must be purchased in advance: reserve here or call 602-262-2050 x 0.",
-   "url": "https://azparenting.com/event/the-night-before-christmas-2/2026-12-03/",
+   "url": "https://azparenting.com/event/the-night-before-christmas-2/2026-12-04/",
    "image": "https://azparenting.com/wp-content/uploads/2026/12/thenightbefore.jpg",
    "imageCredit": "Arizona Parenting",
    "sources": [
@@ -209,21 +209,23 @@
    "map": "The Great Arizona Puppet Theater, 302 W. Latham St., Phoenix, AZ",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-03",
+    "start": "2026-12-04",
     "end": "2026-12-07",
-    "notes": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nhttps://azparenting.com/event/the-night-before-christmas-2/2026-12-03/"
+    "notes": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nhttps://azparenting.com/event/the-night-before-christmas-2/2026-12-04/"
    },
-   "firstSeen": "2026-12-02T09:09:00Z"
+   "firstSeen": "2026-12-02T09:09:00Z",
+   "revision": 1,
+   "changed": "2026-12-06T19:24:10Z"
   },
   {
    "id": "79661e29c8",
    "series": "8413d9e197",
    "title": "Letters to Santa",
-   "start": "2026-12-03",
+   "start": "2026-12-04",
    "end": "2026-12-06",
    "startMinute": 540,
    "endMinute": 960,
-   "dates": "Dec 3–6",
+   "dates": "Dec 4–6",
    "time": "9 AM–4 PM",
    "place": "Children’s Museum of Phoenix",
    "placeLines": "Children’s Museum of Phoenix\n215 N. 7th Street, Phoenix, AZ, 85034",
@@ -232,20 +234,20 @@
    "kids": true,
    "summary": "Santa will be at the Children’s Museum this coming weekend!",
    "description": "Santa will be at the Children’s Museum this coming weekend! Write a letter or two to this jolly ‘ole elf and we’ll make sure it gets to the North Pole!\n\nPrograms generously supported by",
-   "url": "https://childrensmuseumofphoenix.org/event/letters-to-santa/2026-12-03/",
+   "url": "https://childrensmuseumofphoenix.org/event/letters-to-santa/2026-12-04/",
    "sources": [
     "Children's Museum of Phoenix"
    ],
    "map": "Children’s Museum of Phoenix, 215 N. 7th Street, Phoenix, AZ, 85034",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-03",
+    "start": "2026-12-04",
     "end": "2026-12-07",
-    "notes": "Hours: 9 AM–4 PM\n\nSanta will be at the Children’s Museum this coming weekend!\n\nhttps://childrensmuseumofphoenix.org/event/letters-to-santa/2026-12-03/"
+    "notes": "Hours: 9 AM–4 PM\n\nSanta will be at the Children’s Museum this coming weekend!\n\nhttps://childrensmuseumofphoenix.org/event/letters-to-santa/2026-12-04/"
    },
    "firstSeen": "2026-11-25T20:32:03Z",
-   "revision": 2,
-   "changed": "2026-12-05T19:24:31Z"
+   "revision": 3,
+   "changed": "2026-12-06T19:24:10Z"
   },
   {
    "id": "03c228a467",
@@ -340,102 +342,6 @@
    "changed": "2026-12-02T09:09:00Z"
   },
   {
-   "id": "a8678ff71b",
-   "series": "81c16d337a",
-   "title": "Holiday Event",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "dates": "Sat, Dec 5",
-   "place": "Apache Junction",
-   "placeLines": "Apache Junction",
-   "region": "EAST_VALLEY",
-   "category": "SEASONAL",
-   "summary": "https://www.apachejunctionaz.gov/calendar.aspx?EID=2586",
-   "url": "https://www.apachejunctionaz.gov/calendar.aspx?EID=2586",
-   "sources": [
-    "City of Apache Junction"
-   ],
-   "map": "Apache Junction",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-05",
-    "end": "2026-12-06",
-    "notes": "https://www.apachejunctionaz.gov/calendar.aspx?EID=2586\n\nhttps://www.apachejunctionaz.gov/calendar.aspx?EID=2586"
-   },
-   "firstSeen": "2026-10-16T07:58:53Z",
-   "revision": 2,
-   "changed": "2026-11-26T20:17:42Z"
-  },
-  {
-   "id": "38b04720ae",
-   "series": "704c3df79f",
-   "title": "Breakfast with Santa",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "startMinute": 510,
-   "endMinute": 660,
-   "dates": "Sat, Dec 5",
-   "time": "8:30–11 AM",
-   "place": "HD SOUTH — Home of The Gilbert Historical Museum",
-   "placeLines": "HD SOUTH — Home of The Gilbert Historical Museum\n10 S Gilbert Rd, Gilbert, AZ, 85296",
-   "region": "EAST_VALLEY",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "kids": true,
-   "summary": "Santa Claus returns for his 9th annual visit to HD SOUTH for a festive morning of fun!",
-   "description": "Santa Claus returns for his 9th annual visit to HD SOUTH for a festive morning of fun! Enjoy a tasty breakfast, meet Santa, and snap a photo to remember the day. The event also includes holiday activities like cookie decorating, ornament making, face painting, story telling, and free admission to HD SOUTH.",
-   "url": "https://azparenting.com/event/breakfast-with-santa-3/",
-   "image": "https://azparenting.com/wp-content/uploads/2022/11/Breakfast-With-Santa-HD-South1-e1763054445835.jpg",
-   "imageCredit": "Arizona Parenting",
-   "sources": [
-    "Arizona Parenting"
-   ],
-   "map": "HD SOUTH — Home of The Gilbert Historical Museum, 10 S Gilbert Rd, Gilbert, AZ, 85296",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-05T15:30:00Z",
-    "end": "2026-12-05T18:00:00Z",
-    "notes": "Santa Claus returns for his 9th annual visit to HD SOUTH for a festive morning of fun!\n\nhttps://azparenting.com/event/breakfast-with-santa-3/"
-   },
-   "firstSeen": "2026-11-22T18:35:05Z",
-   "revision": 3,
-   "changed": "2026-12-05T19:24:31Z"
-  },
-  {
-   "id": "c430f5da7d",
-   "series": "0f55e058a0",
-   "title": "Festival of Tales",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "startMinute": 540,
-   "endMinute": 780,
-   "dates": "Sat, Dec 5",
-   "time": "9 AM–1 PM",
-   "place": "Paradise Valley Community College, Union Hills Campus, Phoenix",
-   "placeLines": "Paradise Valley Community College, Union Hills Campus, Phoenix\n18401 N 32nd St, Phoenix, 85032",
-   "region": "PHOENIX",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "Join this free community literacy event includes live storytelling, theater and dance performances, small-group fairytale readings, a story-and-coding session,…",
-   "description": "Join this free community literacy event includes live storytelling, theater and dance performances, small-group fairytale readings, a story-and-coding session, a library Storytime with music and movement, and a sensory-friendly play space for children 5 and younger. Families can also enjoy arts and crafts, games, face painting, vendors, demonstrations, live music and food trucks. Every child goes home with free books.",
-   "url": "https://azparenting.com/event/festival-of-tales-2/",
-   "image": "https://azparenting.com/wp-content/uploads/2026/12/playfest.jpg",
-   "imageCredit": "Arizona Parenting",
-   "sources": [
-    "Arizona Parenting"
-   ],
-   "map": "Paradise Valley Community College, Union Hills Campus, 18401 N 32nd St, Phoenix, 85032",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-05T16:00:00Z",
-    "end": "2026-12-05T20:00:00Z",
-    "notes": "Join this free community literacy event includes live storytelling, theater and dance performances, small-group fairytale readings, a story-and-coding session,…\n\nhttps://azparenting.com/event/festival-of-tales-2/"
-   },
-   "firstSeen": "2026-12-02T09:09:00Z"
-  },
-  {
    "id": "a9badf538f",
    "series": "c7036ed2a3",
    "title": "Santa Visits & Snow Flurries",
@@ -471,166 +377,6 @@
    "firstSeen": "2026-10-24T14:40:08Z",
    "revision": 1,
    "changed": "2026-11-18T19:27:05Z"
-  },
-  {
-   "id": "dd0500c346",
-   "series": "c9faff5e37",
-   "title": "Prescott’s Annual Christmas Parade & Courthouse Lighting",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "startMinute": 780,
-   "endMinute": 1170,
-   "dates": "Sat, Dec 5",
-   "time": "1–7:30 PM",
-   "place": "Downtown Historic Area, Prescott",
-   "placeLines": "Downtown Historic Area, Prescott\n117 W Goodwin St, Prescott, 86303",
-   "region": "FARTHER",
-   "category": "SEASONAL",
-   "summary": "Celebrate this season with a festive parade around downtown Prescott, featuring floats, marching bands, music, festivities, and Santa!",
-   "description": "Celebrate this season with a festive parade around downtown Prescott, featuring floats, marching bands, music, festivities, and Santa! A few hours later everyone gathers in the Courthouse Square with eager anticipation as they wait for the Christmas lights to come to life! The parade begins at 1pm in Downtown Prescott. The Annual 72nd Courthouse Lighting Event will be held after the parade at 5pm and fireworks will conclude the night. Visit the website for maps and more information.",
-   "url": "https://azparenting.com/event/prescotts-annual-christmas-parade-courthouse-lighting-3/",
-   "image": "https://azparenting.com/wp-content/uploads/2022/06/Prescott-Annual-Christmas-Parade-e1731092195310.jpg",
-   "imageCredit": "Arizona Parenting",
-   "sources": [
-    "Arizona Parenting"
-   ],
-   "map": "Downtown Historic Area, 117 W Goodwin St, Prescott, 86303",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-05T20:00:00Z",
-    "end": "2026-12-06T02:30:00Z",
-    "notes": "Celebrate this season with a festive parade around downtown Prescott, featuring floats, marching bands, music, festivities, and Santa!\n\nhttps://azparenting.com/event/prescotts-annual-christmas-parade-courthouse-lighting-3/"
-   },
-   "firstSeen": "2026-11-23T22:45:26Z"
-  },
-  {
-   "id": "9b74cccbca",
-   "series": "ab28228282",
-   "title": "Winter Wonderland & Tree Lighting",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "startMinute": 870,
-   "endMinute": 1140,
-   "dates": "Sat, Dec 5",
-   "time": "2:30–7 PM",
-   "place": "Heritage Square Flagstaff",
-   "placeLines": "Heritage Square Flagstaff\n22 E. Aspen Ave, Flagstaff, 86001",
-   "region": "FARTHER",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "❄️Kick off your holiday season in Downtown Flagstaff – home of Arizona’s Winter Wonderland!",
-   "description": "❄️Kick off your holiday season in Downtown Flagstaff – home of Arizona’s Winter Wonderland! There will be festive activities for all ages, including live music, games, activities, crafts, hot cocoa, and more! As evening arrives, Santa and local elected officials will gather everyone around the tree for the annual lighting.",
-   "url": "https://azparenting.com/event/winter-wonderland-tree-lighting-2/",
-   "image": "https://azparenting.com/wp-content/uploads/2021/11/Flagstaff-Tree-Lighting-e1763751402644.jpg",
-   "imageCredit": "Arizona Parenting",
-   "sources": [
-    "Arizona Parenting"
-   ],
-   "map": "Heritage Square Flagstaff, 22 E. Aspen Ave, Flagstaff, 86001",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-05T21:30:00Z",
-    "end": "2026-12-06T02:00:00Z",
-    "notes": "❄️Kick off your holiday season in Downtown Flagstaff – home of Arizona’s Winter Wonderland!\n\nhttps://azparenting.com/event/winter-wonderland-tree-lighting-2/"
-   },
-   "firstSeen": "2026-11-23T22:45:26Z"
-  },
-  {
-   "id": "42a2ee0a33",
-   "series": "435b8aa06f",
-   "title": "Holiday Event & Light Parade",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "startMinute": 900,
-   "endMinute": 1200,
-   "dates": "Sat, Dec 5",
-   "time": "3–8 PM",
-   "place": "Flatiron Community Park, Apache Junction",
-   "placeLines": "Flatiron Community Park, Apache Junction",
-   "region": "EAST_VALLEY",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "The City of Apache Junction Parks and Recreation will be hosting our annual Holiday Program & Light Parade on Saturday, December 5th, 2026!",
-   "description": "The City of Apache Junction Parks and Recreation will be hosting our annual Holiday Program & Light Parade on Saturday, December 5th, 2026! The event will take place at Flatiron Community Park. There will be lots of activities throughout the day for the whole family. Join us for this one of a kind FREE event for the whole family! We have something for everyone: Santa, Candy Cane Lane, inflatables and more!\n\nThe 28th Annual Holiday Light Parade: Individuals, businesses, non-profit agencies and groups are welcome to enter their floats. Pre-registration is required and the registration deadline is November 27th. The parade starts at 7pm and the route will be on Apache Trail between Phelps Dr. and Thunderbird Drive.\n\nLocal Apache Junction businesses and agencies are encouraged to come out and showcase your excellent products and services. This is only open to City of Apache Junction businesses and Non-Profits. Pre-registration is required and the registration deadline is December 3rd. https://www.apachejunctionaz.gov/calendar.aspx?EID=2556",
-   "url": "https://www.apachejunctionaz.gov/calendar.aspx?EID=2556",
-   "sources": [
-    "City of Apache Junction"
-   ],
-   "map": "Flatiron Community Park, Flatiron Community Park - 100 N. Apache Trail Apache Junction AZ 85119",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-05T22:00:00Z",
-    "end": "2026-12-06T03:00:00Z",
-    "notes": "The City of Apache Junction Parks and Recreation will be hosting our annual Holiday Program & Light Parade on Saturday, December 5th, 2026!\n\nhttps://www.apachejunctionaz.gov/calendar.aspx?EID=2556"
-   },
-   "firstSeen": "2026-10-16T07:58:53Z",
-   "revision": 2,
-   "changed": "2026-11-26T20:17:42Z"
-  },
-  {
-   "id": "332e9d27bb",
-   "series": "06b1ea4340",
-   "title": "39th Annual APS Electric Light Parade",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "startMinute": 1020,
-   "endMinute": 1380,
-   "dates": "Sat, Dec 5",
-   "time": "5–11 PM",
-   "place": "Parade starts at Central Ave. and Montebello Ave.",
-   "placeLines": "Parade starts at Central Ave. and Montebello Ave.",
-   "region": "PHOENIX",
-   "category": "COMMUNITY",
-   "summary": "For more than three decades, the APS Electric Light Parade has been an event where families, neighborhood groups and businesses come together",
-   "url": "https://www.phoenix.gov/calendar/parks-events/39th-annual-aps-electric-light-parade.html",
-   "image": "https://www.phoenix.gov/content/dam/phoenix/parkssite/mediaassets/elp/470205243_1029579372531199_2201565510581519471_n.jpg",
-   "imageCredit": "City of Phoenix",
-   "sources": [
-    "City of Phoenix"
-   ],
-   "map": "Parade starts at Central Ave. and Montebello Ave., AZ",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-06T00:00:00Z",
-    "end": "2026-12-06T06:00:00Z",
-    "notes": "For more than three decades, the APS Electric Light Parade has been an event where families, neighborhood groups and businesses come together\n\nhttps://www.phoenix.gov/calendar/parks-events/39th-annual-aps-electric-light-parade.html"
-   },
-   "firstSeen": "2026-10-16T07:58:53Z"
-  },
-  {
-   "id": "9b1b595a20",
-   "series": "e000a47f5b",
-   "title": "Winterfest",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "startMinute": 1020,
-   "endMinute": 1260,
-   "dates": "Sat, Dec 5",
-   "time": "5–9 PM",
-   "place": "Avondale Civic Center",
-   "placeLines": "Avondale Civic Center\n11465 W. Civic Center Dr., Avondale, AZ",
-   "region": "WEST_VALLEY",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Bring the family and make some joyful memories!",
-   "description": "Bring the family and make some joyful memories! Avondale turns into a winter wonderland with a visit from Santa, holiday light show, annual tree lighting, entertainment and activities, food, sweet treats and more. ❄️",
-   "url": "https://azparenting.com/event/winterfest-3/",
-   "image": "https://azparenting.com/wp-content/uploads/2025/11/winterfest-avondale.jpg",
-   "imageCredit": "Arizona Parenting",
-   "sources": [
-    "Arizona Parenting"
-   ],
-   "map": "Avondale Civic Center, 11465 W. Civic Center Dr., Avondale, AZ",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-06T00:00:00Z",
-    "end": "2026-12-06T04:00:00Z",
-    "notes": "Bring the family and make some joyful memories!\n\nhttps://azparenting.com/event/winterfest-3/"
-   },
-   "firstSeen": "2026-10-22T15:56:10Z"
   },
   {
    "id": "f219da6a52",
@@ -2837,10 +2583,10 @@
    "series": "74d5d91abc",
    "title": "Celebrate Hip Hop",
    "start": "2027-02-27",
-   "end": "2027-02-27",
+   "end": "2027-02-28",
    "startMinute": 540,
    "endMinute": 1020,
-   "dates": "Sat, Feb 27",
+   "dates": "Feb 27–28",
    "time": "9 AM–5 PM",
    "place": "Musical Instrument Museum, Phoenix",
    "placeLines": "Musical Instrument Museum, Phoenix\n4725 E. Mayo Blvd., Phoenix, AZ, 85050",
@@ -2856,12 +2602,14 @@
    ],
    "map": "Musical Instrument Museum, 4725 E. Mayo Blvd., Phoenix, AZ, 85050",
    "calendar": {
-    "allDay": false,
-    "start": "2027-02-27T16:00:00Z",
-    "end": "2027-02-28T00:00:00Z",
-    "notes": "Celebrate the spirit of hip hop through workshops, high-energy performances by Dobra Sound and more, and dance battles featuring the Furious Styles Crew and…\n\nhttps://mim.org/events/celebrate-hip-hop/2027-02-27/"
+    "allDay": true,
+    "start": "2027-02-27",
+    "end": "2027-03-01",
+    "notes": "Hours: 9 AM–5 PM\n\nCelebrate the spirit of hip hop through workshops, high-energy performances by Dobra Sound and more, and dance battles featuring the Furious Styles Crew and…\n\nhttps://mim.org/events/celebrate-hip-hop/2027-02-27/"
    },
-   "firstSeen": "2026-12-05T19:24:31Z"
+   "firstSeen": "2026-12-05T19:24:31Z",
+   "revision": 1,
+   "changed": "2026-12-06T19:24:10Z"
   },
   {
    "id": "4487560d66",
