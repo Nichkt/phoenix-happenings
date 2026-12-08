@@ -3,10 +3,10 @@
  "app": "Phoenix Happenings",
  "area": "Phoenix",
  "zone": "America/Phoenix",
- "generatedAt": "2026-12-06T19:24:10Z",
+ "generatedAt": "2026-12-08T00:36:51Z",
  "since": "2026-10-16T07:58:53Z",
- "from": "2026-12-06",
- "until": "2027-02-28",
+ "from": "2026-12-07",
+ "until": "2027-03-01",
  "regions": [
   {
    "id": "PHOENIX",
@@ -87,7 +87,7 @@
  "sources": [
   {
    "name": "Arizona Parenting",
-   "events": 25
+   "events": 24
   },
   {
    "name": "azmatsuri.org",
@@ -95,7 +95,7 @@
   },
   {
    "name": "Children's Museum of Phoenix",
-   "events": 8
+   "events": 6
   },
   {
    "name": "City of Apache Junction",
@@ -107,15 +107,15 @@
   },
   {
    "name": "City of Phoenix",
-   "events": 3
+   "events": 4
   },
   {
    "name": "Desert Botanical Garden",
-   "events": 10
+   "events": 9
   },
   {
    "name": "Discover Gilbert",
-   "events": 6
+   "events": 5
   },
   {
    "name": "Musical Instrument Museum",
@@ -123,7 +123,7 @@
   },
   {
    "name": "Sedona Arts Center",
-   "events": 2
+   "events": 1
   },
   {
    "name": "Town of Carefree",
@@ -162,156 +162,6 @@
    "firstSeen": "2026-12-04T19:48:13Z"
   },
   {
-   "id": "f37a518f02",
-   "series": "0cdcd4f74b",
-   "title": "2026 Guide to AZ Holiday Happenings",
-   "start": "2026-12-04",
-   "end": "2027-01-03",
-   "dates": "Dec 4–Jan 3",
-   "category": "SEASONAL",
-   "summary": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.",
-   "description": "Your 2026 Guide to Holiday Events\n\nArizona is full of holiday cheer this time of year. Join these local events for a fun-filled holiday season!\n\nView the entire guide here: azparenting.com/2026-holiday-events/\n\nEvents are subject to change, and some sell out, so we encourage you to check event websites before planning your visit.",
-   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-04/",
-   "image": "https://azparenting.com/wp-content/uploads/2025/11/AZP_Slider_5-2-1.jpg",
-   "imageCredit": "Arizona Parenting",
-   "sources": [
-    "Arizona Parenting"
-   ],
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-04",
-    "end": "2027-01-04",
-    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-04/"
-   },
-   "firstSeen": "2026-12-06T19:24:10Z"
-  },
-  {
-   "id": "45682cb5e1",
-   "series": "6bc8f53277",
-   "title": "The Night Before Christmas",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "dates": "Dec 4–6",
-   "place": "The Great Arizona Puppet Theater, Phoenix",
-   "placeLines": "The Great Arizona Puppet Theater, Phoenix\n302 W. Latham St., Phoenix, AZ",
-   "region": "PHOENIX",
-   "category": "SEASONAL",
-   "cost": "$10.00 – $15.00",
-   "free": false,
-   "summary": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.",
-   "description": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nRecommended for ages 3 and up.\n\nTickets must be purchased in advance: reserve here or call 602-262-2050 x 0.",
-   "url": "https://azparenting.com/event/the-night-before-christmas-2/2026-12-04/",
-   "image": "https://azparenting.com/wp-content/uploads/2026/12/thenightbefore.jpg",
-   "imageCredit": "Arizona Parenting",
-   "sources": [
-    "Arizona Parenting"
-   ],
-   "map": "The Great Arizona Puppet Theater, 302 W. Latham St., Phoenix, AZ",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-04",
-    "end": "2026-12-07",
-    "notes": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nhttps://azparenting.com/event/the-night-before-christmas-2/2026-12-04/"
-   },
-   "firstSeen": "2026-12-02T09:09:00Z",
-   "revision": 1,
-   "changed": "2026-12-06T19:24:10Z"
-  },
-  {
-   "id": "79661e29c8",
-   "series": "8413d9e197",
-   "title": "Letters to Santa",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "startMinute": 540,
-   "endMinute": 960,
-   "dates": "Dec 4–6",
-   "time": "9 AM–4 PM",
-   "place": "Children’s Museum of Phoenix",
-   "placeLines": "Children’s Museum of Phoenix\n215 N. 7th Street, Phoenix, AZ, 85034",
-   "region": "PHOENIX",
-   "category": "SEASONAL",
-   "kids": true,
-   "summary": "Santa will be at the Children’s Museum this coming weekend!",
-   "description": "Santa will be at the Children’s Museum this coming weekend! Write a letter or two to this jolly ‘ole elf and we’ll make sure it gets to the North Pole!\n\nPrograms generously supported by",
-   "url": "https://childrensmuseumofphoenix.org/event/letters-to-santa/2026-12-04/",
-   "sources": [
-    "Children's Museum of Phoenix"
-   ],
-   "map": "Children’s Museum of Phoenix, 215 N. 7th Street, Phoenix, AZ, 85034",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-04",
-    "end": "2026-12-07",
-    "notes": "Hours: 9 AM–4 PM\n\nSanta will be at the Children’s Museum this coming weekend!\n\nhttps://childrensmuseumofphoenix.org/event/letters-to-santa/2026-12-04/"
-   },
-   "firstSeen": "2026-11-25T20:32:03Z",
-   "revision": 3,
-   "changed": "2026-12-06T19:24:10Z"
-  },
-  {
-   "id": "03c228a467",
-   "series": "6376df2a87",
-   "title": "Holiday Artist Market 2026",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "startMinute": 960,
-   "endMinute": 900,
-   "dates": "Dec 4–6",
-   "time": "4–3 PM",
-   "place": "Sedona Arts Center",
-   "placeLines": "Sedona Arts Center\n15 Art Barn Rd, Sedona, AZ, 86336",
-   "region": "FARTHER",
-   "category": "NIGHT_MARKET",
-   "summary": "SAC Holiday Artist Market December 4 th – 6 th , 2026 Celebrate the season at Sedona Arts Center’s Holiday Artist Market!",
-   "description": "SAC Holiday Artist Market\n\nDecember 4th – 6th, 2026\n\nCelebrate the season at Sedona Arts Center’s Holiday Artist Market! This annual event features approximately 40 artists and makers from Sedona and around Arizona, offering unique, handmade gifts and fine art just in time for the holidays. From ceramics and jewelry to paintings, textiles, and more, the market showcases a curated collection of beautiful and functional creations perfect for gift giving.\n\nFeatured Artists:\n\nHelen Bussey, Laurie Cameron, Margaret Connery, Patty Delp, Nita Duechle, Kim Fox, Chas Frisco, Sharon Gilham, CJ Henderson, Kelli Klymenko, Nancy Leicht, Brenda Man-Fletcher, Denize Katzen, Mary Sobrina Kuder, Desi Sutera, Leanne Lee, Michael McCalla, Carol Meteyer, Kris Mills, Jennifer Myhre, Michele Naylor, Victoria Norton, Mika Okano, Melinda Rasch, Joan Roberts, Julia Robles, Sheena Sovich, Maria Testa, Philip Toroian, Debra Williamson, Iris Yang, and staff members of Sedona Arts Center.\n\nOpening Reception:\nFriday, December 4, 2026 from 4–6pm\n\nMarket Hours:\nSaturday, December 5, 2026 | 10am – 4pm\nSunday, December 6, 2026 | 11am – 3pm",
-   "url": "https://sedonaartscenter.org/event/holiday-artist-market-2026/",
-   "image": "https://sedonaartscenter.org/wp-content/uploads/2026/07/HolidayArtistMarket20x40-768x384.jpg",
-   "imageCredit": "Sedona Arts Center",
-   "sources": [
-    "Sedona Arts Center"
-   ],
-   "map": "Sedona Arts Center, 15 Art Barn Rd, Sedona, AZ, 86336",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-04",
-    "end": "2026-12-07",
-    "notes": "Hours: 4–3 PM\n\nSAC Holiday Artist Market December 4 th – 6 th , 2026 Celebrate the season at Sedona Arts Center’s Holiday Artist Market!\n\nhttps://sedonaartscenter.org/event/holiday-artist-market-2026/"
-   },
-   "firstSeen": "2026-10-16T07:58:53Z"
-  },
-  {
-   "id": "42fe2588ff",
-   "series": "99534e90cf",
-   "title": "Las Noches de las Luminarias",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "startMinute": 1020,
-   "endMinute": 1290,
-   "dates": "Dec 4–6",
-   "time": "5–9:30 PM",
-   "place": "Desert Botanical Garden, Phoenix",
-   "placeLines": "Desert Botanical Garden, Phoenix\n1201 N. Galvin Parkway, Phoenix, AZ, 85008",
-   "region": "PHOENIX",
-   "category": "SEASONAL",
-   "summary": "Experience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…",
-   "description": "Experience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias, radiant light displays, expanded live entertainment and performances and festive moments around every Garden corner.",
-   "url": "https://dbg.org/events/las-noches-de-las-luminarias/2026-12-04/",
-   "image": "https://dbg.org/wp-content/uploads/2026/08/Lumi-1.jpg",
-   "imageCredit": "Desert Botanical Garden",
-   "sources": [
-    "Desert Botanical Garden"
-   ],
-   "map": "Desert Botanical Garden, 1201 N. Galvin Parkway, Phoenix, AZ, 85008",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-04",
-    "end": "2026-12-07",
-    "notes": "Hours: 5–9:30 PM\n\nExperience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…\n\nhttps://dbg.org/events/las-noches-de-las-luminarias/2026-12-04/"
-   },
-   "firstSeen": "2026-10-23T15:47:42Z"
-  },
-  {
    "id": "06032bfbfd",
    "series": "ed1acb7c0b",
    "title": "Chanukah in Carefree",
@@ -342,137 +192,28 @@
    "changed": "2026-12-02T09:09:00Z"
   },
   {
-   "id": "a9badf538f",
-   "series": "c7036ed2a3",
-   "title": "Santa Visits & Snow Flurries",
+   "id": "b7714efa66",
+   "series": "0cdcd4f74b",
+   "title": "2026 Guide to AZ Holiday Happenings",
    "start": "2026-12-05",
-   "end": "2026-12-06",
-   "startMinute": 540,
-   "endMinute": 960,
-   "dates": "Dec 5–6",
-   "time": "9 AM–4 PM",
-   "place": "Children’s Museum of Phoenix",
-   "placeLines": "Children’s Museum of Phoenix\n215 N. 7th Street, Phoenix, AZ, 85034",
-   "region": "PHOENIX",
+   "end": "2027-01-03",
+   "dates": "Dec 5–Jan 3",
    "category": "SEASONAL",
-   "cost": "$19.00",
-   "free": false,
-   "kids": true,
-   "summary": "December 5th & 6th  Get ready for a magical winter weekend at the Children’s Museum of Phoenix.",
-   "description": "December 5th & 6th\n\nGet ready for a magical winter weekend at the Children’s Museum of Phoenix. Your little ones can share their wishes with Santa and dance under enchanting snow flurries in our Atrium!\n\nOur winter wonderland schedule of events includes:\n\nSanta Visits from 10:00am-12:00pm and 12:30pm-2:00pm each day\n\nSnow flurries will occur every 15 minutes throughout both days\n\nPlus hands-on holiday projects all day!\n\nMuseum Hours: 9:00am-4:00pm\n\nHoliday activities and programs are free with paid Museum admission of $19.00 per person. Members and children under the age of 1 are free.\n\nGenerously supported by ACE",
-   "url": "https://childrensmuseumofphoenix.org/event/santa-visits-snow-flurries/2026-12-05/",
-   "image": "https://childrensmuseumofphoenix.org/wp-content/uploads/2026/10/1080x1080-SS.jpg",
-   "imageCredit": "Children's Museum of Phoenix",
+   "summary": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.",
+   "description": "Your 2026 Guide to Holiday Events\n\nArizona is full of holiday cheer this time of year. Join these local events for a fun-filled holiday season!\n\nView the entire guide here: azparenting.com/2026-holiday-events/\n\nEvents are subject to change, and some sell out, so we encourage you to check event websites before planning your visit.",
+   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-05/",
+   "image": "https://azparenting.com/wp-content/uploads/2025/11/AZP_Slider_5-2-1.jpg",
+   "imageCredit": "Arizona Parenting",
    "sources": [
-    "Children's Museum of Phoenix",
     "Arizona Parenting"
    ],
-   "map": "Children’s Museum of Phoenix, 215 N. 7th Street, Phoenix, AZ, 85034",
    "calendar": {
     "allDay": true,
     "start": "2026-12-05",
-    "end": "2026-12-07",
-    "notes": "Hours: 9 AM–4 PM\n\nDecember 5th & 6th  Get ready for a magical winter weekend at the Children’s Museum of Phoenix.\n\nhttps://childrensmuseumofphoenix.org/event/santa-visits-snow-flurries/2026-12-05/"
+    "end": "2027-01-04",
+    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-05/"
    },
-   "firstSeen": "2026-10-24T14:40:08Z",
-   "revision": 1,
-   "changed": "2026-11-18T19:27:05Z"
-  },
-  {
-   "id": "f219da6a52",
-   "series": "8f3ba80772",
-   "title": "Bubble Fest",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "startMinute": 720,
-   "endMinute": 900,
-   "dates": "Sun, Dec 6",
-   "time": "12–3 PM",
-   "place": "Arizona Boardwalk",
-   "placeLines": "Arizona Boardwalk\n9500 E. Via de Ventura, AZ",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "This is a one-of-a-kind, multi-layered, highly interactive family event based around a bubble theme.",
-   "description": "This is a one-of-a-kind, multi-layered, highly interactive family event based around a bubble theme. Millions of bubbles will fill the air while guests enjoy live bubble entertainment and a variety of hands-on stations, ride a bubble bike, create a take-home project, play in a HUGE Foam Zone, and more.",
-   "url": "https://azparenting.com/event/bubble-fest-4/2026-12-06/",
-   "image": "https://azparenting.com/wp-content/uploads/2024/10/bubblefest.jpg",
-   "imageCredit": "Arizona Parenting",
-   "sources": [
-    "Arizona Parenting"
-   ],
-   "map": "Arizona Boardwalk, 9500 E. Via de Ventura, AZ",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-06T19:00:00Z",
-    "end": "2026-12-06T22:00:00Z",
-    "notes": "This is a one-of-a-kind, multi-layered, highly interactive family event based around a bubble theme.\n\nhttps://azparenting.com/event/bubble-fest-4/2026-12-06/"
-   },
-   "firstSeen": "2026-10-16T07:58:53Z"
-  },
-  {
-   "id": "2f3d544d77",
-   "series": "0b81626939",
-   "title": "Grand Chanukah Menorah Lighting",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "startMinute": 1005,
-   "endMinute": 1110,
-   "dates": "Sun, Dec 6",
-   "time": "4:45–6:30 PM",
-   "place": "Plaza at Mountainside, Phoenix",
-   "placeLines": "Plaza at Mountainside, Phoenix\n4005-2 E Chandler Blvd, Phoenix, 85048",
-   "region": "PHOENIX",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Bring your family and friends to come together and celebrate the joy and light of Chanukah!",
-   "description": "Bring your family and friends to come together and celebrate the joy and light of Chanukah! This event is FREE and open to everyone plus the first 100 to RSVP get a gift!\n\nEvent Highlights:\n\n• Giant Menorah Lighting\n• Live Graffiti Art\n• Break Boyz Performance\n• Delicious Latkes & Donuts\n• Fun Chanukah Crafts\n• Live Chanukah Music\n\nAnd More Fun for All Ages!",
-   "url": "https://azparenting.com/event/grand-chanukah-menorah-lighting/",
-   "image": "https://azparenting.com/wp-content/uploads/2026/12/Chanukah.jpg",
-   "imageCredit": "Arizona Parenting",
-   "sources": [
-    "Arizona Parenting"
-   ],
-   "map": "Plaza at Mountainside, 4005-2 E Chandler Blvd, Phoenix, 85048",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-06T23:45:00Z",
-    "end": "2026-12-07T01:30:00Z",
-    "notes": "Bring your family and friends to come together and celebrate the joy and light of Chanukah!\n\nhttps://azparenting.com/event/grand-chanukah-menorah-lighting/"
-   },
-   "firstSeen": "2026-12-04T19:48:13Z"
-  },
-  {
-   "id": "1acc2fef57",
-   "series": "0ffb7fba50",
-   "title": "Menorah Lighting Ceremony at SanTan Village",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "startMinute": 1080,
-   "endMinute": 1200,
-   "dates": "Sun, Dec 6",
-   "time": "6–8 PM",
-   "place": "SanTan Village",
-   "placeLines": "SanTan Village",
-   "region": "EAST_VALLEY",
-   "category": "SEASONAL",
-   "summary": "Celebrate the Festival of Lights with the Chabad Jewish Center of Gilbert!",
-   "description": "Celebrate the Festival of Lights with the Chabad Jewish Center of Gilbert! Join us for a joyful Menorah Lighting Ceremony on Sunday, December 6, from 6 – 8pm. This year’s celebration will take place on SanTan Plaza between Kay Jewelers and Bubble Bee. Bring your family and friends for an evening filled with light, joy,…",
-   "url": "https://www.discovergilbert.com/events/menorah-lighting-ceremony-at-santan-village/",
-   "image": "https://www.discovergilbert.com/wp-content/uploads/2026/11/Menorah-Lighting.png",
-   "imageCredit": "Discover Gilbert",
-   "sources": [
-    "Discover Gilbert"
-   ],
-   "map": "SanTan Village, AZ",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-07T01:00:00Z",
-    "end": "2026-12-07T03:00:00Z",
-    "notes": "Celebrate the Festival of Lights with the Chabad Jewish Center of Gilbert!\n\nhttps://www.discovergilbert.com/events/menorah-lighting-ceremony-at-santan-village/"
-   },
-   "firstSeen": "2026-12-05T19:24:31Z"
+   "firstSeen": "2026-12-08T00:36:51Z"
   },
   {
    "id": "73c8142489",
@@ -650,6 +391,35 @@
     "notes": "Get into the holiday spirit at this festive market featuring 100+ local vendors, delicious food trucks, exclusive door buster deals, and fun freebies…\n\nhttps://www.discovergilbert.com/events/made-with-love-merry-and-bright/"
    },
    "firstSeen": "2026-11-20T19:10:20Z"
+  },
+  {
+   "id": "598c677c41",
+   "series": "b8cde7274c",
+   "title": "Michaels Hosts Screen-Free Holiday Crafting",
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "dates": "Dec 12–13",
+   "place": "Michaels",
+   "placeLines": "Michaels",
+   "category": "SEASONAL",
+   "cost": "Free",
+   "free": true,
+   "summary": "Michaels is hosting a series of festive, in-store crafting events throughout November and December, offering opportunities to make personalized holiday…",
+   "description": "Michaels is hosting a series of festive, in-store crafting events throughout November and December, offering opportunities to make personalized holiday keepsakes and celebrate the season.\n\nUpcoming events include:\n\n• Saturday, Nov. 14: Kids Club – Air Dry Clay Figurines | 10 a.m.–12 p.m.\n• Sunday, Nov. 15: Cookie Cutter Clay Ornaments | 1–3 p.m.\n• Sunday, Dec. 6: Handknit Yarn Muff | 1–3 p.m.\n• Saturday, Dec. 12: Kids Club – Painted Wood Ornaments | 10 a.m.–12 p.m.\n• Sunday, Dec. 13: Holiday Junk Journal | 1–3 p.m.\n• Saturday, Dec. 19: Kids Club – Cookie Decorating | 10 a.m.–12 p.m.",
+   "url": "https://azparenting.com/event/michaels-hosts-screen-free-holiday-crafting/2026-12-12/",
+   "image": "https://azparenting.com/wp-content/uploads/2025/11/michaels.jpg",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "Michaels, AZ",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-12",
+    "end": "2026-12-14",
+    "notes": "Michaels is hosting a series of festive, in-store crafting events throughout November and December, offering opportunities to make personalized holiday…\n\nhttps://azparenting.com/event/michaels-hosts-screen-free-holiday-crafting/2026-12-12/"
+   },
+   "firstSeen": "2026-12-08T00:36:51Z"
   },
   {
    "id": "943770fa37",
@@ -1171,6 +941,38 @@
    "firstSeen": "2026-12-05T19:24:31Z"
   },
   {
+   "id": "c0f27b04ac",
+   "series": "b8cde7274c",
+   "title": "Michaels Hosts Screen-Free Holiday Crafting",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "startMinute": 600,
+   "endMinute": 720,
+   "dates": "Sat, Dec 19",
+   "time": "10 AM–12 PM",
+   "place": "Michaels",
+   "placeLines": "Michaels",
+   "category": "SEASONAL",
+   "cost": "Free",
+   "free": true,
+   "summary": "Michaels is hosting a series of festive, in-store crafting events throughout November and December, offering opportunities to make personalized holiday…",
+   "description": "Michaels is hosting a series of festive, in-store crafting events throughout November and December, offering opportunities to make personalized holiday keepsakes and celebrate the season.\n\nUpcoming events include:\n\n• Saturday, Nov. 14: Kids Club – Air Dry Clay Figurines | 10 a.m.–12 p.m.\n• Sunday, Nov. 15: Cookie Cutter Clay Ornaments | 1–3 p.m.\n• Sunday, Dec. 6: Handknit Yarn Muff | 1–3 p.m.\n• Saturday, Dec. 12: Kids Club – Painted Wood Ornaments | 10 a.m.–12 p.m.\n• Sunday, Dec. 13: Holiday Junk Journal | 1–3 p.m.\n• Saturday, Dec. 19: Kids Club – Cookie Decorating | 10 a.m.–12 p.m.",
+   "url": "https://azparenting.com/event/michaels-hosts-screen-free-holiday-crafting/2026-12-19/",
+   "image": "https://azparenting.com/wp-content/uploads/2025/11/michaels.jpg",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "Michaels, AZ",
+   "calendar": {
+    "allDay": false,
+    "start": "2026-12-19T17:00:00Z",
+    "end": "2026-12-19T19:00:00Z",
+    "notes": "Michaels is hosting a series of festive, in-store crafting events throughout November and December, offering opportunities to make personalized holiday…\n\nhttps://azparenting.com/event/michaels-hosts-screen-free-holiday-crafting/2026-12-19/"
+   },
+   "firstSeen": "2026-12-08T00:36:51Z"
+  },
+  {
    "id": "af5d122a7d",
    "series": "874b9e0617",
    "title": "Photos with Santa Paws",
@@ -1322,6 +1124,37 @@
     "notes": "Hours: 9 AM–4 PM\n\nMake a place mat to decorate your Kwanzaa celebration table.\n\nhttps://childrensmuseumofphoenix.org/event/kwanzaa-placemat/2026-12-21/"
    },
    "firstSeen": "2026-11-26T20:17:42Z"
+  },
+  {
+   "id": "345170807b",
+   "series": "11b2e77f70",
+   "title": "Films at PhxArt: A Muppet Christmas Carol",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "startMinute": 1080,
+   "endMinute": 1200,
+   "dates": "Wed, Dec 23",
+   "time": "6–8 PM",
+   "place": "Phoenix Art Museum",
+   "placeLines": "Phoenix Art Museum\n1625 N. Central Ave., Phoenix, AZ, 85004",
+   "region": "PHOENIX",
+   "category": "SEASONAL",
+   "summary": "Come watch Kermit the Frog star as Bob Cratchit, the put-upon clerk to the miserly Ebenezer Scrooge (Michael Caine).",
+   "description": "Come watch Kermit the Frog star as Bob Cratchit, the put-upon clerk to the miserly Ebenezer Scrooge (Michael Caine). Gonzo steps in as Charles Dickens to narrate the story with the help of Rizzo the Rat, while the beloved cast features Miss Piggy as Emily Cratchit, Fozzie Bear as Fozziwig, and Robin the Frog as Tiny Tim. When Scrooge receives visits from the ghosts of Christmas Past, Present, and Yet to Come, they attempt to show him the error of his self-serving ways—though the miserable old man seems entirely past redemption.",
+   "url": "https://azparenting.com/event/films-at-phxart-a-muppet-christmas-carol/",
+   "image": "https://azparenting.com/wp-content/uploads/2022/03/phxart1-scaled-e1672600414867.jpeg",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "Phoenix Art Museum, 1625 N. Central Ave., Phoenix, AZ, 85004",
+   "calendar": {
+    "allDay": false,
+    "start": "2026-12-24T01:00:00Z",
+    "end": "2026-12-24T03:00:00Z",
+    "notes": "Come watch Kermit the Frog star as Bob Cratchit, the put-upon clerk to the miserly Ebenezer Scrooge (Michael Caine).\n\nhttps://azparenting.com/event/films-at-phxart-a-muppet-christmas-carol/"
+   },
+   "firstSeen": "2026-12-08T00:36:51Z"
   },
   {
    "id": "e7c3664e55",
@@ -1565,6 +1398,35 @@
     "notes": "Join us every Friday from 9 a.m.\n\nhttps://www.carefree.org/events"
    },
    "firstSeen": "2026-10-16T07:58:53Z"
+  },
+  {
+   "id": "6a9f6e3439",
+   "series": "0acfd53676",
+   "title": "Fiesta Bowl Parade",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "startMinute": 600,
+   "endMinute": 780,
+   "dates": "Sat, Jan 2",
+   "time": "10 AM–1 PM",
+   "place": "Central Phoenix",
+   "placeLines": "Central Phoenix",
+   "region": "PHOENIX",
+   "category": "CULTURAL",
+   "url": "https://www.phoenix.gov/calendar/city-manager-events/fiesta-bowl-parade.html",
+   "image": "https://www.phoenix.gov/content/dam/phoenix/majoreventssite/mediaassets/Slider_023.png",
+   "imageCredit": "City of Phoenix",
+   "sources": [
+    "City of Phoenix"
+   ],
+   "map": "Central Phoenix, AZ",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-02T17:00:00Z",
+    "end": "2027-01-02T20:00:00Z",
+    "notes": "https://www.phoenix.gov/calendar/city-manager-events/fiesta-bowl-parade.html"
+   },
+   "firstSeen": "2026-12-08T00:36:51Z"
   },
   {
    "id": "0d1d13e479",

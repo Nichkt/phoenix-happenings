@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Phoenix Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6a9f6e3439-phoenix-happenings@nichkt.github.io
+DTSTAMP:20261208T003651Z
+SEQUENCE:0
+DTSTART:20270102T170000Z
+DTEND:20270102T200000Z
+SUMMARY:Fiesta Bowl Parade
+LOCATION:Central Phoenix\, AZ
+DESCRIPTION:https://www.phoenix.gov/calendar/city-manager-events/fiesta-bow
+ l-parade.html
+URL:https://www.phoenix.gov/calendar/city-manager-events/fiesta-bowl-parade
+ .html
+END:VEVENT
+END:VCALENDAR

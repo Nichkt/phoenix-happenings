@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Phoenix Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:345170807b-phoenix-happenings@nichkt.github.io
+DTSTAMP:20261208T003651Z
+SEQUENCE:0
+DTSTART:20261224T010000Z
+DTEND:20261224T030000Z
+SUMMARY:Films at PhxArt: A Muppet Christmas Carol
+LOCATION:Phoenix Art Museum\, 1625 N. Central Ave.\, Phoenix\, AZ\, 85004
+DESCRIPTION:Come watch Kermit the Frog star as Bob Cratchit\, the put-upon 
+ clerk to the miserly Ebenezer Scrooge (Michael Caine).\n\nhttps://azparent
+ ing.com/event/films-at-phxart-a-muppet-christmas-carol/
+URL:https://azparenting.com/event/films-at-phxart-a-muppet-christmas-carol/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Phoenix Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:598c677c41-phoenix-happenings@nichkt.github.io
+DTSTAMP:20261208T003651Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261214
+TRANSP:TRANSPARENT
+SUMMARY:Michaels Hosts Screen-Free Holiday Crafting
+LOCATION:Michaels\, AZ
+DESCRIPTION:Michaels is hosting a series of festive\, in-store crafting eve
+ nts throughout November and December\, offering opportunities to make pers
+ onalized holiday…\n\nhttps://azparenting.com/event/michaels-hosts-screen
+ -free-holiday-crafting/2026-12-12/
+URL:https://azparenting.com/event/michaels-hosts-screen-free-holiday-crafti
+ ng/2026-12-12/
+END:VEVENT
+END:VCALENDAR
