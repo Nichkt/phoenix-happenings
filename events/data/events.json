@@ -3,10 +3,10 @@
  "app": "Phoenix Happenings",
  "area": "Phoenix",
  "zone": "America/Phoenix",
- "generatedAt": "2026-12-08T00:36:51Z",
+ "generatedAt": "2026-12-08T22:29:03Z",
  "since": "2026-10-16T07:58:53Z",
- "from": "2026-12-07",
- "until": "2027-03-01",
+ "from": "2026-12-08",
+ "until": "2027-03-02",
  "regions": [
   {
    "id": "PHOENIX",
@@ -192,16 +192,16 @@
    "changed": "2026-12-02T09:09:00Z"
   },
   {
-   "id": "b7714efa66",
+   "id": "8974de328e",
    "series": "0cdcd4f74b",
    "title": "2026 Guide to AZ Holiday Happenings",
-   "start": "2026-12-05",
+   "start": "2026-12-06",
    "end": "2027-01-03",
-   "dates": "Dec 5–Jan 3",
+   "dates": "Dec 6–Jan 3",
    "category": "SEASONAL",
    "summary": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.",
    "description": "Your 2026 Guide to Holiday Events\n\nArizona is full of holiday cheer this time of year. Join these local events for a fun-filled holiday season!\n\nView the entire guide here: azparenting.com/2026-holiday-events/\n\nEvents are subject to change, and some sell out, so we encourage you to check event websites before planning your visit.",
-   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-05/",
+   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-06/",
    "image": "https://azparenting.com/wp-content/uploads/2025/11/AZP_Slider_5-2-1.jpg",
    "imageCredit": "Arizona Parenting",
    "sources": [
@@ -209,11 +209,11 @@
    ],
    "calendar": {
     "allDay": true,
-    "start": "2026-12-05",
+    "start": "2026-12-06",
     "end": "2027-01-04",
-    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-05/"
+    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-06/"
    },
-   "firstSeen": "2026-12-08T00:36:51Z"
+   "firstSeen": "2026-12-08T22:29:03Z"
   },
   {
    "id": "73c8142489",
