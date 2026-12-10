@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Phoenix Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:01ecba9ce6-phoenix-happenings@nichkt.github.io
+DTSTAMP:20261210T013526Z
+SEQUENCE:0
+DTSTART:20261212T150000Z
+DTEND:20261212T190000Z
+SUMMARY:Heritage District Farmers Market
+LOCATION:Heritage District (University Building)\, AZ
+DESCRIPTION:Downtown Gilbert farmers' market featuring Arizona growers\, lo
+ cal vendors\, and food trucks on Saturdays in the Heritage District.\n\nht
+ tps://www.discovergilbert.com/events/heritage-district-farmers-market/
+URL:https://www.discovergilbert.com/events/heritage-district-farmers-market
+ /
+END:VEVENT
+END:VCALENDAR

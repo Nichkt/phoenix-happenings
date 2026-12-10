@@ -3,10 +3,10 @@
  "app": "Phoenix Happenings",
  "area": "Phoenix",
  "zone": "America/Phoenix",
- "generatedAt": "2026-12-08T22:29:03Z",
+ "generatedAt": "2026-12-10T01:35:26Z",
  "since": "2026-10-16T07:58:53Z",
- "from": "2026-12-08",
- "until": "2027-03-02",
+ "from": "2026-12-09",
+ "until": "2027-03-03",
  "regions": [
   {
    "id": "PHOENIX",
@@ -95,7 +95,7 @@
   },
   {
    "name": "Children's Museum of Phoenix",
-   "events": 6
+   "events": 7
   },
   {
    "name": "City of Apache Junction",
@@ -115,7 +115,7 @@
   },
   {
    "name": "Discover Gilbert",
-   "events": 5
+   "events": 12
   },
   {
    "name": "Musical Instrument Museum",
@@ -192,16 +192,16 @@
    "changed": "2026-12-02T09:09:00Z"
   },
   {
-   "id": "8974de328e",
+   "id": "3a24b8bf24",
    "series": "0cdcd4f74b",
    "title": "2026 Guide to AZ Holiday Happenings",
-   "start": "2026-12-06",
+   "start": "2026-12-07",
    "end": "2027-01-03",
-   "dates": "Dec 6–Jan 3",
+   "dates": "Dec 7–Jan 3",
    "category": "SEASONAL",
    "summary": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.",
    "description": "Your 2026 Guide to Holiday Events\n\nArizona is full of holiday cheer this time of year. Join these local events for a fun-filled holiday season!\n\nView the entire guide here: azparenting.com/2026-holiday-events/\n\nEvents are subject to change, and some sell out, so we encourage you to check event websites before planning your visit.",
-   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-06/",
+   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-07/",
    "image": "https://azparenting.com/wp-content/uploads/2025/11/AZP_Slider_5-2-1.jpg",
    "imageCredit": "Arizona Parenting",
    "sources": [
@@ -209,11 +209,11 @@
    ],
    "calendar": {
     "allDay": true,
-    "start": "2026-12-06",
+    "start": "2026-12-07",
     "end": "2027-01-04",
-    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-06/"
+    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-07/"
    },
-   "firstSeen": "2026-12-08T22:29:03Z"
+   "firstSeen": "2026-12-10T01:35:26Z"
   },
   {
    "id": "73c8142489",
@@ -453,6 +453,36 @@
     "notes": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public.\n\nhttps://www.discovergilbert.com/events/gilbert-art-walk/"
    },
    "firstSeen": "2026-11-29T19:26:14Z"
+  },
+  {
+   "id": "01ecba9ce6",
+   "series": "199b910d7b",
+   "title": "Heritage District Farmers Market",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "startMinute": 480,
+   "endMinute": 720,
+   "dates": "Sat, Dec 12",
+   "time": "8 AM–12 PM",
+   "place": "Heritage District (University Building)",
+   "placeLines": "Heritage District (University Building)",
+   "region": "EAST_VALLEY",
+   "category": "FARMERS",
+   "summary": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.",
+   "url": "https://www.discovergilbert.com/events/heritage-district-farmers-market/",
+   "image": "https://www.discovergilbert.com/wp-content/uploads/2025/10/2026-5-Discover-Gilbert-Heritage-District-03759-scaled.jpg",
+   "imageCredit": "Discover Gilbert",
+   "sources": [
+    "Discover Gilbert"
+   ],
+   "map": "Heritage District (University Building), AZ",
+   "calendar": {
+    "allDay": false,
+    "start": "2026-12-12T15:00:00Z",
+    "end": "2026-12-12T19:00:00Z",
+    "notes": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.\n\nhttps://www.discovergilbert.com/events/heritage-district-farmers-market/"
+   },
+   "firstSeen": "2026-12-10T01:35:26Z"
   },
   {
    "id": "ba4211db32",
@@ -941,6 +971,36 @@
    "firstSeen": "2026-12-05T19:24:31Z"
   },
   {
+   "id": "261f7b34df",
+   "series": "199b910d7b",
+   "title": "Heritage District Farmers Market",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "startMinute": 480,
+   "endMinute": 720,
+   "dates": "Sat, Dec 19",
+   "time": "8 AM–12 PM",
+   "place": "Heritage District (University Building)",
+   "placeLines": "Heritage District (University Building)",
+   "region": "EAST_VALLEY",
+   "category": "FARMERS",
+   "summary": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.",
+   "url": "https://www.discovergilbert.com/events/heritage-district-farmers-market/",
+   "image": "https://www.discovergilbert.com/wp-content/uploads/2025/10/2026-5-Discover-Gilbert-Heritage-District-03759-scaled.jpg",
+   "imageCredit": "Discover Gilbert",
+   "sources": [
+    "Discover Gilbert"
+   ],
+   "map": "Heritage District (University Building), AZ",
+   "calendar": {
+    "allDay": false,
+    "start": "2026-12-19T15:00:00Z",
+    "end": "2026-12-19T19:00:00Z",
+    "notes": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.\n\nhttps://www.discovergilbert.com/events/heritage-district-farmers-market/"
+   },
+   "firstSeen": "2026-12-10T01:35:26Z"
+  },
+  {
    "id": "c0f27b04ac",
    "series": "b8cde7274c",
    "title": "Michaels Hosts Screen-Free Holiday Crafting",
@@ -1100,10 +1160,10 @@
    "series": "4fb3ff4144",
    "title": "Kwanzaa Placemat",
    "start": "2026-12-21",
-   "end": "2026-12-30",
+   "end": "2026-12-23",
    "startMinute": 540,
    "endMinute": 960,
-   "dates": "Dec 21–30",
+   "dates": "Dec 21–23",
    "time": "9 AM–4 PM",
    "place": "Children’s Museum of Phoenix",
    "placeLines": "Children’s Museum of Phoenix\n215 N. 7th Street, Phoenix, AZ, 85034",
@@ -1120,10 +1180,12 @@
    "calendar": {
     "allDay": true,
     "start": "2026-12-21",
-    "end": "2026-12-31",
+    "end": "2026-12-24",
     "notes": "Hours: 9 AM–4 PM\n\nMake a place mat to decorate your Kwanzaa celebration table.\n\nhttps://childrensmuseumofphoenix.org/event/kwanzaa-placemat/2026-12-21/"
    },
-   "firstSeen": "2026-11-26T20:17:42Z"
+   "firstSeen": "2026-11-26T20:17:42Z",
+   "revision": 1,
+   "changed": "2026-12-10T01:35:26Z"
   },
   {
    "id": "345170807b",
@@ -1214,6 +1276,66 @@
     "notes": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nhttps://azparenting.com/event/the-night-before-christmas-2/2026-12-26/1/"
    },
    "firstSeen": "2026-12-02T09:09:00Z"
+  },
+  {
+   "id": "352cba73c2",
+   "series": "199b910d7b",
+   "title": "Heritage District Farmers Market",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "startMinute": 480,
+   "endMinute": 720,
+   "dates": "Sat, Dec 26",
+   "time": "8 AM–12 PM",
+   "place": "Heritage District (University Building)",
+   "placeLines": "Heritage District (University Building)",
+   "region": "EAST_VALLEY",
+   "category": "FARMERS",
+   "summary": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.",
+   "url": "https://www.discovergilbert.com/events/heritage-district-farmers-market/",
+   "image": "https://www.discovergilbert.com/wp-content/uploads/2025/10/2026-5-Discover-Gilbert-Heritage-District-03759-scaled.jpg",
+   "imageCredit": "Discover Gilbert",
+   "sources": [
+    "Discover Gilbert"
+   ],
+   "map": "Heritage District (University Building), AZ",
+   "calendar": {
+    "allDay": false,
+    "start": "2026-12-26T15:00:00Z",
+    "end": "2026-12-26T19:00:00Z",
+    "notes": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.\n\nhttps://www.discovergilbert.com/events/heritage-district-farmers-market/"
+   },
+   "firstSeen": "2026-12-10T01:35:26Z"
+  },
+  {
+   "id": "e474bb6c5b",
+   "series": "4fb3ff4144",
+   "title": "Kwanzaa Placemat",
+   "start": "2026-12-26",
+   "end": "2026-12-30",
+   "startMinute": 540,
+   "endMinute": 960,
+   "dates": "Dec 26–30",
+   "time": "9 AM–4 PM",
+   "place": "Children’s Museum of Phoenix",
+   "placeLines": "Children’s Museum of Phoenix\n215 N. 7th Street, Phoenix, AZ, 85034",
+   "region": "PHOENIX",
+   "category": "SEASONAL",
+   "kids": true,
+   "summary": "Make a place mat to decorate your Kwanzaa celebration table.",
+   "description": "Make a place mat to decorate your Kwanzaa celebration table. These simple-to-make woven construction paper place mats represent a straw place mat (called mkeka in Swahili).",
+   "url": "https://childrensmuseumofphoenix.org/event/kwanzaa-placemat/2026-12-26/",
+   "sources": [
+    "Children's Museum of Phoenix"
+   ],
+   "map": "Children’s Museum of Phoenix, 215 N. 7th Street, Phoenix, AZ, 85034",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-26",
+    "end": "2026-12-31",
+    "notes": "Hours: 9 AM–4 PM\n\nMake a place mat to decorate your Kwanzaa celebration table.\n\nhttps://childrensmuseumofphoenix.org/event/kwanzaa-placemat/2026-12-26/"
+   },
+   "firstSeen": "2026-12-10T01:35:26Z"
   },
   {
    "id": "9da882f2aa",
@@ -1323,7 +1445,7 @@
    "category": "COMMUNITY",
    "kids": true,
    "summary": "Ring in the New Year at the Museum during our joyous Happy Noon Year Celebration!",
-   "description": "Ring in the New Year at the Museum during our joyous Happy Noon Year Celebration!\n\nTWO EXCLUSIVE EVENTS TO CHOOSE FROM:\n\n9:00am-Noon or 1:00pm-4:00pm\n\nSip sparkling cider, move & groove on the dance floor, create a colorful noisemaker, and count down to our festive balloon drop!\n\nTICKETS FOR THIS SPECIAL EVENT will be $29 per non-member and $10 per Museum member. Tickets to our Happy Noon Year Celebration must be purchased online in advance. Capacity is limited.\n\nBUY TICKETS!\n\nGeneral admission tickets will not be valid or accepted on December 31st due to our Happy Noon Year Celebration. If you’d like to visit the Museum on December 31st, you must purchase a Happy Noon Year Celebration special event ticket. On sale soon.",
+   "description": "Ring in the New Year at the Museum during our joyous Happy Noon Year Celebration!\n\nTWO EXCLUSIVE EVENTS TO CHOOSE FROM:\n\n9:00am-Noon or 1:00pm-4:00pm\n\nSip sparkling cider, move & groove on the dance floor, create a colorful noisemaker, and count down to our festive balloon drop!\n\nTICKETS FOR THIS SPECIAL EVENT will be $29 per non-member and $10 per Museum member. Tickets to our Happy Noon Year Celebration must be purchased online in advance. Capacity is limited.\n\nBUY TICKETS!\n\nGeneral admission tickets will not be valid or accepted on December 31st due to our Happy Noon Year Celebration. If you’d like to visit the Museum on December 31st, you must purchase a Happy Noon Year Celebration special event ticket.",
    "url": "https://childrensmuseumofphoenix.org/event/happy-noon-year-celebration/",
    "image": "https://childrensmuseumofphoenix.org/wp-content/uploads/2026/12/HappyNOONyear-768x769.png",
    "imageCredit": "Children's Museum of Phoenix",
@@ -1398,6 +1520,36 @@
     "notes": "Join us every Friday from 9 a.m.\n\nhttps://www.carefree.org/events"
    },
    "firstSeen": "2026-10-16T07:58:53Z"
+  },
+  {
+   "id": "d43a1a18d8",
+   "series": "199b910d7b",
+   "title": "Heritage District Farmers Market",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "startMinute": 480,
+   "endMinute": 720,
+   "dates": "Sat, Jan 2",
+   "time": "8 AM–12 PM",
+   "place": "Heritage District (University Building)",
+   "placeLines": "Heritage District (University Building)",
+   "region": "EAST_VALLEY",
+   "category": "FARMERS",
+   "summary": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.",
+   "url": "https://www.discovergilbert.com/events/heritage-district-farmers-market/",
+   "image": "https://www.discovergilbert.com/wp-content/uploads/2025/10/2026-5-Discover-Gilbert-Heritage-District-03759-scaled.jpg",
+   "imageCredit": "Discover Gilbert",
+   "sources": [
+    "Discover Gilbert"
+   ],
+   "map": "Heritage District (University Building), AZ",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-02T15:00:00Z",
+    "end": "2027-01-02T19:00:00Z",
+    "notes": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.\n\nhttps://www.discovergilbert.com/events/heritage-district-farmers-market/"
+   },
+   "firstSeen": "2026-12-10T01:35:26Z"
   },
   {
    "id": "6a9f6e3439",
@@ -1521,6 +1673,36 @@
     "notes": "Join us every Friday from 9 a.m.\n\nhttps://www.carefree.org/events"
    },
    "firstSeen": "2026-10-16T07:58:53Z"
+  },
+  {
+   "id": "5136753598",
+   "series": "199b910d7b",
+   "title": "Heritage District Farmers Market",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "startMinute": 480,
+   "endMinute": 720,
+   "dates": "Sat, Jan 9",
+   "time": "8 AM–12 PM",
+   "place": "Heritage District (University Building)",
+   "placeLines": "Heritage District (University Building)",
+   "region": "EAST_VALLEY",
+   "category": "FARMERS",
+   "summary": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.",
+   "url": "https://www.discovergilbert.com/events/heritage-district-farmers-market/",
+   "image": "https://www.discovergilbert.com/wp-content/uploads/2025/10/2026-5-Discover-Gilbert-Heritage-District-03759-scaled.jpg",
+   "imageCredit": "Discover Gilbert",
+   "sources": [
+    "Discover Gilbert"
+   ],
+   "map": "Heritage District (University Building), AZ",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-09T15:00:00Z",
+    "end": "2027-01-09T19:00:00Z",
+    "notes": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.\n\nhttps://www.discovergilbert.com/events/heritage-district-farmers-market/"
+   },
+   "firstSeen": "2026-12-10T01:35:26Z"
   },
   {
    "id": "7c59b2fe49",
@@ -1710,6 +1892,36 @@
    "firstSeen": "2026-10-23T15:47:42Z"
   },
   {
+   "id": "818a286be8",
+   "series": "199b910d7b",
+   "title": "Heritage District Farmers Market",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "startMinute": 480,
+   "endMinute": 720,
+   "dates": "Sat, Jan 16",
+   "time": "8 AM–12 PM",
+   "place": "Heritage District (University Building)",
+   "placeLines": "Heritage District (University Building)",
+   "region": "EAST_VALLEY",
+   "category": "FARMERS",
+   "summary": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.",
+   "url": "https://www.discovergilbert.com/events/heritage-district-farmers-market/",
+   "image": "https://www.discovergilbert.com/wp-content/uploads/2025/10/2026-5-Discover-Gilbert-Heritage-District-03759-scaled.jpg",
+   "imageCredit": "Discover Gilbert",
+   "sources": [
+    "Discover Gilbert"
+   ],
+   "map": "Heritage District (University Building), AZ",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-16T15:00:00Z",
+    "end": "2027-01-16T19:00:00Z",
+    "notes": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.\n\nhttps://www.discovergilbert.com/events/heritage-district-farmers-market/"
+   },
+   "firstSeen": "2026-12-10T01:35:26Z"
+  },
+  {
    "id": "ebd48f0d35",
    "series": "abf6e8470d",
    "title": "Celebrate Mariachi",
@@ -1830,6 +2042,36 @@
     "notes": "Hours: 10 AM–10 PM\n\nWe’re introducing six weekends of vibrant live music from day into night, festive food and drinks, hands-on adventures and breathtaking desert beauty.\n\nhttps://dbg.org/events/desert-sol-festival/2027-01-22/"
    },
    "firstSeen": "2026-11-16T21:06:59Z"
+  },
+  {
+   "id": "4916229e60",
+   "series": "199b910d7b",
+   "title": "Heritage District Farmers Market",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "startMinute": 480,
+   "endMinute": 720,
+   "dates": "Sat, Jan 23",
+   "time": "8 AM–12 PM",
+   "place": "Heritage District (University Building)",
+   "placeLines": "Heritage District (University Building)",
+   "region": "EAST_VALLEY",
+   "category": "FARMERS",
+   "summary": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.",
+   "url": "https://www.discovergilbert.com/events/heritage-district-farmers-market/",
+   "image": "https://www.discovergilbert.com/wp-content/uploads/2025/10/2026-5-Discover-Gilbert-Heritage-District-03759-scaled.jpg",
+   "imageCredit": "Discover Gilbert",
+   "sources": [
+    "Discover Gilbert"
+   ],
+   "map": "Heritage District (University Building), AZ",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-23T15:00:00Z",
+    "end": "2027-01-23T19:00:00Z",
+    "notes": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.\n\nhttps://www.discovergilbert.com/events/heritage-district-farmers-market/"
+   },
+   "firstSeen": "2026-12-10T01:35:26Z"
   },
   {
    "id": "f526e8e4c0",
