@@ -5,10 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:73c8142489-phoenix-happenings@nichkt.github.io
-DTSTAMP:20261211T043043Z
-SEQUENCE:1
-LAST-MODIFIED:20261211T043043Z
-DTSTART;VALUE=DATE:20261208
+DTSTAMP:20261212T042034Z
+SEQUENCE:2
+LAST-MODIFIED:20261212T042034Z
+DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
 SUMMARY:3D Christmas Trees
@@ -16,8 +16,8 @@ LOCATION:Children’s Museum of Phoenix\, 215 N. 7th Street\, Phoenix\, AZ\
  , 85034
 DESCRIPTION:Hours: 9 AM–4 PM\n\nCreate and decorate your very own 3D Chri
  stmas Tree!\n\nhttps://childrensmuseumofphoenix.org/event/3d-christmas-tre
- es/2026-12-08/
+ es/2026-12-09/
 URL:https://childrensmuseumofphoenix.org/event/3d-christmas-trees/2026-12-0
- 8/
+ 9/
 END:VEVENT
 END:VCALENDAR

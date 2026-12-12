@@ -5,16 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:f2e0d4c1c6-phoenix-happenings@nichkt.github.io
-DTSTAMP:20261211T043043Z
-SEQUENCE:0
-DTSTART:20270304T170000Z
-DTEND:20270304T180000Z
+DTSTAMP:20261212T042034Z
+SEQUENCE:1
+LAST-MODIFIED:20261212T042034Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270306
+TRANSP:TRANSPARENT
 SUMMARY:The Night Before Christmas
 LOCATION:The Great Arizona Puppet Theater\, 302 W. Latham St.\, Phoenix\, A
  Z
-DESCRIPTION:A joyful celebration of Christmas with multiple stories\, lots 
- of music\, and an amazing array of puppets.\n\nhttps://azparenting.com/eve
- nt/the-night-before-christmas-2/2027-03-04/
+DESCRIPTION:Hours: 10 AM\n\nA joyful celebration of Christmas with multiple
+  stories\, lots of music\, and an amazing array of puppets.\n\nhttps://azp
+ arenting.com/event/the-night-before-christmas-2/2027-03-04/
 URL:https://azparenting.com/event/the-night-before-christmas-2/2027-03-04/
 END:VEVENT
 END:VCALENDAR

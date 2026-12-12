@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Phoenix Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5a0a4f1645-phoenix-happenings@nichkt.github.io
+DTSTAMP:20261212T042034Z
+SEQUENCE:0
+DTSTART:20270107T010000Z
+DTEND:20270107T023000Z
+SUMMARY:New Year\, Bluey Cheer!
+LOCATION:Westgate Entertainment District\, 6751 N. Sunset Blvd.\, Glendale\
+ , 85305
+DESCRIPTION:Kick off the new year with Bluey and Bingo!\n\nhttps://azparent
+ ing.com/event/new-year-bluey-cheer/
+URL:https://azparenting.com/event/new-year-bluey-cheer/
+END:VEVENT
+END:VCALENDAR

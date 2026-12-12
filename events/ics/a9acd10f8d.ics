@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Phoenix Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a9acd10f8d-phoenix-happenings@nichkt.github.io
+DTSTAMP:20261212T042034Z
+SEQUENCE:0
+DTSTART:20261224T010000Z
+DTEND:20261224T023000Z
+SUMMARY:Westgate Wednesdays Holiday Edition
+LOCATION:Westgate Entertainment District\, 6751 N. Sunset Blvd.\, Glendale\
+ , 85305
+DESCRIPTION:Wednesdays in the West Valley just got a whole lot merrier!\n\n
+ https://azparenting.com/event/westgate-wednesdays-holiday-edition/2026-12-
+ 23/
+URL:https://azparenting.com/event/westgate-wednesdays-holiday-edition/2026-
+ 12-23/
+END:VEVENT
+END:VCALENDAR

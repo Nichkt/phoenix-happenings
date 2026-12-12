@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Phoenix Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d1926f2718-phoenix-happenings@nichkt.github.io
+DTSTAMP:20261212T042034Z
+SEQUENCE:0
+DTSTART:20261213T140000Z
+DTEND:20261213T150000Z
+SUMMARY:Santa Hustle
+LOCATION:Westgate Entertainment District\, 6751 N. Sunset Blvd.\, Glendale\
+ , 85305
+DESCRIPTION:Santa Hustle is a festive holiday-themed race series that turns
+  a traditional 5K\, 10K\, or half marathon into a full-on Christmas celebr
+ ation.\n\nhttps://azparenting.com/event/santa-hustle/
+URL:https://azparenting.com/event/santa-hustle/
+END:VEVENT
+END:VCALENDAR
