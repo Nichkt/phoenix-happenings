@@ -3,10 +3,10 @@
  "app": "Phoenix Happenings",
  "area": "Phoenix",
  "zone": "America/Phoenix",
- "generatedAt": "2026-12-12T04:20:34Z",
+ "generatedAt": "2026-12-13T03:02:39Z",
  "since": "2026-10-16T07:58:53Z",
- "from": "2026-12-11",
- "until": "2027-03-05",
+ "from": "2026-12-12",
+ "until": "2027-03-06",
  "regions": [
   {
    "id": "PHOENIX",
@@ -115,7 +115,7 @@
   },
   {
    "name": "Discover Gilbert",
-   "events": 13
+   "events": 11
   },
   {
    "name": "Musical Instrument Museum",
@@ -127,7 +127,7 @@
   },
   {
    "name": "Town of Carefree",
-   "events": 15
+   "events": 13
   },
   {
    "name": "Willo Historic District",
@@ -162,46 +162,16 @@
    "firstSeen": "2026-12-04T19:48:13Z"
   },
   {
-   "id": "06032bfbfd",
-   "series": "ed1acb7c0b",
-   "title": "Chanukah in Carefree",
-   "start": "2026-12-04",
-   "end": "2026-12-11",
-   "startMinute": 1050,
-   "dates": "Dec 4–11",
-   "time": "5:30 PM",
-   "place": "Carefree",
-   "placeLines": "101 Easy St, Carefree, AZ 85377, USA",
-   "region": "NORTH",
-   "category": "SEASONAL",
-   "summary": "For a decade, Chanukah in Carefree has brought neighbors, friends and families together beneath the desert sky to celebrate holiday traditions and community…",
-   "description": "For a decade, Chanukah in Carefree has brought neighbors, friends and families together beneath the desert sky to celebrate holiday traditions and community spirit. This year, the wonderful celebration returns to the Sanderson Lincoln Pavilion December 4–11 at 5:30 p.m. each evening for its 10th anniversary!\n\nEnjoy eight evenings of Chanukiah lightings, live music, traditional holiday treats, family-friendly activities and special anniversary festivities, with each night offering a unique experience hosted by local organizations and congregations.\n\nThis year's celebration also supports the Phoenix Holocaust Association, the 2026 Spirit in Giving recipient. On Thursday, Dec. 10, Holocaust survivor Dr. Mark Olsky, recently featured on 60 Minutes, will share his remarkable story. All proceeds from the silent auction and seventh-night raffles will benefit the organization's efforts in remembrance and education.\n\nEight Nights of Celebration:\n\n• Friday, Dec. 4: Rocking Chanukah Shabbat & 10th Anniversary Celebration\n\n• Saturday, Dec. 5: Chanukah Havdalah\n\n• Sunday, Dec. 6: Kids Light Up the Night\n\n• Monday, Dec. 7: Community Night & 10th Anniversary Celebration\n\n• Tuesday, Dec. 8: Community Family Night\n\n• Wednesday, Dec. 9: Family Chanukah Celebration\n\n• Thursday, Dec. 10: Phoenix Holocaust Association Presents Dr. Mark Olsky & Silent Auction\n\n• Friday, Dec. 11: Chanukah Shabbat & Final Night Celebration\n\nEveryone is welcome to experience the music, traditions and meaningful…",
-   "url": "https://www.carefree.org/events",
-   "sources": [
-    "Town of Carefree"
-   ],
-   "map": "101 Easy St, Carefree, AZ 85377, USA",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-04",
-    "end": "2026-12-12",
-    "notes": "Hours: 5:30 PM\n\nFor a decade, Chanukah in Carefree has brought neighbors, friends and families together beneath the desert sky to celebrate holiday traditions and community…\n\nhttps://www.carefree.org/events"
-   },
-   "firstSeen": "2026-10-16T07:58:53Z",
-   "revision": 1,
-   "changed": "2026-12-02T09:09:00Z"
-  },
-  {
-   "id": "b8fadce78a",
+   "id": "823fd43014",
    "series": "0cdcd4f74b",
    "title": "2026 Guide to AZ Holiday Happenings",
-   "start": "2026-12-09",
+   "start": "2026-12-10",
    "end": "2027-01-03",
-   "dates": "Dec 9–Jan 3",
+   "dates": "Dec 10–Jan 3",
    "category": "SEASONAL",
    "summary": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.",
    "description": "Your 2026 Guide to Holiday Events\n\nArizona is full of holiday cheer this time of year. Join these local events for a fun-filled holiday season!\n\nView the entire guide here: azparenting.com/2026-holiday-events/\n\nEvents are subject to change, and some sell out, so we encourage you to check event websites before planning your visit.",
-   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-09/",
+   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-10/",
    "image": "https://azparenting.com/wp-content/uploads/2025/11/AZP_Slider_5-2-1.jpg",
    "imageCredit": "Arizona Parenting",
    "sources": [
@@ -209,42 +179,11 @@
    ],
    "calendar": {
     "allDay": true,
-    "start": "2026-12-09",
+    "start": "2026-12-10",
     "end": "2027-01-04",
-    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-09/"
+    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-10/"
    },
-   "firstSeen": "2026-12-12T04:20:34Z"
-  },
-  {
-   "id": "73c8142489",
-   "series": "3b53a40f95",
-   "title": "3D Christmas Trees",
-   "start": "2026-12-09",
-   "end": "2026-12-13",
-   "startMinute": 540,
-   "endMinute": 960,
-   "dates": "Dec 9–13",
-   "time": "9 AM–4 PM",
-   "place": "Children’s Museum of Phoenix",
-   "placeLines": "Children’s Museum of Phoenix\n215 N. 7th Street, Phoenix, AZ, 85034",
-   "region": "PHOENIX",
-   "category": "SEASONAL",
-   "kids": true,
-   "summary": "Create and decorate your very own 3D Christmas Tree!",
-   "url": "https://childrensmuseumofphoenix.org/event/3d-christmas-trees/2026-12-09/",
-   "sources": [
-    "Children's Museum of Phoenix"
-   ],
-   "map": "Children’s Museum of Phoenix, 215 N. 7th Street, Phoenix, AZ, 85034",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-09",
-    "end": "2026-12-14",
-    "notes": "Hours: 9 AM–4 PM\n\nCreate and decorate your very own 3D Christmas Tree!\n\nhttps://childrensmuseumofphoenix.org/event/3d-christmas-trees/2026-12-09/"
-   },
-   "firstSeen": "2026-11-25T20:32:03Z",
-   "revision": 2,
-   "changed": "2026-12-12T04:20:34Z"
+   "firstSeen": "2026-12-13T03:02:39Z"
   },
   {
    "id": "900d722b1a",
@@ -277,33 +216,35 @@
    "firstSeen": "2026-12-02T09:09:00Z"
   },
   {
-   "id": "f1e843cd7a",
-   "series": "2b89e34a34",
-   "title": "Carefree Friday Farmers Market",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
+   "id": "73c8142489",
+   "series": "3b53a40f95",
+   "title": "3D Christmas Trees",
+   "start": "2026-12-10",
+   "end": "2026-12-13",
    "startMinute": 540,
-   "endMinute": 780,
-   "dates": "Fri, Dec 11",
-   "time": "9 AM–1 PM",
-   "place": "Carefree",
-   "placeLines": "101 Easy St, Carefree, AZ 85377, USA",
-   "region": "NORTH",
-   "category": "FARMERS",
-   "summary": "Join us every Friday from 9 a.m.",
-   "description": "Join us every Friday from 9 a.m. - 1 p.m. (October - May) in the Carefree Desert Gardens and Sanderson Lincoln Pavilion!\n\nMeet local vendors at our Carefree Town Center and explore a variety of fresh produce, delectable baked goods, handcrafted jewelry, unique home goods, and so much more.\n\nFrom your grocery essentials to several handmade accessories our Carefree Famers Market has it all!\n\nLearn More at https://www.instagram.com/carefreefarmersmarket?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw%3D%3D",
-   "url": "https://www.carefree.org/events",
+   "endMinute": 960,
+   "dates": "Dec 10–13",
+   "time": "9 AM–4 PM",
+   "place": "Children’s Museum of Phoenix",
+   "placeLines": "Children’s Museum of Phoenix\n215 N. 7th Street, Phoenix, AZ, 85034",
+   "region": "PHOENIX",
+   "category": "SEASONAL",
+   "kids": true,
+   "summary": "Create and decorate your very own 3D Christmas Tree!",
+   "url": "https://childrensmuseumofphoenix.org/event/3d-christmas-trees/2026-12-10/",
    "sources": [
-    "Town of Carefree"
+    "Children's Museum of Phoenix"
    ],
-   "map": "101 Easy St, Carefree, AZ 85377, USA",
+   "map": "Children’s Museum of Phoenix, 215 N. 7th Street, Phoenix, AZ, 85034",
    "calendar": {
-    "allDay": false,
-    "start": "2026-12-11T16:00:00Z",
-    "end": "2026-12-11T20:00:00Z",
-    "notes": "Join us every Friday from 9 a.m.\n\nhttps://www.carefree.org/events"
+    "allDay": true,
+    "start": "2026-12-10",
+    "end": "2026-12-14",
+    "notes": "Hours: 9 AM–4 PM\n\nCreate and decorate your very own 3D Christmas Tree!\n\nhttps://childrensmuseumofphoenix.org/event/3d-christmas-trees/2026-12-10/"
    },
-   "firstSeen": "2026-10-16T07:58:53Z"
+   "firstSeen": "2026-11-25T20:32:03Z",
+   "revision": 3,
+   "changed": "2026-12-13T03:02:39Z"
   },
   {
    "id": "8e0a8a3177",
@@ -337,36 +278,6 @@
    "firstSeen": "2026-10-23T15:47:42Z"
   },
   {
-   "id": "06b4e0a376",
-   "series": "c4f0a732ee",
-   "title": "Made with Love Market: Merry & Bright",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "dates": "Dec 12–13",
-   "place": "Gilbert Civic Center Plaza",
-   "placeLines": "Gilbert Civic Center Plaza",
-   "region": "EAST_VALLEY",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "Get into the holiday spirit at this festive market featuring 100+ local vendors, delicious food trucks, exclusive door buster deals, and fun freebies…",
-   "description": "Get into the holiday spirit at this festive market featuring 100+ local vendors, delicious food trucks, exclusive door buster deals, and fun freebies throughout the event. Capture the season with festive photo opportunities, while little ones enjoy kid-friendly crafts and hands-on activities. It’s the perfect place to shop local, make memories, and celebrate the season…",
-   "url": "https://www.discovergilbert.com/events/made-with-love-merry-and-bright/",
-   "image": "https://www.discovergilbert.com/wp-content/uploads/2024/10/MerryBright-MadewithLove-e1763579045532.jpeg",
-   "imageCredit": "Discover Gilbert",
-   "sources": [
-    "Discover Gilbert"
-   ],
-   "map": "Gilbert Civic Center Plaza, AZ",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-12",
-    "end": "2026-12-14",
-    "notes": "Get into the holiday spirit at this festive market featuring 100+ local vendors, delicious food trucks, exclusive door buster deals, and fun freebies…\n\nhttps://www.discovergilbert.com/events/made-with-love-merry-and-bright/"
-   },
-   "firstSeen": "2026-11-20T19:10:20Z"
-  },
-  {
    "id": "598c677c41",
    "series": "b8cde7274c",
    "title": "Michaels Hosts Screen-Free Holiday Crafting",
@@ -394,132 +305,6 @@
     "notes": "Michaels is hosting a series of festive, in-store crafting events throughout November and December, offering opportunities to make personalized holiday…\n\nhttps://azparenting.com/event/michaels-hosts-screen-free-holiday-crafting/2026-12-12/"
    },
    "firstSeen": "2026-12-08T00:36:51Z"
-  },
-  {
-   "id": "943770fa37",
-   "series": "6fa3c0b398",
-   "title": "Gilbert Art Walk – Heritage District",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "startMinute": 480,
-   "endMinute": 780,
-   "dates": "Sat, Dec 12",
-   "time": "8 AM–1 PM",
-   "place": "Gilbert Farmers Market",
-   "placeLines": "Gilbert Farmers Market",
-   "region": "EAST_VALLEY",
-   "category": "ARTS",
-   "cost": "Free",
-   "free": true,
-   "summary": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public.",
-   "description": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public. We have a large array of art mediums such as jewelry, painting, ceramic, woodworking, photography and much more!",
-   "url": "https://www.discovergilbert.com/events/gilbert-art-walk/",
-   "image": "https://www.discovergilbert.com/wp-content/uploads/2024/08/Gilbert-Art-Walk.jpg",
-   "imageCredit": "Discover Gilbert",
-   "sources": [
-    "Discover Gilbert"
-   ],
-   "map": "Gilbert Farmers Market, AZ",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-12T15:00:00Z",
-    "end": "2026-12-12T20:00:00Z",
-    "notes": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public.\n\nhttps://www.discovergilbert.com/events/gilbert-art-walk/"
-   },
-   "firstSeen": "2026-11-29T19:26:14Z"
-  },
-  {
-   "id": "01ecba9ce6",
-   "series": "199b910d7b",
-   "title": "Heritage District Farmers Market",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "startMinute": 480,
-   "endMinute": 720,
-   "dates": "Sat, Dec 12",
-   "time": "8 AM–12 PM",
-   "place": "Heritage District (University Building)",
-   "placeLines": "Heritage District (University Building)",
-   "region": "EAST_VALLEY",
-   "category": "FARMERS",
-   "summary": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.",
-   "url": "https://www.discovergilbert.com/events/heritage-district-farmers-market/",
-   "image": "https://www.discovergilbert.com/wp-content/uploads/2025/10/2026-5-Discover-Gilbert-Heritage-District-03759-scaled.jpg",
-   "imageCredit": "Discover Gilbert",
-   "sources": [
-    "Discover Gilbert"
-   ],
-   "map": "Heritage District (University Building), AZ",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-12T15:00:00Z",
-    "end": "2026-12-12T19:00:00Z",
-    "notes": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.\n\nhttps://www.discovergilbert.com/events/heritage-district-farmers-market/"
-   },
-   "firstSeen": "2026-12-10T01:35:26Z"
-  },
-  {
-   "id": "ba4211db32",
-   "series": "6becdd08a1",
-   "title": "Christmas in the Park",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "startMinute": 540,
-   "endMinute": 900,
-   "dates": "Sat, Dec 12",
-   "time": "9 AM–3 PM",
-   "place": "Litchfield Square Park, Litchfield Park",
-   "placeLines": "Litchfield Square Park, Litchfield Park",
-   "region": "WEST_VALLEY",
-   "category": "SEASONAL",
-   "summary": "https://www.litchfieldpark.gov/calendar.aspx?EID=2958",
-   "url": "https://www.litchfieldpark.gov/calendar.aspx?EID=2958",
-   "sources": [
-    "City of Litchfield Park"
-   ],
-   "map": "Litchfield Square Park, Litchfield Square Park 279 N La Loma Ave. Litchfield Park AZ 85340",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-12T16:00:00Z",
-    "end": "2026-12-12T22:00:00Z",
-    "notes": "https://www.litchfieldpark.gov/calendar.aspx?EID=2958\n\nhttps://www.litchfieldpark.gov/calendar.aspx?EID=2958"
-   },
-   "firstSeen": "2026-10-16T07:58:53Z",
-   "revision": 2,
-   "changed": "2026-11-26T20:17:42Z"
-  },
-  {
-   "id": "a46103782b",
-   "series": "a4915b66a8",
-   "title": "Gilbert Art Walk – Verde at Cooley Station",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "startMinute": 540,
-   "endMinute": 780,
-   "dates": "Sat, Dec 12",
-   "time": "9 AM–1 PM",
-   "place": "Verde at Cooley Station",
-   "placeLines": "Verde at Cooley Station",
-   "region": "EAST_VALLEY",
-   "category": "ARTS",
-   "cost": "Free",
-   "free": true,
-   "summary": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public.",
-   "description": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public. We have a large array of art mediums such as jewelry, painting, ceramic, woodworking, photography and much more!",
-   "url": "https://www.discovergilbert.com/events/gilbert-art-walk-verde-at-cooley-station/",
-   "image": "https://www.discovergilbert.com/wp-content/uploads/2024/08/Gilbert-Art-Walk.jpg",
-   "imageCredit": "Discover Gilbert",
-   "sources": [
-    "Discover Gilbert"
-   ],
-   "map": "Verde at Cooley Station, AZ",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-12T16:00:00Z",
-    "end": "2026-12-12T20:00:00Z",
-    "notes": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public.\n\nhttps://www.discovergilbert.com/events/gilbert-art-walk-verde-at-cooley-station/"
-   },
-   "firstSeen": "2026-12-11T04:30:43Z"
   },
   {
    "id": "2b805625b7",
@@ -2545,6 +2330,36 @@
    "firstSeen": "2026-11-16T21:06:59Z"
   },
   {
+   "id": "c1908311db",
+   "series": "199b910d7b",
+   "title": "Heritage District Farmers Market",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "startMinute": 480,
+   "endMinute": 720,
+   "dates": "Sat, Feb 6",
+   "time": "8 AM–12 PM",
+   "place": "Heritage District (University Building)",
+   "placeLines": "Heritage District (University Building)",
+   "region": "EAST_VALLEY",
+   "category": "FARMERS",
+   "summary": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.",
+   "url": "https://www.discovergilbert.com/events/heritage-district-farmers-market/",
+   "image": "https://www.discovergilbert.com/wp-content/uploads/2025/10/2026-5-Discover-Gilbert-Heritage-District-03759-scaled.jpg",
+   "imageCredit": "Discover Gilbert",
+   "sources": [
+    "Discover Gilbert"
+   ],
+   "map": "Heritage District (University Building), AZ",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-02-06T15:00:00Z",
+    "end": "2027-02-06T19:00:00Z",
+    "notes": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.\n\nhttps://www.discovergilbert.com/events/heritage-district-farmers-market/"
+   },
+   "firstSeen": "2026-12-13T03:02:39Z"
+  },
+  {
    "id": "c18c23fced",
    "series": "d502b10a50",
    "title": "Concert in the Park - Guns Out",
@@ -2667,6 +2482,36 @@
    "firstSeen": "2026-11-20T19:10:20Z",
    "revision": 3,
    "changed": "2026-11-23T22:45:26Z"
+  },
+  {
+   "id": "c46aba8967",
+   "series": "199b910d7b",
+   "title": "Heritage District Farmers Market",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "startMinute": 480,
+   "endMinute": 720,
+   "dates": "Sat, Feb 13",
+   "time": "8 AM–12 PM",
+   "place": "Heritage District (University Building)",
+   "placeLines": "Heritage District (University Building)",
+   "region": "EAST_VALLEY",
+   "category": "FARMERS",
+   "summary": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.",
+   "url": "https://www.discovergilbert.com/events/heritage-district-farmers-market/",
+   "image": "https://www.discovergilbert.com/wp-content/uploads/2025/10/2026-5-Discover-Gilbert-Heritage-District-03759-scaled.jpg",
+   "imageCredit": "Discover Gilbert",
+   "sources": [
+    "Discover Gilbert"
+   ],
+   "map": "Heritage District (University Building), AZ",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-02-13T15:00:00Z",
+    "end": "2027-02-13T19:00:00Z",
+    "notes": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.\n\nhttps://www.discovergilbert.com/events/heritage-district-farmers-market/"
+   },
+   "firstSeen": "2026-12-13T03:02:39Z"
   },
   {
    "id": "223cf10b79",
@@ -2978,9 +2823,9 @@
    "series": "6bc8f53277",
    "title": "The Night Before Christmas",
    "start": "2027-03-04",
-   "end": "2027-03-05",
+   "end": "2027-03-06",
    "startMinute": 600,
-   "dates": "Mar 4–5",
+   "dates": "Mar 4–6",
    "time": "10 AM",
    "place": "The Great Arizona Puppet Theater, Phoenix",
    "placeLines": "The Great Arizona Puppet Theater, Phoenix\n302 W. Latham St., Phoenix, AZ",
@@ -3000,12 +2845,12 @@
    "calendar": {
     "allDay": true,
     "start": "2027-03-04",
-    "end": "2027-03-06",
+    "end": "2027-03-07",
     "notes": "Hours: 10 AM\n\nA joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nhttps://azparenting.com/event/the-night-before-christmas-2/2027-03-04/"
    },
    "firstSeen": "2026-12-11T04:30:43Z",
-   "revision": 1,
-   "changed": "2026-12-12T04:20:34Z"
+   "revision": 2,
+   "changed": "2026-12-13T03:02:39Z"
   },
   {
    "id": "ec6834ecd3",
@@ -3066,6 +2911,35 @@
     "notes": "March 5 th , 2027 4PM – 6PM! Live Music: TBD SAC Ceramics Department:  Demos and Ceramics Sale Exhibition Opening:  46th Annual Juried Friends Show Celebrate…\n\nhttps://sedonaartscenter.org/event/celebrate-sedona-march-5-2027-4-6pm/"
    },
    "firstSeen": "2026-12-12T04:20:34Z"
+  },
+  {
+   "id": "aa14831706",
+   "series": "18140d382c",
+   "title": "Spring Art & Wine Festival",
+   "start": "2027-03-06",
+   "end": "2027-03-07",
+   "startMinute": 540,
+   "endMinute": 1020,
+   "dates": "Mar 6–7",
+   "time": "9 AM–5 PM",
+   "place": "Litchfield Square Park, Litchfield Park",
+   "placeLines": "Litchfield Square Park, Litchfield Park",
+   "region": "WEST_VALLEY",
+   "category": "COMMUNITY",
+   "summary": "Spend a pleasant spring weekend in Litchfield Park enjoying fine art, live music, delicious food, and our Beer and Wine Garden!",
+   "description": "Spend a pleasant spring weekend in Litchfield Park enjoying fine art, live music, delicious food, and our Beer and Wine Garden! https://www.litchfieldpark.gov/calendar.aspx?EID=2961",
+   "url": "https://www.litchfieldpark.gov/calendar.aspx?EID=2961",
+   "sources": [
+    "City of Litchfield Park"
+   ],
+   "map": "Litchfield Square Park, Litchfield Square Park 279 N La Loma Ave. Litchfield Park AZ 85340",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-03-06",
+    "end": "2027-03-08",
+    "notes": "Hours: 9 AM–5 PM\n\nSpend a pleasant spring weekend in Litchfield Park enjoying fine art, live music, delicious food, and our Beer and Wine Garden!\n\nhttps://www.litchfieldpark.gov/calendar.aspx?EID=2961"
+   },
+   "firstSeen": "2026-12-13T03:02:39Z"
   }
  ],
  "gemini": {
