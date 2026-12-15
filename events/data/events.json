@@ -3,10 +3,10 @@
  "app": "Phoenix Happenings",
  "area": "Phoenix",
  "zone": "America/Phoenix",
- "generatedAt": "2026-12-14T02:33:23Z",
+ "generatedAt": "2026-12-15T08:47:11Z",
  "since": "2026-10-16T07:58:53Z",
- "from": "2026-12-13",
- "until": "2027-03-07",
+ "from": "2026-12-15",
+ "until": "2027-03-09",
  "regions": [
   {
    "id": "PHOENIX",
@@ -87,7 +87,7 @@
  "sources": [
   {
    "name": "Arizona Parenting",
-   "events": 27
+   "events": 24
   },
   {
    "name": "azmatsuri.org",
@@ -95,7 +95,7 @@
   },
   {
    "name": "Children's Museum of Phoenix",
-   "events": 6
+   "events": 5
   },
   {
    "name": "City of Apache Junction",
@@ -111,7 +111,7 @@
   },
   {
    "name": "Desert Botanical Garden",
-   "events": 9
+   "events": 8
   },
   {
    "name": "Discover Gilbert",
@@ -119,7 +119,7 @@
   },
   {
    "name": "Musical Instrument Museum",
-   "events": 5
+   "events": 4
   },
   {
    "name": "Sedona Arts Center",
@@ -158,16 +158,16 @@
    "firstSeen": "2026-12-04T19:48:13Z"
   },
   {
-   "id": "f16003c460",
+   "id": "b65a3aed93",
    "series": "0cdcd4f74b",
    "title": "2026 Guide to AZ Holiday Happenings",
-   "start": "2026-12-11",
+   "start": "2026-12-13",
    "end": "2027-01-03",
-   "dates": "Dec 11–Jan 3",
+   "dates": "Dec 13–Jan 3",
    "category": "SEASONAL",
    "summary": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.",
    "description": "Your 2026 Guide to Holiday Events\n\nArizona is full of holiday cheer this time of year. Join these local events for a fun-filled holiday season!\n\nView the entire guide here: azparenting.com/2026-holiday-events/\n\nEvents are subject to change, and some sell out, so we encourage you to check event websites before planning your visit.",
-   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-11/",
+   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-13/",
    "image": "https://azparenting.com/wp-content/uploads/2025/11/AZP_Slider_5-2-1.jpg",
    "imageCredit": "Arizona Parenting",
    "sources": [
@@ -175,165 +175,11 @@
    ],
    "calendar": {
     "allDay": true,
-    "start": "2026-12-11",
+    "start": "2026-12-13",
     "end": "2027-01-04",
-    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-11/"
+    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-13/"
    },
-   "firstSeen": "2026-12-14T02:33:23Z"
-  },
-  {
-   "id": "900d722b1a",
-   "series": "6bc8f53277",
-   "title": "The Night Before Christmas",
-   "start": "2026-12-11",
-   "end": "2026-12-13",
-   "dates": "Dec 11–13",
-   "place": "The Great Arizona Puppet Theater, Phoenix",
-   "placeLines": "The Great Arizona Puppet Theater, Phoenix\n302 W. Latham St., Phoenix, AZ",
-   "region": "PHOENIX",
-   "category": "SEASONAL",
-   "cost": "$10.00 – $15.00",
-   "free": false,
-   "summary": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.",
-   "description": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nRecommended for ages 3 and up.\n\nTickets must be purchased in advance: reserve here or call 602-262-2050 x 0.",
-   "url": "https://azparenting.com/event/the-night-before-christmas-2/2026-12-11/",
-   "image": "https://azparenting.com/wp-content/uploads/2026/12/thenightbefore.jpg",
-   "imageCredit": "Arizona Parenting",
-   "sources": [
-    "Arizona Parenting"
-   ],
-   "map": "The Great Arizona Puppet Theater, 302 W. Latham St., Phoenix, AZ",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-11",
-    "end": "2026-12-14",
-    "notes": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nhttps://azparenting.com/event/the-night-before-christmas-2/2026-12-11/"
-   },
-   "firstSeen": "2026-12-02T09:09:00Z",
-   "revision": 1,
-   "changed": "2026-12-14T02:33:23Z"
-  },
-  {
-   "id": "73c8142489",
-   "series": "3b53a40f95",
-   "title": "3D Christmas Trees",
-   "start": "2026-12-11",
-   "end": "2026-12-13",
-   "startMinute": 540,
-   "endMinute": 960,
-   "dates": "Dec 11–13",
-   "time": "9 AM–4 PM",
-   "place": "Children’s Museum of Phoenix",
-   "placeLines": "Children’s Museum of Phoenix\n215 N. 7th Street, Phoenix, AZ, 85034",
-   "region": "PHOENIX",
-   "category": "SEASONAL",
-   "kids": true,
-   "summary": "Create and decorate your very own 3D Christmas Tree!",
-   "url": "https://childrensmuseumofphoenix.org/event/3d-christmas-trees/2026-12-11/",
-   "sources": [
-    "Children's Museum of Phoenix"
-   ],
-   "map": "Children’s Museum of Phoenix, 215 N. 7th Street, Phoenix, AZ, 85034",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-11",
-    "end": "2026-12-14",
-    "notes": "Hours: 9 AM–4 PM\n\nCreate and decorate your very own 3D Christmas Tree!\n\nhttps://childrensmuseumofphoenix.org/event/3d-christmas-trees/2026-12-11/"
-   },
-   "firstSeen": "2026-11-25T20:32:03Z",
-   "revision": 4,
-   "changed": "2026-12-14T02:33:23Z"
-  },
-  {
-   "id": "8e0a8a3177",
-   "series": "99534e90cf",
-   "title": "Las Noches de las Luminarias",
-   "start": "2026-12-11",
-   "end": "2026-12-13",
-   "startMinute": 1020,
-   "endMinute": 1290,
-   "dates": "Dec 11–13",
-   "time": "5–9:30 PM",
-   "place": "Desert Botanical Garden, Phoenix",
-   "placeLines": "Desert Botanical Garden, Phoenix\n1201 N. Galvin Parkway, Phoenix, AZ, 85008",
-   "region": "PHOENIX",
-   "category": "SEASONAL",
-   "summary": "Experience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…",
-   "description": "Experience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias, radiant light displays, expanded live entertainment and performances and festive moments around every Garden corner.",
-   "url": "https://dbg.org/events/las-noches-de-las-luminarias/2026-12-11/",
-   "image": "https://dbg.org/wp-content/uploads/2026/08/Lumi-1.jpg",
-   "imageCredit": "Desert Botanical Garden",
-   "sources": [
-    "Desert Botanical Garden"
-   ],
-   "map": "Desert Botanical Garden, 1201 N. Galvin Parkway, Phoenix, AZ, 85008",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-11",
-    "end": "2026-12-14",
-    "notes": "Hours: 5–9:30 PM\n\nExperience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…\n\nhttps://dbg.org/events/las-noches-de-las-luminarias/2026-12-11/"
-   },
-   "firstSeen": "2026-10-23T15:47:42Z"
-  },
-  {
-   "id": "598c677c41",
-   "series": "b8cde7274c",
-   "title": "Michaels Hosts Screen-Free Holiday Crafting",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "dates": "Dec 12–13",
-   "place": "Michaels",
-   "placeLines": "Michaels",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Michaels is hosting a series of festive, in-store crafting events throughout November and December, offering opportunities to make personalized holiday…",
-   "description": "Michaels is hosting a series of festive, in-store crafting events throughout November and December, offering opportunities to make personalized holiday keepsakes and celebrate the season.\n\nUpcoming events include:\n\n• Saturday, Nov. 14: Kids Club – Air Dry Clay Figurines | 10 a.m.–12 p.m.\n• Sunday, Nov. 15: Cookie Cutter Clay Ornaments | 1–3 p.m.\n• Sunday, Dec. 6: Handknit Yarn Muff | 1–3 p.m.\n• Saturday, Dec. 12: Kids Club – Painted Wood Ornaments | 10 a.m.–12 p.m.\n• Sunday, Dec. 13: Holiday Junk Journal | 1–3 p.m.\n• Saturday, Dec. 19: Kids Club – Cookie Decorating | 10 a.m.–12 p.m.",
-   "url": "https://azparenting.com/event/michaels-hosts-screen-free-holiday-crafting/2026-12-12/",
-   "image": "https://azparenting.com/wp-content/uploads/2025/11/michaels.jpg",
-   "imageCredit": "Arizona Parenting",
-   "sources": [
-    "Arizona Parenting"
-   ],
-   "map": "Michaels, AZ",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-12",
-    "end": "2026-12-14",
-    "notes": "Michaels is hosting a series of festive, in-store crafting events throughout November and December, offering opportunities to make personalized holiday…\n\nhttps://azparenting.com/event/michaels-hosts-screen-free-holiday-crafting/2026-12-12/"
-   },
-   "firstSeen": "2026-12-08T00:36:51Z"
-  },
-  {
-   "id": "d1926f2718",
-   "series": "01c637baab",
-   "title": "Santa Hustle",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "startMinute": 420,
-   "dates": "Sun, Dec 13",
-   "time": "7 AM",
-   "place": "Westgate Entertainment District, Glendale",
-   "placeLines": "Westgate Entertainment District, Glendale\n6751 N. Sunset Blvd., Glendale, 85305",
-   "region": "WEST_VALLEY",
-   "category": "SEASONAL",
-   "cost": "Price Varies",
-   "summary": "Santa Hustle is a festive holiday-themed race series that turns a traditional 5K, 10K, or half marathon into a full-on Christmas celebration.",
-   "description": "Santa Hustle is a festive holiday-themed race series that turns a traditional 5K, 10K, or half marathon into a full-on Christmas celebration. Runners will hit the course at 7 a.m. decked out in Santa gear, holiday costumes, and plenty of red and white, with seasonal music and cheerful touches creating a fun, high-energy atmosphere along the route. More than just a race, Santa Hustle is designed as a social holiday experience for runners, families, and spectators, making it an approachable way to stay active, celebrate the season, and enjoy some friendly competition before the holidays.\n\n🎅🏼Use promo code WESTGATE & save $5 off registration!",
-   "url": "https://azparenting.com/event/santa-hustle/",
-   "image": "https://azparenting.com/wp-content/uploads/2026/12/SantaHustle-1.jpg",
-   "imageCredit": "Arizona Parenting",
-   "sources": [
-    "Arizona Parenting"
-   ],
-   "map": "Westgate Entertainment District, 6751 N. Sunset Blvd., Glendale, 85305",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-13T14:00:00Z",
-    "end": "2026-12-13T15:00:00Z",
-    "notes": "Santa Hustle is a festive holiday-themed race series that turns a traditional 5K, 10K, or half marathon into a full-on Christmas celebration.\n\nhttps://azparenting.com/event/santa-hustle/"
-   },
-   "firstSeen": "2026-12-12T04:20:34Z"
+   "firstSeen": "2026-12-15T08:47:11Z"
   },
   {
    "id": "3b00a08905",
@@ -1654,37 +1500,6 @@
     "notes": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.\n\nhttps://www.discovergilbert.com/events/heritage-district-farmers-market/"
    },
    "firstSeen": "2026-12-10T01:35:26Z"
-  },
-  {
-   "id": "ebd48f0d35",
-   "series": "abf6e8470d",
-   "title": "Celebrate Mariachi",
-   "start": "2027-01-16",
-   "end": "2027-01-17",
-   "startMinute": 540,
-   "endMinute": 1020,
-   "dates": "Jan 16–17",
-   "time": "9 AM–5 PM",
-   "place": "Musical Instrument Museum, Phoenix",
-   "placeLines": "Musical Instrument Museum, Phoenix\n4725 E. Mayo Blvd., Phoenix, AZ, 85050",
-   "region": "PHOENIX",
-   "category": "CULTURAL",
-   "summary": "Feel the beat of Mexico through the melodies of mariachi!",
-   "description": "Feel the beat of Mexico through the melodies of mariachi! Explore the genre’s musical traditions through engaging cultural talks and powerful live performances.",
-   "url": "https://mim.org/events/celebrate-mariachi/2027-01-16/",
-   "image": "https://mim.org/wp-content/uploads/2026/10/events-celebrate-mariachi-2027_1-768x576.jpg",
-   "imageCredit": "Musical Instrument Museum",
-   "sources": [
-    "Musical Instrument Museum"
-   ],
-   "map": "Musical Instrument Museum, 4725 E. Mayo Blvd., Phoenix, AZ, 85050",
-   "calendar": {
-    "allDay": true,
-    "start": "2027-01-16",
-    "end": "2027-01-18",
-    "notes": "Hours: 9 AM–5 PM\n\nFeel the beat of Mexico through the melodies of mariachi!\n\nhttps://mim.org/events/celebrate-mariachi/2027-01-16/"
-   },
-   "firstSeen": "2026-10-31T16:12:14Z"
   },
   {
    "id": "0a3207c1bc",
