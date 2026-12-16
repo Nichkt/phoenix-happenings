@@ -5,16 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:56dca8174b-phoenix-happenings@nichkt.github.io
-DTSTAMP:20261212T042034Z
-SEQUENCE:0
+DTSTAMP:20261216T050606Z
+SEQUENCE:1
+LAST-MODIFIED:20261216T050606Z
 DTSTART:20270305T230000Z
 DTEND:20270306T010000Z
 SUMMARY:Celebrate Sedona! March 5\, 2027 / 4-6pm
 LOCATION:Sedona Arts Center\, 15 Art Barn Rd\, Sedona\, AZ\, 86336
-DESCRIPTION:March 5 th \, 2027 4PM – 6PM! Live Music: TBD SAC Ceramics De
- partment:  Demos and Ceramics Sale Exhibition Opening:  46th Annual Juri
- ed Friends Show Celebrate…\n\nhttps://sedonaartscenter.org/event/celebra
- te-sedona-march-5-2027-4-6pm/
+DESCRIPTION:March 5\, 2027 4PM – 6PM! Live Music: TBD SAC Ceramics Depart
+ ment:  Demos and Ceramics Sale Exhibition Opening:  46th Annual Juried F
+ riends Show Celebrate…\n\nhttps://sedonaartscenter.org/event/celebrate-s
+ edona-march-5-2027-4-6pm/
 URL:https://sedonaartscenter.org/event/celebrate-sedona-march-5-2027-4-6pm/
 END:VEVENT
 END:VCALENDAR

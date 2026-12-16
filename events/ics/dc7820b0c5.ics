@@ -5,16 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:dc7820b0c5-phoenix-happenings@nichkt.github.io
-DTSTAMP:20261023T154742Z
-SEQUENCE:0
+DTSTAMP:20261216T050606Z
+SEQUENCE:1
+LAST-MODIFIED:20261216T050606Z
 DTSTART:20270115T230000Z
 DTEND:20270116T010000Z
 SUMMARY:Celebrate Sedona! January 15\, 2027 / 4-6pm
 LOCATION:Sedona Arts Center\, 15 Art Barn Rd\, Sedona\, AZ\, 86336
-DESCRIPTION:December 4 th \, 2026 4PM – 6PM! Live Music: TBD SAC Ceramics
-  Department:  Demos and Ceramics Sale Exhibition Opening:  Vision and So
- und Celebrate Sedona…\n\nhttps://sedonaartscenter.org/event/celebrate-se
- dona-january-15-2027-4-6pm/
+DESCRIPTION:January 15\, 2027 4PM – 6PM! Live Music: TBD SAC Ceramics Dep
+ artment:  Demos and Ceramics Sale Exhibition Opening:  Vision and Sound 
+ Celebrate Sedona engages…\n\nhttps://sedonaartscenter.org/event/celebrat
+ e-sedona-january-15-2027-4-6pm/
 URL:https://sedonaartscenter.org/event/celebrate-sedona-january-15-2027-4-6
  pm/
 END:VEVENT
