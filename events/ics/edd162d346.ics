@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Phoenix Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:edd162d346-phoenix-happenings@nichkt.github.io
+DTSTAMP:20261217T171544Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:“Personalized License Plates”
+LOCATION:Children’s Museum of Phoenix\, 215 N. 7th Street\, Phoenix\, AZ\
+ , 85034
+DESCRIPTION:Hours: 9 AM–4 PM\n\nMake your own personalized license plate 
+ for your stroller\, bike or other toy vehicle in celebration of Transporta
+ tion Month!\n\nhttps://childrensmuseumofphoenix.org/event/personalized-lic
+ ense-plates/2027-01-25/
+URL:https://childrensmuseumofphoenix.org/event/personalized-license-plates/
+ 2027-01-25/
+END:VEVENT
+END:VCALENDAR

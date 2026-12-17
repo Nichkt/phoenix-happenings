@@ -3,10 +3,10 @@
  "app": "Phoenix Happenings",
  "area": "Phoenix",
  "zone": "America/Phoenix",
- "generatedAt": "2026-12-16T20:21:22Z",
+ "generatedAt": "2026-12-17T17:15:44Z",
  "since": "2026-10-16T07:58:53Z",
- "from": "2026-12-16",
- "until": "2027-03-10",
+ "from": "2026-12-17",
+ "until": "2027-03-11",
  "regions": [
   {
    "id": "PHOENIX",
@@ -95,7 +95,7 @@
   },
   {
    "name": "Children's Museum of Phoenix",
-   "events": 5
+   "events": 6
   },
   {
    "name": "City of Apache Junction",
@@ -158,16 +158,16 @@
    "firstSeen": "2026-12-04T19:48:13Z"
   },
   {
-   "id": "13b24a3d5a",
+   "id": "440382a7e3",
    "series": "0cdcd4f74b",
    "title": "2026 Guide to AZ Holiday Happenings",
-   "start": "2026-12-14",
+   "start": "2026-12-15",
    "end": "2027-01-03",
-   "dates": "Dec 14–Jan 3",
+   "dates": "Dec 15–Jan 3",
    "category": "SEASONAL",
    "summary": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.",
    "description": "Your 2026 Guide to Holiday Events\n\nArizona is full of holiday cheer this time of year. Join these local events for a fun-filled holiday season!\n\nView the entire guide here: azparenting.com/2026-holiday-events/\n\nEvents are subject to change, and some sell out, so we encourage you to check event websites before planning your visit.",
-   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-14/",
+   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-15/",
    "image": "https://azparenting.com/wp-content/uploads/2025/11/AZP_Slider_5-2-1.jpg",
    "imageCredit": "Arizona Parenting",
    "sources": [
@@ -175,21 +175,21 @@
    ],
    "calendar": {
     "allDay": true,
-    "start": "2026-12-14",
+    "start": "2026-12-15",
     "end": "2027-01-04",
-    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-14/"
+    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-15/"
    },
-   "firstSeen": "2026-12-16T20:21:22Z"
+   "firstSeen": "2026-12-17T17:15:44Z"
   },
   {
    "id": "3b00a08905",
    "series": "84087ebf24",
    "title": "“Paper Plate Hanukkah Menorah”",
-   "start": "2026-12-14",
+   "start": "2026-12-15",
    "end": "2026-12-20",
    "startMinute": 540,
    "endMinute": 960,
-   "dates": "Dec 14–20",
+   "dates": "Dec 15–20",
    "time": "9 AM–4 PM",
    "place": "Children’s Museum of Phoenix",
    "placeLines": "Children’s Museum of Phoenix\n215 N. 7th Street, Phoenix, AZ, 85034",
@@ -198,49 +198,20 @@
    "kids": true,
    "summary": "Let’s celebrate and learn about Hanukkah by making your very own menorah.",
    "description": "Let’s celebrate and learn about Hanukkah by making your very own menorah.\n\nPrograms generously supported by",
-   "url": "https://childrensmuseumofphoenix.org/event/paper-plate-hanukkah-menorah/2026-12-14/",
+   "url": "https://childrensmuseumofphoenix.org/event/paper-plate-hanukkah-menorah/2026-12-15/",
    "sources": [
     "Children's Museum of Phoenix"
    ],
    "map": "Children’s Museum of Phoenix, 215 N. 7th Street, Phoenix, AZ, 85034",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-14",
+    "start": "2026-12-15",
     "end": "2026-12-21",
-    "notes": "Hours: 9 AM–4 PM\n\nLet’s celebrate and learn about Hanukkah by making your very own menorah.\n\nhttps://childrensmuseumofphoenix.org/event/paper-plate-hanukkah-menorah/2026-12-14/"
+    "notes": "Hours: 9 AM–4 PM\n\nLet’s celebrate and learn about Hanukkah by making your very own menorah.\n\nhttps://childrensmuseumofphoenix.org/event/paper-plate-hanukkah-menorah/2026-12-15/"
    },
-   "firstSeen": "2026-11-25T20:32:03Z"
-  },
-  {
-   "id": "bb55259232",
-   "series": "92bf9349ef",
-   "title": "Agritopia Farm Night",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "startMinute": 1020,
-   "endMinute": 1200,
-   "dates": "Wed, Dec 16",
-   "time": "5–8 PM",
-   "place": "West side of Barnone at Agritopia",
-   "placeLines": "West side of Barnone at Agritopia",
-   "region": "EAST_VALLEY",
-   "category": "FARMERS",
-   "summary": "Agritopia Farm Night connects urban dwellers with our Certified Organic produce, offering a beautiful space where people can learn, share, and build community…",
-   "description": "Agritopia Farm Night connects urban dwellers with our Certified Organic produce, offering a beautiful space where people can learn, share, and build community through good food and local vendors. Similar to a traditional farmers market with a unique nighttime feel. Our Farm Nights take place on the 1st and 3rd Wednesdays of each month, September through May*, from 5:00 pm to 8:00 pm (*excludes the month of January).",
-   "url": "https://www.discovergilbert.com/events/farm-night/",
-   "image": "https://www.discovergilbert.com/wp-content/uploads/2024/01/2026-5-Discover-Gilbert-Heritage-District-9159-scaled.jpg",
-   "imageCredit": "Discover Gilbert",
-   "sources": [
-    "Discover Gilbert"
-   ],
-   "map": "West side of Barnone at Agritopia, AZ",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-17T00:00:00Z",
-    "end": "2026-12-17T03:00:00Z",
-    "notes": "Agritopia Farm Night connects urban dwellers with our Certified Organic produce, offering a beautiful space where people can learn, share, and build community…\n\nhttps://www.discovergilbert.com/events/farm-night/"
-   },
-   "firstSeen": "2026-10-16T07:58:53Z"
+   "firstSeen": "2026-11-25T20:32:03Z",
+   "revision": 1,
+   "changed": "2026-12-17T17:15:44Z"
   },
   {
    "id": "b9c958057d",
@@ -272,37 +243,6 @@
     "notes": "Hours: 5–9:30 PM\n\nExperience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…\n\nhttps://dbg.org/events/las-noches-de-las-luminarias/2026-12-16/"
    },
    "firstSeen": "2026-10-23T15:47:42Z"
-  },
-  {
-   "id": "4f5c75131e",
-   "series": "fa17eb290f",
-   "title": "Westgate Wednesdays Holiday Edition",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "startMinute": 1080,
-   "endMinute": 1170,
-   "dates": "Wed, Dec 16",
-   "time": "6–7:30 PM",
-   "place": "Westgate Entertainment District, Glendale",
-   "placeLines": "Westgate Entertainment District, Glendale\n6751 N. Sunset Blvd., Glendale, 85305",
-   "region": "WEST_VALLEY",
-   "category": "SEASONAL",
-   "summary": "Wednesdays in the West Valley just got a whole lot merrier!",
-   "description": "Wednesdays in the West Valley just got a whole lot merrier! All are invited to join in a festive lineup of holiday fun every Wednesday night featuring a snowfall, favorite characters, music, games, prizes, themed crafts and magical photo opportunities. Each week brings a new holiday theme and plenty of merry moments for the whole family.\n\nDecembers line up:\n\n• December 16 – Grinchmas Party\nGet ready for a little merry mischief! Celebrate the season with the Grinch, holiday games, festive photo opportunities and plenty of Who-ville-inspired fun.\n• December 23 – Fireside Christmas\nOne last dose of holiday magic before Christmas! Join Santa and Mrs. Claus for a heartwarming evening of festive activities, character photos, music and holiday cheer.",
-   "url": "https://azparenting.com/event/westgate-wednesdays-holiday-edition/2026-12-16/",
-   "image": "https://azparenting.com/wp-content/uploads/2026/12/westgateholidays.webp",
-   "imageCredit": "Arizona Parenting",
-   "sources": [
-    "Arizona Parenting"
-   ],
-   "map": "Westgate Entertainment District, 6751 N. Sunset Blvd., Glendale, 85305",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-17T01:00:00Z",
-    "end": "2026-12-17T02:30:00Z",
-    "notes": "Wednesdays in the West Valley just got a whole lot merrier!\n\nhttps://azparenting.com/event/westgate-wednesdays-holiday-edition/2026-12-16/"
-   },
-   "firstSeen": "2026-12-12T04:20:34Z"
   },
   {
    "id": "8ab1051f5c",
@@ -1656,6 +1596,35 @@
    "firstSeen": "2026-12-10T01:35:26Z"
   },
   {
+   "id": "edd162d346",
+   "series": "3b55cc36a8",
+   "title": "“Personalized License Plates”",
+   "start": "2027-01-25",
+   "end": "2027-01-31",
+   "startMinute": 540,
+   "endMinute": 960,
+   "dates": "Jan 25–31",
+   "time": "9 AM–4 PM",
+   "place": "Children’s Museum of Phoenix",
+   "placeLines": "Children’s Museum of Phoenix\n215 N. 7th Street, Phoenix, AZ, 85034",
+   "region": "PHOENIX",
+   "category": "COMMUNITY",
+   "kids": true,
+   "summary": "Make your own personalized license plate for your stroller, bike or other toy vehicle in celebration of Transportation Month!",
+   "url": "https://childrensmuseumofphoenix.org/event/personalized-license-plates/2027-01-25/",
+   "sources": [
+    "Children's Museum of Phoenix"
+   ],
+   "map": "Children’s Museum of Phoenix, 215 N. 7th Street, Phoenix, AZ, 85034",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-01-25",
+    "end": "2027-02-01",
+    "notes": "Hours: 9 AM–4 PM\n\nMake your own personalized license plate for your stroller, bike or other toy vehicle in celebration of Transportation Month!\n\nhttps://childrensmuseumofphoenix.org/event/personalized-license-plates/2027-01-25/"
+   },
+   "firstSeen": "2026-12-17T17:15:44Z"
+  },
+  {
    "id": "f526e8e4c0",
    "series": "6bc8f53277",
    "title": "The Night Before Christmas",
@@ -2242,6 +2211,36 @@
    "changed": "2026-11-29T19:26:14Z"
   },
   {
+   "id": "cc14b4050d",
+   "series": "199b910d7b",
+   "title": "Heritage District Farmers Market",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "startMinute": 480,
+   "endMinute": 720,
+   "dates": "Sat, Feb 20",
+   "time": "8 AM–12 PM",
+   "place": "Heritage District (University Building)",
+   "placeLines": "Heritage District (University Building)",
+   "region": "EAST_VALLEY",
+   "category": "FARMERS",
+   "summary": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.",
+   "url": "https://www.discovergilbert.com/events/heritage-district-farmers-market/",
+   "image": "https://www.discovergilbert.com/wp-content/uploads/2025/10/2026-5-Discover-Gilbert-Heritage-District-03759-scaled.jpg",
+   "imageCredit": "Discover Gilbert",
+   "sources": [
+    "Discover Gilbert"
+   ],
+   "map": "Heritage District (University Building), AZ",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-02-20T15:00:00Z",
+    "end": "2027-02-20T19:00:00Z",
+    "notes": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.\n\nhttps://www.discovergilbert.com/events/heritage-district-farmers-market/"
+   },
+   "firstSeen": "2026-12-17T17:15:44Z"
+  },
+  {
    "id": "b40431f571",
    "series": "3a65355390",
    "title": "Movie in the Park - Jurassic World Dominion",
@@ -2544,6 +2543,38 @@
     "notes": "Hours: 9 AM–5 PM\n\nSpend a pleasant spring weekend in Litchfield Park enjoying fine art, live music, delicious food, and our Beer and Wine Garden!\n\nhttps://www.litchfieldpark.gov/calendar.aspx?EID=2961"
    },
    "firstSeen": "2026-12-13T03:02:39Z"
+  },
+  {
+   "id": "70186fe290",
+   "series": "6bc8f53277",
+   "title": "The Night Before Christmas",
+   "start": "2027-03-11",
+   "end": "2027-03-11",
+   "startMinute": 600,
+   "dates": "Thu, Mar 11",
+   "time": "10 AM",
+   "place": "The Great Arizona Puppet Theater, Phoenix",
+   "placeLines": "The Great Arizona Puppet Theater, Phoenix\n302 W. Latham St., Phoenix, AZ",
+   "region": "PHOENIX",
+   "category": "SEASONAL",
+   "cost": "$10.00 – $15.00",
+   "free": false,
+   "summary": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.",
+   "description": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nRecommended for ages 3 and up.\n\nTickets must be purchased in advance: reserve here or call 602-262-2050 x 0.",
+   "url": "https://azparenting.com/event/the-night-before-christmas-2/2027-03-11/",
+   "image": "https://azparenting.com/wp-content/uploads/2026/12/thenightbefore.jpg",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "The Great Arizona Puppet Theater, 302 W. Latham St., Phoenix, AZ",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-03-11T17:00:00Z",
+    "end": "2027-03-11T18:00:00Z",
+    "notes": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nhttps://azparenting.com/event/the-night-before-christmas-2/2027-03-11/"
+   },
+   "firstSeen": "2026-12-17T17:15:44Z"
   }
  ],
  "gemini": {
