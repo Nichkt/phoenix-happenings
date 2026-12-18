@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Phoenix Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f4df2aa87c-phoenix-happenings@nichkt.github.io
+DTSTAMP:20261218T165104Z
+SEQUENCE:0
+DTSTART:20261223T213000Z
+DTEND:20261224T000000Z
+SUMMARY:Holiday Extravaganza
+LOCATION:Great Skate Glendale\, 10054 N. 43rd Ave\, Glendale\, AZ\, 85302
+DESCRIPTION:Get in the holiday spirit early at Great Skate Glendale’s Hol
+ iday Extravaganza!\n\nhttps://azparenting.com/event/holiday-extravaganza/
+URL:https://azparenting.com/event/holiday-extravaganza/
+END:VEVENT
+END:VCALENDAR

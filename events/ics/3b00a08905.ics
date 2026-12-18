@@ -5,10 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:3b00a08905-phoenix-happenings@nichkt.github.io
-DTSTAMP:20261217T171544Z
-SEQUENCE:1
-LAST-MODIFIED:20261217T171544Z
-DTSTART;VALUE=DATE:20261215
+DTSTAMP:20261218T165104Z
+SEQUENCE:2
+LAST-MODIFIED:20261218T165104Z
+DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
 SUMMARY:“Paper Plate Hanukkah Menorah”
@@ -16,8 +16,8 @@ LOCATION:Children’s Museum of Phoenix\, 215 N. 7th Street\, Phoenix\, AZ\
  , 85034
 DESCRIPTION:Hours: 9 AM–4 PM\n\nLet’s celebrate and learn about Hanukka
  h by making your very own menorah.\n\nhttps://childrensmuseumofphoenix.org
- /event/paper-plate-hanukkah-menorah/2026-12-15/
+ /event/paper-plate-hanukkah-menorah/2026-12-16/
 URL:https://childrensmuseumofphoenix.org/event/paper-plate-hanukkah-menorah
- /2026-12-15/
+ /2026-12-16/
 END:VEVENT
 END:VCALENDAR
