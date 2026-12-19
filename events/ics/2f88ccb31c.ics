@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Phoenix Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2f88ccb31c-phoenix-happenings@nichkt.github.io
+DTSTAMP:20261219T155749Z
+SEQUENCE:0
+DTSTART:20261219T190000Z
+DTEND:20261219T230000Z
+SUMMARY:Christmas at The LAB
+LOCATION:The LAB\, 6760 W Deer Valley Rd\, Glendale\, 85310
+DESCRIPTION:Bring your friends and family for a free ninja Christmas celebr
+ ation featuring: 🎧 Live DJ & music ❄️ Epic snowball fight 🎅 FREE
+  pictures with Santa 🎄…\n\nhttps://azparenting.com/event/christmas-at
+ -the-lab/
+URL:https://azparenting.com/event/christmas-at-the-lab/
+END:VEVENT
+END:VCALENDAR

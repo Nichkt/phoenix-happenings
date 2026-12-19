@@ -3,10 +3,10 @@
  "app": "Phoenix Happenings",
  "area": "Phoenix",
  "zone": "America/Phoenix",
- "generatedAt": "2026-12-18T16:51:04Z",
+ "generatedAt": "2026-12-19T15:57:49Z",
  "since": "2026-10-16T07:58:53Z",
- "from": "2026-12-18",
- "until": "2027-03-12",
+ "from": "2026-12-19",
+ "until": "2027-03-13",
  "regions": [
   {
    "id": "PHOENIX",
@@ -87,7 +87,7 @@
  "sources": [
   {
    "name": "Arizona Parenting",
-   "events": 16
+   "events": 19
   },
   {
    "name": "azmatsuri.org",
@@ -99,7 +99,7 @@
   },
   {
    "name": "City of Apache Junction",
-   "events": 6
+   "events": 5
   },
   {
    "name": "City of Litchfield Park",
@@ -115,11 +115,11 @@
   },
   {
    "name": "Discover Gilbert",
-   "events": 12
+   "events": 11
   },
   {
    "name": "Musical Instrument Museum",
-   "events": 5
+   "events": 4
   },
   {
    "name": "Sedona Arts Center",
@@ -127,7 +127,7 @@
   },
   {
    "name": "Town of Carefree",
-   "events": 14
+   "events": 13
   }
  ],
  "events": [
@@ -158,16 +158,16 @@
    "firstSeen": "2026-12-04T19:48:13Z"
   },
   {
-   "id": "f52201df93",
+   "id": "ef59022b1c",
    "series": "0cdcd4f74b",
    "title": "2026 Guide to AZ Holiday Happenings",
-   "start": "2026-12-16",
+   "start": "2026-12-17",
    "end": "2027-01-03",
-   "dates": "Dec 16–Jan 3",
+   "dates": "Dec 17–Jan 3",
    "category": "SEASONAL",
    "summary": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.",
    "description": "Your 2026 Guide to Holiday Events\n\nArizona is full of holiday cheer this time of year. Join these local events for a fun-filled holiday season!\n\nView the entire guide here: azparenting.com/2026-holiday-events/\n\nEvents are subject to change, and some sell out, so we encourage you to check event websites before planning your visit.",
-   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-16/",
+   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-17/",
    "image": "https://azparenting.com/wp-content/uploads/2025/11/AZP_Slider_5-2-1.jpg",
    "imageCredit": "Arizona Parenting",
    "sources": [
@@ -175,74 +175,11 @@
    ],
    "calendar": {
     "allDay": true,
-    "start": "2026-12-16",
+    "start": "2026-12-17",
     "end": "2027-01-04",
-    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-16/"
+    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-17/"
    },
-   "firstSeen": "2026-12-18T16:51:04Z"
-  },
-  {
-   "id": "3b00a08905",
-   "series": "84087ebf24",
-   "title": "“Paper Plate Hanukkah Menorah”",
-   "start": "2026-12-16",
-   "end": "2026-12-20",
-   "startMinute": 540,
-   "endMinute": 960,
-   "dates": "Dec 16–20",
-   "time": "9 AM–4 PM",
-   "place": "Children’s Museum of Phoenix",
-   "placeLines": "Children’s Museum of Phoenix\n215 N. 7th Street, Phoenix, AZ, 85034",
-   "region": "PHOENIX",
-   "category": "SEASONAL",
-   "kids": true,
-   "summary": "Let’s celebrate and learn about Hanukkah by making your very own menorah.",
-   "description": "Let’s celebrate and learn about Hanukkah by making your very own menorah.\n\nPrograms generously supported by",
-   "url": "https://childrensmuseumofphoenix.org/event/paper-plate-hanukkah-menorah/2026-12-16/",
-   "sources": [
-    "Children's Museum of Phoenix"
-   ],
-   "map": "Children’s Museum of Phoenix, 215 N. 7th Street, Phoenix, AZ, 85034",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-16",
-    "end": "2026-12-21",
-    "notes": "Hours: 9 AM–4 PM\n\nLet’s celebrate and learn about Hanukkah by making your very own menorah.\n\nhttps://childrensmuseumofphoenix.org/event/paper-plate-hanukkah-menorah/2026-12-16/"
-   },
-   "firstSeen": "2026-11-25T20:32:03Z",
-   "revision": 2,
-   "changed": "2026-12-18T16:51:04Z"
-  },
-  {
-   "id": "b9c958057d",
-   "series": "99534e90cf",
-   "title": "Las Noches de las Luminarias",
-   "start": "2026-12-16",
-   "end": "2026-12-23",
-   "startMinute": 1020,
-   "endMinute": 1290,
-   "dates": "Dec 16–23",
-   "time": "5–9:30 PM",
-   "place": "Desert Botanical Garden, Phoenix",
-   "placeLines": "Desert Botanical Garden, Phoenix\n1201 N. Galvin Parkway, Phoenix, AZ, 85008",
-   "region": "PHOENIX",
-   "category": "SEASONAL",
-   "summary": "Experience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…",
-   "description": "Experience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias, radiant light displays, expanded live entertainment and performances and festive moments around every Garden corner.",
-   "url": "https://dbg.org/events/las-noches-de-las-luminarias/2026-12-16/",
-   "image": "https://dbg.org/wp-content/uploads/2026/08/Lumi-1.jpg",
-   "imageCredit": "Desert Botanical Garden",
-   "sources": [
-    "Desert Botanical Garden"
-   ],
-   "map": "Desert Botanical Garden, 1201 N. Galvin Parkway, Phoenix, AZ, 85008",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-16",
-    "end": "2026-12-24",
-    "notes": "Hours: 5–9:30 PM\n\nExperience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…\n\nhttps://dbg.org/events/las-noches-de-las-luminarias/2026-12-16/"
-   },
-   "firstSeen": "2026-10-23T15:47:42Z"
+   "firstSeen": "2026-12-19T15:57:49Z"
   },
   {
    "id": "8ab1051f5c",
@@ -275,156 +212,69 @@
    "firstSeen": "2026-12-02T09:09:00Z"
   },
   {
-   "id": "357b0ce552",
-   "series": "2b89e34a34",
-   "title": "Carefree Friday Farmers Market",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
+   "id": "3b00a08905",
+   "series": "84087ebf24",
+   "title": "“Paper Plate Hanukkah Menorah”",
+   "start": "2026-12-17",
+   "end": "2026-12-20",
    "startMinute": 540,
-   "endMinute": 780,
-   "dates": "Fri, Dec 18",
-   "time": "9 AM–1 PM",
-   "place": "Carefree",
-   "placeLines": "101 Easy St, Carefree, AZ 85377, USA",
-   "region": "NORTH",
-   "category": "FARMERS",
-   "summary": "Join us every Friday from 9 a.m.",
-   "description": "Join us every Friday from 9 a.m. - 1 p.m. (October - May) in the Carefree Desert Gardens and Sanderson Lincoln Pavilion!\n\nMeet local vendors at our Carefree Town Center and explore a variety of fresh produce, delectable baked goods, handcrafted jewelry, unique home goods, and so much more.\n\nFrom your grocery essentials to several handmade accessories our Carefree Famers Market has it all!\n\nLearn More at https://www.instagram.com/carefreefarmersmarket?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw%3D%3D",
-   "url": "https://www.carefree.org/events",
-   "sources": [
-    "Town of Carefree"
-   ],
-   "map": "101 Easy St, Carefree, AZ 85377, USA",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-18T16:00:00Z",
-    "end": "2026-12-18T20:00:00Z",
-    "notes": "Join us every Friday from 9 a.m.\n\nhttps://www.carefree.org/events"
-   },
-   "firstSeen": "2026-10-16T07:58:53Z"
-  },
-  {
-   "id": "9fe9801e4e",
-   "series": "01862c8ac8",
-   "title": "Photos with Santa",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "startMinute": 900,
-   "endMinute": 1080,
-   "dates": "Fri, Dec 18",
-   "time": "3–6 PM",
-   "place": "MGC, Apache Junction",
-   "placeLines": "MGC, Apache Junction",
-   "region": "EAST_VALLEY",
-   "category": "SEASONAL",
-   "kids": true,
-   "summary": "We are excited to offer the opportunity for Photos with Santa at the Apache Junction Multi-Generational Center.",
-   "description": "We are excited to offer the opportunity for Photos with Santa at the Apache Junction Multi-Generational Center. If you weren't able to visit Santa at the Holiday Event, you'll have an opportunity to get pictures with him on Friday, December 18th.\nThis is a FREE activity that does require pre-registration.\nSimply sign up for one of the hour time-frames (3pm-4pm, 4pm-5pm, & 5pm-6pm). Then come in at any point during that time slot!\nPlease bring your own camera. A staff member will be available to take pictures for you. Photos are taken indoors. https://www.apachejunctionaz.gov/calendar.aspx?EID=2645",
-   "url": "https://www.apachejunctionaz.gov/calendar.aspx?EID=2645",
-   "sources": [
-    "City of Apache Junction"
-   ],
-   "map": "MGC, MGC - 1035 N Idaho Rd Apache Junction AZ 85119",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-18T22:00:00Z",
-    "end": "2026-12-19T01:00:00Z",
-    "notes": "We are excited to offer the opportunity for Photos with Santa at the Apache Junction Multi-Generational Center.\n\nhttps://www.apachejunctionaz.gov/calendar.aspx?EID=2645"
-   },
-   "firstSeen": "2026-11-24T21:23:01Z",
-   "revision": 1,
-   "changed": "2026-11-26T20:17:42Z"
-  },
-  {
-   "id": "de56269497",
-   "series": "e58c349228",
-   "title": "Holiday Pies and Cookies",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "startMinute": 1439,
-   "dates": "Fri, Dec 18",
-   "time": "11:59 PM",
-   "place": "Musical Instrument Museum, Phoenix",
-   "placeLines": "Musical Instrument Museum, Phoenix\n4725 E. Mayo Blvd., Phoenix, AZ, 85050",
+   "endMinute": 960,
+   "dates": "Dec 17–20",
+   "time": "9 AM–4 PM",
+   "place": "Children’s Museum of Phoenix",
+   "placeLines": "Children’s Museum of Phoenix\n215 N. 7th Street, Phoenix, AZ, 85034",
    "region": "PHOENIX",
    "category": "SEASONAL",
-   "url": "https://mim.org/events/holiday-pies-and-cookies/",
-   "image": "https://mim.org/wp-content/uploads/2026/09/vents_christmas-pies-and-cookies_1600x1200-2-768x576.jpg",
-   "imageCredit": "Musical Instrument Museum",
+   "kids": true,
+   "summary": "Let’s celebrate and learn about Hanukkah by making your very own menorah.",
+   "description": "Let’s celebrate and learn about Hanukkah by making your very own menorah.\n\nPrograms generously supported by",
+   "url": "https://childrensmuseumofphoenix.org/event/paper-plate-hanukkah-menorah/2026-12-17/",
    "sources": [
-    "Musical Instrument Museum"
+    "Children's Museum of Phoenix"
    ],
-   "map": "Musical Instrument Museum, 4725 E. Mayo Blvd., Phoenix, AZ, 85050",
+   "map": "Children’s Museum of Phoenix, 215 N. 7th Street, Phoenix, AZ, 85034",
    "calendar": {
-    "allDay": false,
-    "start": "2026-12-19T06:59:00Z",
-    "end": "2026-12-19T07:59:00Z",
-    "notes": "https://mim.org/events/holiday-pies-and-cookies/"
+    "allDay": true,
+    "start": "2026-12-17",
+    "end": "2026-12-21",
+    "notes": "Hours: 9 AM–4 PM\n\nLet’s celebrate and learn about Hanukkah by making your very own menorah.\n\nhttps://childrensmuseumofphoenix.org/event/paper-plate-hanukkah-menorah/2026-12-17/"
    },
-   "firstSeen": "2026-10-16T07:58:53Z"
+   "firstSeen": "2026-11-25T20:32:03Z",
+   "revision": 3,
+   "changed": "2026-12-19T15:57:49Z"
   },
   {
-   "id": "6fec86d317",
-   "series": "6fa3c0b398",
-   "title": "Gilbert Art Walk – Heritage District",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "startMinute": 480,
-   "endMinute": 780,
-   "dates": "Sat, Dec 19",
-   "time": "8 AM–1 PM",
-   "place": "Gilbert Farmers Market",
-   "placeLines": "Gilbert Farmers Market",
-   "region": "EAST_VALLEY",
-   "category": "ARTS",
-   "cost": "Free",
-   "free": true,
-   "summary": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public.",
-   "description": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public. We have a large array of art mediums such as jewelry, painting, ceramic, woodworking, photography and much more!",
-   "url": "https://www.discovergilbert.com/events/gilbert-art-walk/",
-   "image": "https://www.discovergilbert.com/wp-content/uploads/2024/08/Gilbert-Art-Walk.jpg",
-   "imageCredit": "Discover Gilbert",
+   "id": "b9c958057d",
+   "series": "99534e90cf",
+   "title": "Las Noches de las Luminarias",
+   "start": "2026-12-17",
+   "end": "2026-12-23",
+   "startMinute": 1020,
+   "endMinute": 1290,
+   "dates": "Dec 17–23",
+   "time": "5–9:30 PM",
+   "place": "Desert Botanical Garden, Phoenix",
+   "placeLines": "Desert Botanical Garden, Phoenix\n1201 N. Galvin Parkway, Phoenix, AZ, 85008",
+   "region": "PHOENIX",
+   "category": "SEASONAL",
+   "summary": "Experience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…",
+   "description": "Experience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias, radiant light displays, expanded live entertainment and performances and festive moments around every Garden corner.",
+   "url": "https://dbg.org/events/las-noches-de-las-luminarias/2026-12-17/",
+   "image": "https://dbg.org/wp-content/uploads/2026/08/Lumi-1.jpg",
+   "imageCredit": "Desert Botanical Garden",
    "sources": [
-    "Discover Gilbert"
+    "Desert Botanical Garden"
    ],
-   "map": "Gilbert Farmers Market, AZ",
+   "map": "Desert Botanical Garden, 1201 N. Galvin Parkway, Phoenix, AZ, 85008",
    "calendar": {
-    "allDay": false,
-    "start": "2026-12-19T15:00:00Z",
-    "end": "2026-12-19T20:00:00Z",
-    "notes": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public.\n\nhttps://www.discovergilbert.com/events/gilbert-art-walk/"
+    "allDay": true,
+    "start": "2026-12-17",
+    "end": "2026-12-24",
+    "notes": "Hours: 5–9:30 PM\n\nExperience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…\n\nhttps://dbg.org/events/las-noches-de-las-luminarias/2026-12-17/"
    },
-   "firstSeen": "2026-12-05T19:24:31Z"
-  },
-  {
-   "id": "261f7b34df",
-   "series": "199b910d7b",
-   "title": "Heritage District Farmers Market",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "startMinute": 480,
-   "endMinute": 720,
-   "dates": "Sat, Dec 19",
-   "time": "8 AM–12 PM",
-   "place": "Heritage District (University Building)",
-   "placeLines": "Heritage District (University Building)",
-   "region": "EAST_VALLEY",
-   "category": "FARMERS",
-   "summary": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.",
-   "url": "https://www.discovergilbert.com/events/heritage-district-farmers-market/",
-   "image": "https://www.discovergilbert.com/wp-content/uploads/2025/10/2026-5-Discover-Gilbert-Heritage-District-03759-scaled.jpg",
-   "imageCredit": "Discover Gilbert",
-   "sources": [
-    "Discover Gilbert"
-   ],
-   "map": "Heritage District (University Building), AZ",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-19T15:00:00Z",
-    "end": "2026-12-19T19:00:00Z",
-    "notes": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.\n\nhttps://www.discovergilbert.com/events/heritage-district-farmers-market/"
-   },
-   "firstSeen": "2026-12-10T01:35:26Z"
+   "firstSeen": "2026-10-23T15:47:42Z",
+   "revision": 1,
+   "changed": "2026-12-19T15:57:49Z"
   },
   {
    "id": "0d2cc5cd9b",
@@ -586,6 +436,39 @@
     "notes": "Santa’s making a special stop at Elevate Coffee this holiday season!\n\nhttps://azparenting.com/event/coffee-with-santa/2026-12-19/"
    },
    "firstSeen": "2026-12-12T04:20:34Z"
+  },
+  {
+   "id": "2f88ccb31c",
+   "series": "8e9f6a5cf1",
+   "title": "Christmas at The LAB",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "startMinute": 720,
+   "endMinute": 960,
+   "dates": "Sat, Dec 19",
+   "time": "12–4 PM",
+   "place": "The LAB, Glendale",
+   "placeLines": "The LAB, Glendale\n6760 W Deer Valley Rd, Glendale, 85310",
+   "region": "WEST_VALLEY",
+   "category": "SEASONAL",
+   "cost": "Free",
+   "free": true,
+   "summary": "Bring your friends and family for a free ninja Christmas celebration featuring: 🎧 Live DJ & music ❄️ Epic snowball fight 🎅 FREE pictures with Santa 🎄…",
+   "description": "Bring your friends and family for a free ninja Christmas celebration featuring:\n\n🎧 Live DJ & music\n❄️ Epic snowball fight\n🎅 FREE pictures with Santa\n🎄 Christmas games\n🛍️ Local vendors\n🎟️ Raffles & giveaways",
+   "url": "https://azparenting.com/event/christmas-at-the-lab/",
+   "image": "https://azparenting.com/wp-content/uploads/2026/12/thelab.jpg",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "The LAB, 6760 W Deer Valley Rd, Glendale, 85310",
+   "calendar": {
+    "allDay": false,
+    "start": "2026-12-19T19:00:00Z",
+    "end": "2026-12-19T23:00:00Z",
+    "notes": "Bring your friends and family for a free ninja Christmas celebration featuring: 🎧 Live DJ & music ❄️ Epic snowball fight 🎅 FREE pictures with Santa 🎄…\n\nhttps://azparenting.com/event/christmas-at-the-lab/"
+   },
+   "firstSeen": "2026-12-19T15:57:49Z"
   },
   {
    "id": "828d24780e",
@@ -1055,6 +938,37 @@
    "changed": "2026-12-18T16:51:04Z"
   },
   {
+   "id": "36dae8d459",
+   "series": "a43305e221",
+   "title": "Noon Year’s Eve",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "startMinute": 540,
+   "endMinute": 720,
+   "dates": "Thu, Dec 31",
+   "time": "9 AM–12 PM",
+   "place": "Phoenix Zoo",
+   "placeLines": "Phoenix Zoo\n455 N. Galvin Pkwy., Phoenix, AZ, 85008",
+   "region": "PHOENIX",
+   "category": "SEASONAL",
+   "summary": "Ring in the New Year with a special New Year’s Eve celebration!",
+   "description": "Ring in the New Year with a special New Year’s Eve celebration! There will be so much to do, from seeing the ball drop 12 hours early at noon to dancing the day away at the Bubble Blizzard foam party or writing down your New Year’s re-ZOO-lutions on the board.",
+   "url": "https://azparenting.com/event/noon-years-eve/",
+   "image": "https://azparenting.com/wp-content/uploads/2026/12/noonyearseve.webp",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "Phoenix Zoo, 455 N. Galvin Pkwy., Phoenix, AZ, 85008",
+   "calendar": {
+    "allDay": false,
+    "start": "2026-12-31T16:00:00Z",
+    "end": "2026-12-31T19:00:00Z",
+    "notes": "Ring in the New Year with a special New Year’s Eve celebration!\n\nhttps://azparenting.com/event/noon-years-eve/"
+   },
+   "firstSeen": "2026-12-19T15:57:49Z"
+  },
+  {
    "id": "174c3a494a",
    "series": "2b89e34a34",
    "title": "Carefree Friday Farmers Market",
@@ -1174,6 +1088,39 @@
    "firstSeen": "2026-10-16T07:58:53Z",
    "revision": 2,
    "changed": "2026-11-26T20:17:42Z"
+  },
+  {
+   "id": "0680221629",
+   "series": "e2c264df4b",
+   "title": "Tails on the Trails at ZooLights",
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "startMinute": 1050,
+   "endMinute": 1350,
+   "dates": "Tue, Jan 5",
+   "time": "5:30–10:30 PM",
+   "place": "Phoenix Zoo",
+   "placeLines": "Phoenix Zoo\n455 N. Galvin Pkwy., Phoenix, AZ, 85008",
+   "region": "PHOENIX",
+   "category": "SEASONAL",
+   "cost": "$30.00 – $35.00",
+   "free": false,
+   "summary": "🐾✨ For the first time ever, your four-legged family members are invited to join in the holiday magic at Phoenix ZooLights!",
+   "description": "🐾✨ For the first time ever, your four-legged family members are invited to join in the holiday magic at Phoenix ZooLights! Grab the leash and stroll through five million twinkling lights spread across two miles of dazzling Zoo trails. Enjoy the all-new floating Lake Lights Show, then let your pup tag along as you wander through the magical illusions of “Wander the Wonder, A Trail Less Ordinary.” It’s a paws-itively magical holiday adventure you won’t want to miss! 🎄🐶",
+   "url": "https://azparenting.com/event/tails-on-the-trails-at-zoolights/",
+   "image": "https://azparenting.com/wp-content/uploads/2026/12/tailsontrails.jpg",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "Phoenix Zoo, 455 N. Galvin Pkwy., Phoenix, AZ, 85008",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-06T00:30:00Z",
+    "end": "2027-01-06T05:30:00Z",
+    "notes": "🐾✨ For the first time ever, your four-legged family members are invited to join in the holiday magic at Phoenix ZooLights!\n\nhttps://azparenting.com/event/tails-on-the-trails-at-zoolights/"
+   },
+   "firstSeen": "2026-12-19T15:57:49Z"
   },
   {
    "id": "5a0a4f1645",
@@ -2167,6 +2114,36 @@
     "notes": "https://azmatsuri.org/"
    },
    "firstSeen": "2026-11-28T19:00:14Z"
+  },
+  {
+   "id": "d5051f58fe",
+   "series": "199b910d7b",
+   "title": "Heritage District Farmers Market",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "startMinute": 480,
+   "endMinute": 720,
+   "dates": "Sat, Feb 27",
+   "time": "8 AM–12 PM",
+   "place": "Heritage District (University Building)",
+   "placeLines": "Heritage District (University Building)",
+   "region": "EAST_VALLEY",
+   "category": "FARMERS",
+   "summary": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.",
+   "url": "https://www.discovergilbert.com/events/heritage-district-farmers-market/",
+   "image": "https://www.discovergilbert.com/wp-content/uploads/2025/10/2026-5-Discover-Gilbert-Heritage-District-03759-scaled.jpg",
+   "imageCredit": "Discover Gilbert",
+   "sources": [
+    "Discover Gilbert"
+   ],
+   "map": "Heritage District (University Building), AZ",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-02-27T15:00:00Z",
+    "end": "2027-02-27T19:00:00Z",
+    "notes": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.\n\nhttps://www.discovergilbert.com/events/heritage-district-farmers-market/"
+   },
+   "firstSeen": "2026-12-19T15:57:49Z"
   },
   {
    "id": "3312d6bada",

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Phoenix Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:36dae8d459-phoenix-happenings@nichkt.github.io
+DTSTAMP:20261219T155749Z
+SEQUENCE:0
+DTSTART:20261231T160000Z
+DTEND:20261231T190000Z
+SUMMARY:Noon Year’s Eve
+LOCATION:Phoenix Zoo\, 455 N. Galvin Pkwy.\, Phoenix\, AZ\, 85008
+DESCRIPTION:Ring in the New Year with a special New Year’s Eve celebratio
+ n!\n\nhttps://azparenting.com/event/noon-years-eve/
+URL:https://azparenting.com/event/noon-years-eve/
+END:VEVENT
+END:VCALENDAR

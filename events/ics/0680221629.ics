@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Phoenix Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0680221629-phoenix-happenings@nichkt.github.io
+DTSTAMP:20261219T155749Z
+SEQUENCE:0
+DTSTART:20270106T003000Z
+DTEND:20270106T053000Z
+SUMMARY:Tails on the Trails at ZooLights
+LOCATION:Phoenix Zoo\, 455 N. Galvin Pkwy.\, Phoenix\, AZ\, 85008
+DESCRIPTION:🐾✨ For the first time ever\, your four-legged family membe
+ rs are invited to join in the holiday magic at Phoenix ZooLights!\n\nhttps
+ ://azparenting.com/event/tails-on-the-trails-at-zoolights/
+URL:https://azparenting.com/event/tails-on-the-trails-at-zoolights/
+END:VEVENT
+END:VCALENDAR
