@@ -3,10 +3,10 @@
  "app": "Phoenix Happenings",
  "area": "Phoenix",
  "zone": "America/Phoenix",
- "generatedAt": "2026-12-19T15:57:49Z",
+ "generatedAt": "2026-12-20T16:14:53Z",
  "since": "2026-10-16T07:58:53Z",
- "from": "2026-12-19",
- "until": "2027-03-13",
+ "from": "2026-12-20",
+ "until": "2027-03-14",
  "regions": [
   {
    "id": "PHOENIX",
@@ -87,7 +87,7 @@
  "sources": [
   {
    "name": "Arizona Parenting",
-   "events": 19
+   "events": 13
   },
   {
    "name": "azmatsuri.org",
@@ -99,7 +99,7 @@
   },
   {
    "name": "City of Apache Junction",
-   "events": 5
+   "events": 4
   },
   {
    "name": "City of Litchfield Park",
@@ -107,7 +107,7 @@
   },
   {
    "name": "City of Phoenix",
-   "events": 3
+   "events": 2
   },
   {
    "name": "Desert Botanical Garden",
@@ -115,7 +115,7 @@
   },
   {
    "name": "Discover Gilbert",
-   "events": 11
+   "events": 10
   },
   {
    "name": "Musical Instrument Museum",
@@ -128,6 +128,10 @@
   {
    "name": "Town of Carefree",
    "events": 13
+  },
+  {
+   "name": "Willo Historic District",
+   "events": 1
   }
  ],
  "events": [
@@ -158,16 +162,16 @@
    "firstSeen": "2026-12-04T19:48:13Z"
   },
   {
-   "id": "ef59022b1c",
+   "id": "322f03d42d",
    "series": "0cdcd4f74b",
    "title": "2026 Guide to AZ Holiday Happenings",
-   "start": "2026-12-17",
+   "start": "2026-12-18",
    "end": "2027-01-03",
-   "dates": "Dec 17–Jan 3",
+   "dates": "Dec 18–Jan 3",
    "category": "SEASONAL",
    "summary": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.",
    "description": "Your 2026 Guide to Holiday Events\n\nArizona is full of holiday cheer this time of year. Join these local events for a fun-filled holiday season!\n\nView the entire guide here: azparenting.com/2026-holiday-events/\n\nEvents are subject to change, and some sell out, so we encourage you to check event websites before planning your visit.",
-   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-17/",
+   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-18/",
    "image": "https://azparenting.com/wp-content/uploads/2025/11/AZP_Slider_5-2-1.jpg",
    "imageCredit": "Arizona Parenting",
    "sources": [
@@ -175,19 +179,19 @@
    ],
    "calendar": {
     "allDay": true,
-    "start": "2026-12-17",
+    "start": "2026-12-18",
     "end": "2027-01-04",
-    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-17/"
+    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-18/"
    },
-   "firstSeen": "2026-12-19T15:57:49Z"
+   "firstSeen": "2026-12-20T16:14:53Z"
   },
   {
    "id": "8ab1051f5c",
    "series": "6bc8f53277",
    "title": "The Night Before Christmas",
-   "start": "2026-12-17",
+   "start": "2026-12-18",
    "end": "2026-12-20",
-   "dates": "Dec 17–20",
+   "dates": "Dec 18–20",
    "place": "The Great Arizona Puppet Theater, Phoenix",
    "placeLines": "The Great Arizona Puppet Theater, Phoenix\n302 W. Latham St., Phoenix, AZ",
    "region": "PHOENIX",
@@ -196,7 +200,7 @@
    "free": false,
    "summary": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.",
    "description": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nRecommended for ages 3 and up.\n\nTickets must be purchased in advance: reserve here or call 602-262-2050 x 0.",
-   "url": "https://azparenting.com/event/the-night-before-christmas-2/2026-12-17/",
+   "url": "https://azparenting.com/event/the-night-before-christmas-2/2026-12-18/",
    "image": "https://azparenting.com/wp-content/uploads/2026/12/thenightbefore.jpg",
    "imageCredit": "Arizona Parenting",
    "sources": [
@@ -205,21 +209,23 @@
    "map": "The Great Arizona Puppet Theater, 302 W. Latham St., Phoenix, AZ",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-17",
+    "start": "2026-12-18",
     "end": "2026-12-21",
-    "notes": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nhttps://azparenting.com/event/the-night-before-christmas-2/2026-12-17/"
+    "notes": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nhttps://azparenting.com/event/the-night-before-christmas-2/2026-12-18/"
    },
-   "firstSeen": "2026-12-02T09:09:00Z"
+   "firstSeen": "2026-12-02T09:09:00Z",
+   "revision": 1,
+   "changed": "2026-12-20T16:14:53Z"
   },
   {
    "id": "3b00a08905",
    "series": "84087ebf24",
    "title": "“Paper Plate Hanukkah Menorah”",
-   "start": "2026-12-17",
+   "start": "2026-12-18",
    "end": "2026-12-20",
    "startMinute": 540,
    "endMinute": 960,
-   "dates": "Dec 17–20",
+   "dates": "Dec 18–20",
    "time": "9 AM–4 PM",
    "place": "Children’s Museum of Phoenix",
    "placeLines": "Children’s Museum of Phoenix\n215 N. 7th Street, Phoenix, AZ, 85034",
@@ -228,30 +234,30 @@
    "kids": true,
    "summary": "Let’s celebrate and learn about Hanukkah by making your very own menorah.",
    "description": "Let’s celebrate and learn about Hanukkah by making your very own menorah.\n\nPrograms generously supported by",
-   "url": "https://childrensmuseumofphoenix.org/event/paper-plate-hanukkah-menorah/2026-12-17/",
+   "url": "https://childrensmuseumofphoenix.org/event/paper-plate-hanukkah-menorah/2026-12-18/",
    "sources": [
     "Children's Museum of Phoenix"
    ],
    "map": "Children’s Museum of Phoenix, 215 N. 7th Street, Phoenix, AZ, 85034",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-17",
+    "start": "2026-12-18",
     "end": "2026-12-21",
-    "notes": "Hours: 9 AM–4 PM\n\nLet’s celebrate and learn about Hanukkah by making your very own menorah.\n\nhttps://childrensmuseumofphoenix.org/event/paper-plate-hanukkah-menorah/2026-12-17/"
+    "notes": "Hours: 9 AM–4 PM\n\nLet’s celebrate and learn about Hanukkah by making your very own menorah.\n\nhttps://childrensmuseumofphoenix.org/event/paper-plate-hanukkah-menorah/2026-12-18/"
    },
    "firstSeen": "2026-11-25T20:32:03Z",
-   "revision": 3,
-   "changed": "2026-12-19T15:57:49Z"
+   "revision": 4,
+   "changed": "2026-12-20T16:14:53Z"
   },
   {
    "id": "b9c958057d",
    "series": "99534e90cf",
    "title": "Las Noches de las Luminarias",
-   "start": "2026-12-17",
+   "start": "2026-12-18",
    "end": "2026-12-23",
    "startMinute": 1020,
    "endMinute": 1290,
-   "dates": "Dec 17–23",
+   "dates": "Dec 18–23",
    "time": "5–9:30 PM",
    "place": "Desert Botanical Garden, Phoenix",
    "placeLines": "Desert Botanical Garden, Phoenix\n1201 N. Galvin Parkway, Phoenix, AZ, 85008",
@@ -259,7 +265,7 @@
    "category": "SEASONAL",
    "summary": "Experience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…",
    "description": "Experience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias, radiant light displays, expanded live entertainment and performances and festive moments around every Garden corner.",
-   "url": "https://dbg.org/events/las-noches-de-las-luminarias/2026-12-17/",
+   "url": "https://dbg.org/events/las-noches-de-las-luminarias/2026-12-18/",
    "image": "https://dbg.org/wp-content/uploads/2026/08/Lumi-1.jpg",
    "imageCredit": "Desert Botanical Garden",
    "sources": [
@@ -268,299 +274,13 @@
    "map": "Desert Botanical Garden, 1201 N. Galvin Parkway, Phoenix, AZ, 85008",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-17",
+    "start": "2026-12-18",
     "end": "2026-12-24",
-    "notes": "Hours: 5–9:30 PM\n\nExperience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…\n\nhttps://dbg.org/events/las-noches-de-las-luminarias/2026-12-17/"
+    "notes": "Hours: 5–9:30 PM\n\nExperience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…\n\nhttps://dbg.org/events/las-noches-de-las-luminarias/2026-12-18/"
    },
    "firstSeen": "2026-10-23T15:47:42Z",
-   "revision": 1,
-   "changed": "2026-12-19T15:57:49Z"
-  },
-  {
-   "id": "0d2cc5cd9b",
-   "series": "a4915b66a8",
-   "title": "Gilbert Art Walk – Verde at Cooley Station",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "startMinute": 540,
-   "endMinute": 780,
-   "dates": "Sat, Dec 19",
-   "time": "9 AM–1 PM",
-   "place": "Verde at Cooley Station",
-   "placeLines": "Verde at Cooley Station",
-   "region": "EAST_VALLEY",
-   "category": "ARTS",
-   "cost": "Free",
-   "free": true,
-   "summary": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public.",
-   "description": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public. We have a large array of art mediums such as jewelry, painting, ceramic, woodworking, photography and much more!",
-   "url": "https://www.discovergilbert.com/events/gilbert-art-walk-verde-at-cooley-station/",
-   "image": "https://www.discovergilbert.com/wp-content/uploads/2024/08/Gilbert-Art-Walk.jpg",
-   "imageCredit": "Discover Gilbert",
-   "sources": [
-    "Discover Gilbert"
-   ],
-   "map": "Verde at Cooley Station, AZ",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-19T16:00:00Z",
-    "end": "2026-12-19T20:00:00Z",
-    "notes": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public.\n\nhttps://www.discovergilbert.com/events/gilbert-art-walk-verde-at-cooley-station/"
-   },
-   "firstSeen": "2026-12-18T16:51:04Z"
-  },
-  {
-   "id": "c0f27b04ac",
-   "series": "b8cde7274c",
-   "title": "Michaels Hosts Screen-Free Holiday Crafting",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "startMinute": 600,
-   "endMinute": 720,
-   "dates": "Sat, Dec 19",
-   "time": "10 AM–12 PM",
-   "place": "Michaels",
-   "placeLines": "Michaels",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Michaels is hosting a series of festive, in-store crafting events throughout November and December, offering opportunities to make personalized holiday…",
-   "description": "Michaels is hosting a series of festive, in-store crafting events throughout November and December, offering opportunities to make personalized holiday keepsakes and celebrate the season.\n\nUpcoming events include:\n\n• Saturday, Nov. 14: Kids Club – Air Dry Clay Figurines | 10 a.m.–12 p.m.\n• Sunday, Nov. 15: Cookie Cutter Clay Ornaments | 1–3 p.m.\n• Sunday, Dec. 6: Handknit Yarn Muff | 1–3 p.m.\n• Saturday, Dec. 12: Kids Club – Painted Wood Ornaments | 10 a.m.–12 p.m.\n• Sunday, Dec. 13: Holiday Junk Journal | 1–3 p.m.\n• Saturday, Dec. 19: Kids Club – Cookie Decorating | 10 a.m.–12 p.m.",
-   "url": "https://azparenting.com/event/michaels-hosts-screen-free-holiday-crafting/2026-12-19/",
-   "image": "https://azparenting.com/wp-content/uploads/2025/11/michaels.jpg",
-   "imageCredit": "Arizona Parenting",
-   "sources": [
-    "Arizona Parenting"
-   ],
-   "map": "Michaels, AZ",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-19T17:00:00Z",
-    "end": "2026-12-19T19:00:00Z",
-    "notes": "Michaels is hosting a series of festive, in-store crafting events throughout November and December, offering opportunities to make personalized holiday…\n\nhttps://azparenting.com/event/michaels-hosts-screen-free-holiday-crafting/2026-12-19/"
-   },
-   "firstSeen": "2026-12-08T00:36:51Z"
-  },
-  {
-   "id": "af5d122a7d",
-   "series": "874b9e0617",
-   "title": "Photos with Santa Paws",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "startMinute": 600,
-   "endMinute": 1439,
-   "dates": "Sat, Dec 19",
-   "time": "10 AM–11:59 PM",
-   "place": "Dutchman Dog Park and Pained Sky Dog Park, Apache Junction",
-   "placeLines": "Dutchman Dog Park and Pained Sky Dog Park, Apache Junction",
-   "region": "EAST_VALLEY",
-   "category": "SEASONAL",
-   "kids": true,
-   "summary": "Bring your furry, four-legged friend and take a free photo with Santa on December 19th!",
-   "description": "Bring your furry, four-legged friend and take a free photo with Santa on December 19th!\n\nWe're thrilled to offer two locations and time frames again this year!\n-Painted Sky Dog Park (10200 S. Picacho Trail) from 10am-12pm\n-Dutchman Dog Park (247 E. Superstition Blvd) from 2pm-4pm\n\nNo registration is required, just stop by anytime! https://www.apachejunctionaz.gov/calendar.aspx?EID=2646",
-   "url": "https://www.apachejunctionaz.gov/calendar.aspx?EID=2646",
-   "sources": [
-    "City of Apache Junction"
-   ],
-   "map": "Dutchman Dog Park and Pained Sky Dog Park, Dutchman Dog Park and Pained Sky Dog Park - 10200 S. Picacho Trail Apache Junction AZ 85119",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-19T17:00:00Z",
-    "end": "2026-12-20T06:59:00Z",
-    "notes": "Bring your furry, four-legged friend and take a free photo with Santa on December 19th!\n\nhttps://www.apachejunctionaz.gov/calendar.aspx?EID=2646"
-   },
-   "firstSeen": "2026-11-24T21:23:01Z",
-   "revision": 1,
-   "changed": "2026-11-26T20:17:42Z"
-  },
-  {
-   "id": "2d3ed12b69",
-   "series": "c0e7f42efb",
-   "title": "Candie’s Character Carnival",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "startMinute": 660,
-   "endMinute": 840,
-   "dates": "Sat, Dec 19",
-   "time": "11 AM–2 PM",
-   "place": "Arizona Boardwalk",
-   "placeLines": "Arizona Boardwalk\n9500 E. Via de Ventura, AZ",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "Experience a day of family fun with character meet-and-greets with your favorite holiday characters!",
-   "description": "Experience a day of family fun with character meet-and-greets with your favorite holiday characters! Also meet superheroes, princesses, TV friends, fairies, mermaids, stilt walkers, and many more! Plus enjoy face painting, inflatables, live stage performances, a soft play toddler area, music, games, crafts, coloring activities, and a variety of family friendly vendors offering unique and fun products.",
-   "url": "https://azparenting.com/event/candies-character-carnival-3/",
-   "image": "https://azparenting.com/wp-content/uploads/2025/11/candies.jpg",
-   "imageCredit": "Arizona Parenting",
-   "sources": [
-    "Arizona Parenting"
-   ],
-   "map": "Arizona Boardwalk, 9500 E. Via de Ventura, AZ",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-19T18:00:00Z",
-    "end": "2026-12-19T21:00:00Z",
-    "notes": "Experience a day of family fun with character meet-and-greets with your favorite holiday characters!\n\nhttps://azparenting.com/event/candies-character-carnival-3/"
-   },
-   "firstSeen": "2026-12-03T13:36:17Z"
-  },
-  {
-   "id": "77358121a3",
-   "series": "abcee407cb",
-   "title": "Coffee with Santa",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "startMinute": 660,
-   "endMinute": 780,
-   "dates": "Sat, Dec 19",
-   "time": "11 AM–1 PM",
-   "place": "Elevate Coffee, Phoenix",
-   "placeLines": "Elevate Coffee, Phoenix\n2460 W Happy Valley Rd, Phoenix, 85085",
-   "region": "PHOENIX",
-   "category": "FOOD",
-   "kids": true,
-   "summary": "Santa’s making a special stop at Elevate Coffee this holiday season!",
-   "description": "Santa’s making a special stop at Elevate Coffee this holiday season! Sip on something festive, snap a photo with the man in red, and savor a little Christmas magic with the whole family. 🎅🏼☕\n\nBring your wish lists, your holiday spirit and your best smiles!",
-   "url": "https://azparenting.com/event/coffee-with-santa/2026-12-19/",
-   "image": "https://azparenting.com/wp-content/uploads/2026/12/Coffee-with-Santa-e1797016146166.webp",
-   "imageCredit": "Arizona Parenting",
-   "sources": [
-    "Arizona Parenting"
-   ],
-   "map": "Elevate Coffee, 2460 W Happy Valley Rd, Phoenix, 85085",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-19T18:00:00Z",
-    "end": "2026-12-19T20:00:00Z",
-    "notes": "Santa’s making a special stop at Elevate Coffee this holiday season!\n\nhttps://azparenting.com/event/coffee-with-santa/2026-12-19/"
-   },
-   "firstSeen": "2026-12-12T04:20:34Z"
-  },
-  {
-   "id": "2f88ccb31c",
-   "series": "8e9f6a5cf1",
-   "title": "Christmas at The LAB",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "startMinute": 720,
-   "endMinute": 960,
-   "dates": "Sat, Dec 19",
-   "time": "12–4 PM",
-   "place": "The LAB, Glendale",
-   "placeLines": "The LAB, Glendale\n6760 W Deer Valley Rd, Glendale, 85310",
-   "region": "WEST_VALLEY",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Bring your friends and family for a free ninja Christmas celebration featuring: 🎧 Live DJ & music ❄️ Epic snowball fight 🎅 FREE pictures with Santa 🎄…",
-   "description": "Bring your friends and family for a free ninja Christmas celebration featuring:\n\n🎧 Live DJ & music\n❄️ Epic snowball fight\n🎅 FREE pictures with Santa\n🎄 Christmas games\n🛍️ Local vendors\n🎟️ Raffles & giveaways",
-   "url": "https://azparenting.com/event/christmas-at-the-lab/",
-   "image": "https://azparenting.com/wp-content/uploads/2026/12/thelab.jpg",
-   "imageCredit": "Arizona Parenting",
-   "sources": [
-    "Arizona Parenting"
-   ],
-   "map": "The LAB, 6760 W Deer Valley Rd, Glendale, 85310",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-19T19:00:00Z",
-    "end": "2026-12-19T23:00:00Z",
-    "notes": "Bring your friends and family for a free ninja Christmas celebration featuring: 🎧 Live DJ & music ❄️ Epic snowball fight 🎅 FREE pictures with Santa 🎄…\n\nhttps://azparenting.com/event/christmas-at-the-lab/"
-   },
-   "firstSeen": "2026-12-19T15:57:49Z"
-  },
-  {
-   "id": "828d24780e",
-   "series": "992e795920",
-   "title": "Autism Event: Maryvale’s Merry & Bright Christmas Celebration!",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "startMinute": 750,
-   "endMinute": 870,
-   "dates": "Sat, Dec 19",
-   "time": "12:30–2:30 PM",
-   "place": "Success On The Spectrum, Phoenix",
-   "placeLines": "Success On The Spectrum, Phoenix\n4616 N 51st Ave #216, Phoenix, 85031",
-   "region": "PHOENIX",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Join the families and staff for an afternoon of Christmas cheer, family fun, and festive activities.",
-   "description": "Join the families and staff for an afternoon of Christmas cheer, family fun, and festive activities.\n\nHoliday Activities:\n\n• 🎅 Meet Santa: Take pictures with Santa from 12:30 PM – 2:00 PM. Bring your phone to capture the memories!\n• ☃️Enjoy our indoor playground.\n• 🎄Explore our Christmas Activity Station.\n• 🍬Enjoy festive holiday treats in our kitchen.",
-   "url": "https://azparenting.com/event/autism-event-maryvales-merry-bright-christmas-celebration/",
-   "image": "https://azparenting.com/wp-content/uploads/2026/12/merryandbright.jpg",
-   "imageCredit": "Arizona Parenting",
-   "sources": [
-    "Arizona Parenting"
-   ],
-   "map": "Success On The Spectrum, 4616 N 51st Ave #216, Phoenix, 85031",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-19T19:30:00Z",
-    "end": "2026-12-19T21:30:00Z",
-    "notes": "Join the families and staff for an afternoon of Christmas cheer, family fun, and festive activities.\n\nhttps://azparenting.com/event/autism-event-maryvales-merry-bright-christmas-celebration/"
-   },
-   "firstSeen": "2026-12-18T16:51:04Z"
-  },
-  {
-   "id": "45bc11c267",
-   "series": "7dcca45bf7",
-   "title": "Pressed & Printed: Holiday Card Creations at Burton Barr Central Library",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "startMinute": 840,
-   "endMinute": 930,
-   "dates": "Sat, Dec 19",
-   "time": "2–3:30 PM",
-   "place": "Burton Barr Central Library",
-   "placeLines": "Burton Barr Central Library",
-   "region": "PHOENIX",
-   "category": "SEASONAL",
-   "url": "https://www.phoenix.gov/calendar/phoenix-public-library/pressed---printed--holiday-card-creations-at-burton-barr-central.html",
-   "sources": [
-    "City of Phoenix"
-   ],
-   "map": "Burton Barr Central Library, AZ",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-19T21:00:00Z",
-    "end": "2026-12-19T22:30:00Z",
-    "notes": "https://www.phoenix.gov/calendar/phoenix-public-library/pressed---printed--holiday-card-creations-at-burton-barr-central.html"
-   },
-   "firstSeen": "2026-11-25T20:32:03Z"
-  },
-  {
-   "id": "edc9ee622b",
-   "series": "82da7ea83b",
-   "title": "Holiday Traditions and Transformations",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "startMinute": 1140,
-   "dates": "Sat, Dec 19",
-   "time": "7 PM",
-   "place": "North Canyon High School, Phoenix",
-   "placeLines": "North Canyon High School, Phoenix\n1700 E Union Hills, Phoenix, 85024",
-   "region": "PHOENIX",
-   "category": "SEASONAL",
-   "cost": "$10.00",
-   "free": false,
-   "summary": "Ellington reimagines Tchaikovsky’s The Nutcracker in a new way, McAlister combines two of Franck’s French carols in a classical mashup, and you’ve never heard…",
-   "description": "Ellington reimagines Tchaikovsky’s The Nutcracker in a new way, McAlister combines two of Franck’s French carols in a classical mashup, and you’ve never heard Jingle Bells performed quite like Wasson’s imaginative arrangement. Enjoy the holidays with all your family and friends! Guest Conductor Dylan Suehiro will be leading this imaginative holiday concert.",
-   "url": "https://azparenting.com/event/holiday-traditions-and-transformations/",
-   "image": "https://azparenting.com/wp-content/uploads/2026/11/Nutcrakcer.jpg",
-   "imageCredit": "Arizona Parenting",
-   "sources": [
-    "Arizona Parenting"
-   ],
-   "map": "North Canyon High School, 1700 E Union Hills, Phoenix, 85024",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-20T02:00:00Z",
-    "end": "2026-12-20T03:00:00Z",
-    "notes": "Ellington reimagines Tchaikovsky’s The Nutcracker in a new way, McAlister combines two of Franck’s French carols in a classical mashup, and you’ve never heard…\n\nhttps://azparenting.com/event/holiday-traditions-and-transformations/"
-   },
-   "firstSeen": "2026-11-19T19:31:30Z"
+   "revision": 2,
+   "changed": "2026-12-20T16:14:53Z"
   },
   {
    "id": "62b6a4e0a7",
@@ -2330,6 +2050,30 @@
     "notes": "Join us every Friday from 9 a.m.\n\nhttps://www.carefree.org/events"
    },
    "firstSeen": "2026-12-18T16:51:04Z"
+  },
+  {
+   "id": "d097c7bf04",
+   "series": "98fb013cc9",
+   "title": "Sunday Off Central Block Party",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "startMinute": 600,
+   "endMinute": 900,
+   "dates": "Sun, Mar 14",
+   "time": "10 AM–3 PM",
+   "region": "PHOENIX",
+   "category": "COMMUNITY",
+   "url": "https://willophx.com/event/sunday-off-central-block-party/",
+   "sources": [
+    "Willo Historic District"
+   ],
+   "calendar": {
+    "allDay": false,
+    "start": "2027-03-14T17:00:00Z",
+    "end": "2027-03-14T22:00:00Z",
+    "notes": "https://willophx.com/event/sunday-off-central-block-party/"
+   },
+   "firstSeen": "2026-12-20T16:14:53Z"
   }
  ],
  "gemini": {

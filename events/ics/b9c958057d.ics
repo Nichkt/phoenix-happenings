@@ -5,10 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:b9c958057d-phoenix-happenings@nichkt.github.io
-DTSTAMP:20261219T155749Z
-SEQUENCE:1
-LAST-MODIFIED:20261219T155749Z
-DTSTART;VALUE=DATE:20261217
+DTSTAMP:20261220T161453Z
+SEQUENCE:2
+LAST-MODIFIED:20261220T161453Z
+DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261224
 TRANSP:TRANSPARENT
 SUMMARY:Las Noches de las Luminarias
@@ -17,7 +17,7 @@ LOCATION:Desert Botanical Garden\, 1201 N. Galvin Parkway\, Phoenix\, AZ\,
 DESCRIPTION:Hours: 5–9:30 PM\n\nExperience more nights\, more music and m
  ore twinkle as the Garden transforms into a dazzling holiday escape filled
   with thousands of glowing luminarias\,…\n\nhttps://dbg.org/events/las-n
- oches-de-las-luminarias/2026-12-17/
-URL:https://dbg.org/events/las-noches-de-las-luminarias/2026-12-17/
+ oches-de-las-luminarias/2026-12-18/
+URL:https://dbg.org/events/las-noches-de-las-luminarias/2026-12-18/
 END:VEVENT
 END:VCALENDAR

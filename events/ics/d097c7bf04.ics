@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Phoenix Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d097c7bf04-phoenix-happenings@nichkt.github.io
+DTSTAMP:20261220T161453Z
+SEQUENCE:0
+DTSTART:20270314T170000Z
+DTEND:20270314T220000Z
+SUMMARY:Sunday Off Central Block Party
+DESCRIPTION:https://willophx.com/event/sunday-off-central-block-party/
+URL:https://willophx.com/event/sunday-off-central-block-party/
+END:VEVENT
+END:VCALENDAR
