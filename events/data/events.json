@@ -3,10 +3,10 @@
  "app": "Phoenix Happenings",
  "area": "Phoenix",
  "zone": "America/Phoenix",
- "generatedAt": "2026-12-21T20:20:38Z",
+ "generatedAt": "2026-12-22T18:02:36Z",
  "since": "2026-10-16T07:58:53Z",
- "from": "2026-12-21",
- "until": "2027-03-15",
+ "from": "2026-12-22",
+ "until": "2027-03-16",
  "regions": [
   {
    "id": "PHOENIX",
@@ -115,7 +115,7 @@
   },
   {
    "name": "Discover Gilbert",
-   "events": 11
+   "events": 12
   },
   {
    "name": "Musical Instrument Museum",
@@ -162,16 +162,16 @@
    "firstSeen": "2026-12-04T19:48:13Z"
   },
   {
-   "id": "8f6959706b",
+   "id": "5545f2275d",
    "series": "0cdcd4f74b",
    "title": "2026 Guide to AZ Holiday Happenings",
-   "start": "2026-12-19",
+   "start": "2026-12-20",
    "end": "2027-01-03",
-   "dates": "Dec 19–Jan 3",
+   "dates": "Dec 20–Jan 3",
    "category": "SEASONAL",
    "summary": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.",
    "description": "Your 2026 Guide to Holiday Events\n\nArizona is full of holiday cheer this time of year. Join these local events for a fun-filled holiday season!\n\nView the entire guide here: azparenting.com/2026-holiday-events/\n\nEvents are subject to change, and some sell out, so we encourage you to check event websites before planning your visit.",
-   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-19/",
+   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-20/",
    "image": "https://azparenting.com/wp-content/uploads/2025/11/AZP_Slider_5-2-1.jpg",
    "imageCredit": "Arizona Parenting",
    "sources": [
@@ -179,21 +179,21 @@
    ],
    "calendar": {
     "allDay": true,
-    "start": "2026-12-19",
+    "start": "2026-12-20",
     "end": "2027-01-04",
-    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-19/"
+    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-20/"
    },
-   "firstSeen": "2026-12-21T20:20:38Z"
+   "firstSeen": "2026-12-22T18:02:36Z"
   },
   {
    "id": "b9c958057d",
    "series": "99534e90cf",
    "title": "Las Noches de las Luminarias",
-   "start": "2026-12-19",
+   "start": "2026-12-20",
    "end": "2026-12-23",
    "startMinute": 1020,
    "endMinute": 1290,
-   "dates": "Dec 19–23",
+   "dates": "Dec 20–23",
    "time": "5–9:30 PM",
    "place": "Desert Botanical Garden, Phoenix",
    "placeLines": "Desert Botanical Garden, Phoenix\n1201 N. Galvin Parkway, Phoenix, AZ, 85008",
@@ -201,7 +201,7 @@
    "category": "SEASONAL",
    "summary": "Experience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…",
    "description": "Experience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias, radiant light displays, expanded live entertainment and performances and festive moments around every Garden corner.",
-   "url": "https://dbg.org/events/las-noches-de-las-luminarias/2026-12-19/",
+   "url": "https://dbg.org/events/las-noches-de-las-luminarias/2026-12-20/",
    "image": "https://dbg.org/wp-content/uploads/2026/08/Lumi-1.jpg",
    "imageCredit": "Desert Botanical Garden",
    "sources": [
@@ -210,13 +210,13 @@
    "map": "Desert Botanical Garden, 1201 N. Galvin Parkway, Phoenix, AZ, 85008",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-19",
+    "start": "2026-12-20",
     "end": "2026-12-24",
-    "notes": "Hours: 5–9:30 PM\n\nExperience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…\n\nhttps://dbg.org/events/las-noches-de-las-luminarias/2026-12-19/"
+    "notes": "Hours: 5–9:30 PM\n\nExperience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…\n\nhttps://dbg.org/events/las-noches-de-las-luminarias/2026-12-20/"
    },
    "firstSeen": "2026-10-23T15:47:42Z",
-   "revision": 3,
-   "changed": "2026-12-21T20:20:38Z"
+   "revision": 4,
+   "changed": "2026-12-22T18:02:36Z"
   },
   {
    "id": "62b6a4e0a7",
@@ -463,6 +463,37 @@
     "notes": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.\n\nhttps://www.discovergilbert.com/events/heritage-district-farmers-market/"
    },
    "firstSeen": "2026-12-10T01:35:26Z"
+  },
+  {
+   "id": "5ce7fc251a",
+   "series": "4ad2e25820",
+   "title": "Citrus U-Pick and Mini Market",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "startMinute": 540,
+   "endMinute": 720,
+   "dates": "Sat, Dec 26",
+   "time": "9 AM–12 PM",
+   "place": "Agritopia Farm",
+   "placeLines": "Agritopia Farm",
+   "region": "EAST_VALLEY",
+   "category": "NIGHT_MARKET",
+   "summary": "Citrus U-Pick and Mini Market at Agritopia Farm Wander through our citrus orchard and pick fresh citrus straight from the trees!",
+   "description": "Citrus U-Pick and Mini Market at Agritopia Farm Wander through our citrus orchard and pick fresh citrus straight from the trees! This is one of the only times you can walk through the orchard and pick your own citrus, so bring your family and fill up on your favorites. Browse our farm booth and a…",
+   "url": "https://www.discovergilbert.com/events/citrus-u-pick-702/",
+   "image": "https://www.discovergilbert.com/wp-content/uploads/2025/08/tempImageCtBKCF.gif",
+   "imageCredit": "Discover Gilbert",
+   "sources": [
+    "Discover Gilbert"
+   ],
+   "map": "Agritopia Farm, AZ",
+   "calendar": {
+    "allDay": false,
+    "start": "2026-12-26T16:00:00Z",
+    "end": "2026-12-26T19:00:00Z",
+    "notes": "Citrus U-Pick and Mini Market at Agritopia Farm Wander through our citrus orchard and pick fresh citrus straight from the trees!\n\nhttps://www.discovergilbert.com/events/citrus-u-pick-702/"
+   },
+   "firstSeen": "2026-12-22T18:02:36Z"
   },
   {
    "id": "e474bb6c5b",
