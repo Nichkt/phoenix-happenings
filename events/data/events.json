@@ -3,10 +3,10 @@
  "app": "Phoenix Happenings",
  "area": "Phoenix",
  "zone": "America/Phoenix",
- "generatedAt": "2026-12-24T01:26:26Z",
+ "generatedAt": "2026-12-24T17:50:42Z",
  "since": "2026-10-16T07:58:53Z",
- "from": "2026-12-23",
- "until": "2027-03-17",
+ "from": "2026-12-24",
+ "until": "2027-03-18",
  "regions": [
   {
    "id": "PHOENIX",
@@ -87,15 +87,11 @@
  "sources": [
   {
    "name": "Arizona Parenting",
-   "events": 12
-  },
-  {
-   "name": "azmatsuri.org",
-   "events": 1
+   "events": 9
   },
   {
    "name": "Children's Museum of Phoenix",
-   "events": 5
+   "events": 4
   },
   {
    "name": "City of Apache Junction",
@@ -111,11 +107,11 @@
   },
   {
    "name": "Desert Botanical Garden",
-   "events": 8
+   "events": 7
   },
   {
    "name": "Discover Gilbert",
-   "events": 13
+   "events": 12
   },
   {
    "name": "Musical Instrument Museum",
@@ -162,16 +158,16 @@
    "firstSeen": "2026-12-04T19:48:13Z"
   },
   {
-   "id": "887236aa0c",
+   "id": "b24e2e22c0",
    "series": "0cdcd4f74b",
    "title": "2026 Guide to AZ Holiday Happenings",
-   "start": "2026-12-21",
+   "start": "2026-12-22",
    "end": "2027-01-03",
-   "dates": "Dec 21–Jan 3",
+   "dates": "Dec 22–Jan 3",
    "category": "SEASONAL",
    "summary": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.",
    "description": "Your 2026 Guide to Holiday Events\n\nArizona is full of holiday cheer this time of year. Join these local events for a fun-filled holiday season!\n\nView the entire guide here: azparenting.com/2026-holiday-events/\n\nEvents are subject to change, and some sell out, so we encourage you to check event websites before planning your visit.",
-   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-21/",
+   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-22/",
    "image": "https://azparenting.com/wp-content/uploads/2025/11/AZP_Slider_5-2-1.jpg",
    "imageCredit": "Arizona Parenting",
    "sources": [
@@ -179,201 +175,11 @@
    ],
    "calendar": {
     "allDay": true,
-    "start": "2026-12-21",
+    "start": "2026-12-22",
     "end": "2027-01-04",
-    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-21/"
+    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-22/"
    },
-   "firstSeen": "2026-12-23T17:59:14Z"
-  },
-  {
-   "id": "62b6a4e0a7",
-   "series": "4fb3ff4144",
-   "title": "Kwanzaa Placemat",
-   "start": "2026-12-21",
-   "end": "2026-12-23",
-   "startMinute": 540,
-   "endMinute": 960,
-   "dates": "Dec 21–23",
-   "time": "9 AM–4 PM",
-   "place": "Children’s Museum of Phoenix",
-   "placeLines": "Children’s Museum of Phoenix\n215 N. 7th Street, Phoenix, AZ, 85034",
-   "region": "PHOENIX",
-   "category": "SEASONAL",
-   "kids": true,
-   "summary": "Make a place mat to decorate your Kwanzaa celebration table.",
-   "description": "Make a place mat to decorate your Kwanzaa celebration table. These simple-to-make woven construction paper place mats represent a straw place mat (called mkeka in Swahili).",
-   "url": "https://childrensmuseumofphoenix.org/event/kwanzaa-placemat/2026-12-21/",
-   "sources": [
-    "Children's Museum of Phoenix"
-   ],
-   "map": "Children’s Museum of Phoenix, 215 N. 7th Street, Phoenix, AZ, 85034",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-21",
-    "end": "2026-12-24",
-    "notes": "Hours: 9 AM–4 PM\n\nMake a place mat to decorate your Kwanzaa celebration table.\n\nhttps://childrensmuseumofphoenix.org/event/kwanzaa-placemat/2026-12-21/"
-   },
-   "firstSeen": "2026-11-26T20:17:42Z",
-   "revision": 1,
-   "changed": "2026-12-10T01:35:26Z"
-  },
-  {
-   "id": "b9c958057d",
-   "series": "99534e90cf",
-   "title": "Las Noches de las Luminarias",
-   "start": "2026-12-21",
-   "end": "2026-12-23",
-   "startMinute": 1020,
-   "endMinute": 1290,
-   "dates": "Dec 21–23",
-   "time": "5–9:30 PM",
-   "place": "Desert Botanical Garden, Phoenix",
-   "placeLines": "Desert Botanical Garden, Phoenix\n1201 N. Galvin Parkway, Phoenix, AZ, 85008",
-   "region": "PHOENIX",
-   "category": "SEASONAL",
-   "summary": "Experience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…",
-   "description": "Experience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias, radiant light displays, expanded live entertainment and performances and festive moments around every Garden corner.",
-   "url": "https://dbg.org/events/las-noches-de-las-luminarias/2026-12-21/",
-   "image": "https://dbg.org/wp-content/uploads/2026/08/Lumi-1.jpg",
-   "imageCredit": "Desert Botanical Garden",
-   "sources": [
-    "Desert Botanical Garden"
-   ],
-   "map": "Desert Botanical Garden, 1201 N. Galvin Parkway, Phoenix, AZ, 85008",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-21",
-    "end": "2026-12-24",
-    "notes": "Hours: 5–9:30 PM\n\nExperience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…\n\nhttps://dbg.org/events/las-noches-de-las-luminarias/2026-12-21/"
-   },
-   "firstSeen": "2026-10-23T15:47:42Z",
-   "revision": 5,
-   "changed": "2026-12-23T17:59:14Z"
-  },
-  {
-   "id": "f4df2aa87c",
-   "series": "69eb781fd1",
-   "title": "Holiday Extravaganza",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "startMinute": 870,
-   "endMinute": 1020,
-   "dates": "Wed, Dec 23",
-   "time": "2:30–5 PM",
-   "place": "Great Skate Glendale",
-   "placeLines": "Great Skate Glendale\n10054 N. 43rd Ave, Glendale, AZ, 85302",
-   "region": "WEST_VALLEY",
-   "category": "SEASONAL",
-   "cost": "$7.00",
-   "free": false,
-   "summary": "Get in the holiday spirit early at Great Skate Glendale’s Holiday Extravaganza!",
-   "description": "Get in the holiday spirit early at Great Skate Glendale’s Holiday Extravaganza! Skate with some of the most beloved characters with festive music, holiday fun and an affordable Winter Break afternoon for the whole family.",
-   "url": "https://azparenting.com/event/holiday-extravaganza/",
-   "image": "https://azparenting.com/wp-content/uploads/2026/12/greatskate.jpg",
-   "imageCredit": "Arizona Parenting",
-   "sources": [
-    "Arizona Parenting"
-   ],
-   "map": "Great Skate Glendale, 10054 N. 43rd Ave, Glendale, AZ, 85302",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-23T21:30:00Z",
-    "end": "2026-12-24T00:00:00Z",
-    "notes": "Get in the holiday spirit early at Great Skate Glendale’s Holiday Extravaganza!\n\nhttps://azparenting.com/event/holiday-extravaganza/"
-   },
-   "firstSeen": "2026-12-18T16:51:04Z"
-  },
-  {
-   "id": "345170807b",
-   "series": "11b2e77f70",
-   "title": "Films at PhxArt: A Muppet Christmas Carol",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "startMinute": 1080,
-   "endMinute": 1200,
-   "dates": "Wed, Dec 23",
-   "time": "6–8 PM",
-   "place": "Phoenix Art Museum",
-   "placeLines": "Phoenix Art Museum\n1625 N. Central Ave., Phoenix, AZ, 85004",
-   "region": "PHOENIX",
-   "category": "SEASONAL",
-   "summary": "Come watch Kermit the Frog star as Bob Cratchit, the put-upon clerk to the miserly Ebenezer Scrooge (Michael Caine).",
-   "description": "Come watch Kermit the Frog star as Bob Cratchit, the put-upon clerk to the miserly Ebenezer Scrooge (Michael Caine). Gonzo steps in as Charles Dickens to narrate the story with the help of Rizzo the Rat, while the beloved cast features Miss Piggy as Emily Cratchit, Fozzie Bear as Fozziwig, and Robin the Frog as Tiny Tim. When Scrooge receives visits from the ghosts of Christmas Past, Present, and Yet to Come, they attempt to show him the error of his self-serving ways—though the miserable old man seems entirely past redemption.",
-   "url": "https://azparenting.com/event/films-at-phxart-a-muppet-christmas-carol/",
-   "image": "https://azparenting.com/wp-content/uploads/2022/03/phxart1-scaled-e1672600414867.jpeg",
-   "imageCredit": "Arizona Parenting",
-   "sources": [
-    "Arizona Parenting"
-   ],
-   "map": "Phoenix Art Museum, 1625 N. Central Ave., Phoenix, AZ, 85004",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-24T01:00:00Z",
-    "end": "2026-12-24T03:00:00Z",
-    "notes": "Come watch Kermit the Frog star as Bob Cratchit, the put-upon clerk to the miserly Ebenezer Scrooge (Michael Caine).\n\nhttps://azparenting.com/event/films-at-phxart-a-muppet-christmas-carol/"
-   },
-   "firstSeen": "2026-12-08T00:36:51Z"
-  },
-  {
-   "id": "a9acd10f8d",
-   "series": "fa17eb290f",
-   "title": "Westgate Wednesdays Holiday Edition",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "startMinute": 1080,
-   "endMinute": 1170,
-   "dates": "Wed, Dec 23",
-   "time": "6–7:30 PM",
-   "place": "Westgate Entertainment District, Glendale",
-   "placeLines": "Westgate Entertainment District, Glendale\n6751 N. Sunset Blvd., Glendale, 85305",
-   "region": "WEST_VALLEY",
-   "category": "SEASONAL",
-   "summary": "Wednesdays in the West Valley just got a whole lot merrier!",
-   "description": "Wednesdays in the West Valley just got a whole lot merrier! All are invited to join in a festive lineup of holiday fun every Wednesday night featuring a snowfall, favorite characters, music, games, prizes, themed crafts and magical photo opportunities. Each week brings a new holiday theme and plenty of merry moments for the whole family.\n\nDecembers line up:\n\n• December 16 – Grinchmas Party\nGet ready for a little merry mischief! Celebrate the season with the Grinch, holiday games, festive photo opportunities and plenty of Who-ville-inspired fun.\n• December 23 – Fireside Christmas\nOne last dose of holiday magic before Christmas! Join Santa and Mrs. Claus for a heartwarming evening of festive activities, character photos, music and holiday cheer.",
-   "url": "https://azparenting.com/event/westgate-wednesdays-holiday-edition/2026-12-23/",
-   "image": "https://azparenting.com/wp-content/uploads/2026/12/westgateholidays.webp",
-   "imageCredit": "Arizona Parenting",
-   "sources": [
-    "Arizona Parenting"
-   ],
-   "map": "Westgate Entertainment District, 6751 N. Sunset Blvd., Glendale, 85305",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-24T01:00:00Z",
-    "end": "2026-12-24T02:30:00Z",
-    "notes": "Wednesdays in the West Valley just got a whole lot merrier!\n\nhttps://azparenting.com/event/westgate-wednesdays-holiday-edition/2026-12-23/"
-   },
-   "firstSeen": "2026-12-12T04:20:34Z"
-  },
-  {
-   "id": "17fd1bfee1",
-   "series": "3b04a1b3b1",
-   "title": "A Nathan Pacheco Christmas",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "startMinute": 1170,
-   "dates": "Wed, Dec 23",
-   "time": "7:30 PM",
-   "place": "Higley Center Concert Hall",
-   "placeLines": "Higley Center Concert Hall",
-   "region": "EAST_VALLEY",
-   "category": "SEASONAL",
-   "summary": "Nathan Pacheco returns to the Higley Center for the Performing Arts on his 2026 tour: A Nathan Pacheco Christmas.",
-   "description": "Nathan Pacheco returns to the Higley Center for the Performing Arts on his 2026 tour: A Nathan Pacheco Christmas. This will be Nathan Pacheco’s biggest Christmas show yet, after 2025’s near sellout concert. With new music, fan favorites, and Christmas classics- A Christmas with Nathan Pacheco will be an unforgettable holiday experience!",
-   "url": "https://www.discovergilbert.com/events/an-evening-with-fleetwood-mask-500-282-855-178/",
-   "image": "https://www.discovergilbert.com/wp-content/uploads/2026/11/Nathan-Pacheco.png",
-   "imageCredit": "Discover Gilbert",
-   "sources": [
-    "Discover Gilbert"
-   ],
-   "map": "Higley Center Concert Hall, AZ",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-24T02:30:00Z",
-    "end": "2026-12-24T03:30:00Z",
-    "notes": "Nathan Pacheco returns to the Higley Center for the Performing Arts on his 2026 tour: A Nathan Pacheco Christmas.\n\nhttps://www.discovergilbert.com/events/an-evening-with-fleetwood-mask-500-282-855-178/"
-   },
-   "firstSeen": "2026-12-21T20:20:38Z"
+   "firstSeen": "2026-12-24T17:50:42Z"
   },
   {
    "id": "e7c3664e55",
@@ -1843,27 +1649,6 @@
     "notes": "Join us every Friday from 9 a.m.\n\nhttps://www.carefree.org/events"
    },
    "firstSeen": "2026-12-04T19:48:13Z"
-  },
-  {
-   "id": "07eb8f9228",
-   "series": "a27c9f0ecb",
-   "title": "Arizona Matsuri",
-   "start": "2027-02-27",
-   "end": "2027-02-28",
-   "dates": "Feb 27–28",
-   "category": "CULTURAL",
-   "watch": true,
-   "url": "https://azmatsuri.org/",
-   "sources": [
-    "azmatsuri.org"
-   ],
-   "calendar": {
-    "allDay": true,
-    "start": "2027-02-27",
-    "end": "2027-03-01",
-    "notes": "https://azmatsuri.org/"
-   },
-   "firstSeen": "2026-11-28T19:00:14Z"
   },
   {
    "id": "d5051f58fe",
