@@ -4,11 +4,11 @@ PRODID:-//Nicholas Ton//Phoenix Happenings//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:352cba73c2-phoenix-happenings@nichkt.github.io
-DTSTAMP:20261210T013526Z
+UID:cae66b0970-phoenix-happenings@nichkt.github.io
+DTSTAMP:20261226T165438Z
 SEQUENCE:0
-DTSTART:20261226T150000Z
-DTEND:20261226T190000Z
+DTSTART:20270306T150000Z
+DTEND:20270306T190000Z
 SUMMARY:Heritage District Farmers Market
 LOCATION:Heritage District (University Building)\, AZ
 DESCRIPTION:Downtown Gilbert farmers' market featuring Arizona growers\, lo
