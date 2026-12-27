@@ -3,10 +3,10 @@
  "app": "Phoenix Happenings",
  "area": "Phoenix",
  "zone": "America/Phoenix",
- "generatedAt": "2026-12-26T16:54:38Z",
+ "generatedAt": "2026-12-27T17:27:09Z",
  "since": "2026-10-16T07:58:53Z",
- "from": "2026-12-26",
- "until": "2027-03-20",
+ "from": "2026-12-27",
+ "until": "2027-03-21",
  "regions": [
   {
    "id": "PHOENIX",
@@ -95,7 +95,7 @@
   },
   {
    "name": "Children's Museum of Phoenix",
-   "events": 4
+   "events": 3
   },
   {
    "name": "City of Apache Junction",
@@ -131,21 +131,21 @@
   },
   {
    "name": "Willo Historic District",
-   "events": 1
+   "events": 2
   }
  ],
  "events": [
   {
-   "id": "f680421fa9",
+   "id": "af61e7d0c6",
    "series": "0cdcd4f74b",
    "title": "2026 Guide to AZ Holiday Happenings",
-   "start": "2026-12-24",
+   "start": "2026-12-25",
    "end": "2027-01-03",
-   "dates": "Dec 24–Jan 3",
+   "dates": "Dec 25–Jan 3",
    "category": "SEASONAL",
    "summary": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.",
    "description": "Your 2026 Guide to Holiday Events\n\nArizona is full of holiday cheer this time of year. Join these local events for a fun-filled holiday season!\n\nView the entire guide here: azparenting.com/2026-holiday-events/\n\nEvents are subject to change, and some sell out, so we encourage you to check event websites before planning your visit.",
-   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-24/",
+   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-25/",
    "image": "https://azparenting.com/wp-content/uploads/2025/11/AZP_Slider_5-2-1.jpg",
    "imageCredit": "Arizona Parenting",
    "sources": [
@@ -153,11 +153,11 @@
    ],
    "calendar": {
     "allDay": true,
-    "start": "2026-12-24",
+    "start": "2026-12-25",
     "end": "2027-01-04",
-    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-24/"
+    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-25/"
    },
-   "firstSeen": "2026-12-26T16:54:38Z"
+   "firstSeen": "2026-12-27T17:27:09Z"
   },
   {
    "id": "b780849f78",
@@ -218,36 +218,6 @@
     "notes": "Hours: 9 AM–4 PM\n\nMake a place mat to decorate your Kwanzaa celebration table.\n\nhttps://childrensmuseumofphoenix.org/event/kwanzaa-placemat/2026-12-26/"
    },
    "firstSeen": "2026-12-10T01:35:26Z"
-  },
-  {
-   "id": "9da882f2aa",
-   "series": "17657eb51f",
-   "title": "Kwanzaa Colors",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "startMinute": 600,
-   "endMinute": 720,
-   "dates": "Sat, Dec 26",
-   "time": "10 AM–12 PM",
-   "place": "Children’s Museum of Phoenix",
-   "placeLines": "Children’s Museum of Phoenix\n215 N. 7th Street, Phoenix, AZ, 85034",
-   "region": "PHOENIX",
-   "category": "SEASONAL",
-   "kids": true,
-   "summary": "Celebrate the first day of Kwanzaa with us!",
-   "description": "Celebrate the first day of Kwanzaa with us! Learn about this seven-day holiday, discover the values it honors, and create a special craft inspired by the tradition.\n\nPrograms generously supported by",
-   "url": "https://childrensmuseumofphoenix.org/event/kwanzaa-colors/",
-   "sources": [
-    "Children's Museum of Phoenix"
-   ],
-   "map": "Children’s Museum of Phoenix, 215 N. 7th Street, Phoenix, AZ, 85034",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-26T17:00:00Z",
-    "end": "2026-12-26T19:00:00Z",
-    "notes": "Celebrate the first day of Kwanzaa with us!\n\nhttps://childrensmuseumofphoenix.org/event/kwanzaa-colors/"
-   },
-   "firstSeen": "2026-11-26T20:17:42Z"
   },
   {
    "id": "0b1f752cbd",
@@ -1886,6 +1856,35 @@
     "notes": "Bring your blanket or lawn chair and enjoy a nice evening outside watching a fun family movie!\n\nhttps://www.apachejunctionaz.gov/calendar.aspx?EID=2612"
    },
    "firstSeen": "2026-12-26T16:54:38Z"
+  },
+  {
+   "id": "ea95b52257",
+   "series": "9badbecf54",
+   "title": "Kids Club – Easter Egg Hunt",
+   "start": "2027-03-21",
+   "end": "2027-03-21",
+   "startMinute": 480,
+   "endMinute": 1020,
+   "dates": "Sun, Mar 21",
+   "time": "8 AM–5 PM",
+   "place": "Walton Park, Phoenix",
+   "placeLines": "Walton Park, Phoenix\n301 W. Holly St., Phoenix, AZ, 85003",
+   "region": "PHOENIX",
+   "category": "SEASONAL",
+   "kids": true,
+   "summary": "More details to come",
+   "url": "https://willophx.com/event/kids-club-easter-egg-hunt/",
+   "sources": [
+    "Willo Historic District"
+   ],
+   "map": "Walton Park, 301 W. Holly St., Phoenix, AZ, 85003",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-03-21T15:00:00Z",
+    "end": "2027-03-22T00:00:00Z",
+    "notes": "More details to come\n\nhttps://willophx.com/event/kids-club-easter-egg-hunt/"
+   },
+   "firstSeen": "2026-12-27T17:27:09Z"
   }
  ],
  "gemini": {

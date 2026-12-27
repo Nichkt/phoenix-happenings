@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Phoenix Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ea95b52257-phoenix-happenings@nichkt.github.io
+DTSTAMP:20261227T172709Z
+SEQUENCE:0
+DTSTART:20270321T150000Z
+DTEND:20270322T000000Z
+SUMMARY:Kids Club – Easter Egg Hunt
+LOCATION:Walton Park\, 301 W. Holly St.\, Phoenix\, AZ\, 85003
+DESCRIPTION:More details to come\n\nhttps://willophx.com/event/kids-club-ea
+ ster-egg-hunt/
+URL:https://willophx.com/event/kids-club-easter-egg-hunt/
+END:VEVENT
+END:VCALENDAR
