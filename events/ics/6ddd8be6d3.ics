@@ -4,17 +4,17 @@ PRODID:-//Nicholas Ton//Phoenix Happenings//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:af61e7d0c6-phoenix-happenings@nichkt.github.io
-DTSTAMP:20261227T172709Z
+UID:6ddd8be6d3-phoenix-happenings@nichkt.github.io
+DTSTAMP:20261228T213554Z
 SEQUENCE:0
-DTSTART;VALUE=DATE:20261225
+DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20270104
 TRANSP:TRANSPARENT
 SUMMARY:2026 Guide to AZ Holiday Happenings
 DESCRIPTION:Your 2026 Guide to Holiday Events Arizona is full of holiday ch
  eer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-h
- oliday-happenings/2026-12-25/
+ oliday-happenings/2026-12-26/
 URL:https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-
- 12-25/
+ 12-26/
 END:VEVENT
 END:VCALENDAR

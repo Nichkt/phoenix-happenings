@@ -3,10 +3,10 @@
  "app": "Phoenix Happenings",
  "area": "Phoenix",
  "zone": "America/Phoenix",
- "generatedAt": "2026-12-27T17:27:09Z",
+ "generatedAt": "2026-12-28T21:35:54Z",
  "since": "2026-10-16T07:58:53Z",
- "from": "2026-12-27",
- "until": "2027-03-21",
+ "from": "2026-12-28",
+ "until": "2027-03-22",
  "regions": [
   {
    "id": "PHOENIX",
@@ -87,7 +87,7 @@
  "sources": [
   {
    "name": "Arizona Parenting",
-   "events": 9
+   "events": 8
   },
   {
    "name": "azmatsuri.org",
@@ -136,16 +136,16 @@
  ],
  "events": [
   {
-   "id": "af61e7d0c6",
+   "id": "6ddd8be6d3",
    "series": "0cdcd4f74b",
    "title": "2026 Guide to AZ Holiday Happenings",
-   "start": "2026-12-25",
+   "start": "2026-12-26",
    "end": "2027-01-03",
-   "dates": "Dec 25–Jan 3",
+   "dates": "Dec 26–Jan 3",
    "category": "SEASONAL",
    "summary": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.",
    "description": "Your 2026 Guide to Holiday Events\n\nArizona is full of holiday cheer this time of year. Join these local events for a fun-filled holiday season!\n\nView the entire guide here: azparenting.com/2026-holiday-events/\n\nEvents are subject to change, and some sell out, so we encourage you to check event websites before planning your visit.",
-   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-25/",
+   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-26/",
    "image": "https://azparenting.com/wp-content/uploads/2025/11/AZP_Slider_5-2-1.jpg",
    "imageCredit": "Arizona Parenting",
    "sources": [
@@ -153,41 +153,11 @@
    ],
    "calendar": {
     "allDay": true,
-    "start": "2026-12-25",
-    "end": "2027-01-04",
-    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-25/"
-   },
-   "firstSeen": "2026-12-27T17:27:09Z"
-  },
-  {
-   "id": "b780849f78",
-   "series": "6bc8f53277",
-   "title": "The Night Before Christmas",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "dates": "Dec 26–27",
-   "place": "The Great Arizona Puppet Theater, Phoenix",
-   "placeLines": "The Great Arizona Puppet Theater, Phoenix\n302 W. Latham St., Phoenix, AZ",
-   "region": "PHOENIX",
-   "category": "SEASONAL",
-   "cost": "$10.00 – $15.00",
-   "free": false,
-   "summary": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.",
-   "description": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nRecommended for ages 3 and up.\n\nTickets must be purchased in advance: reserve here or call 602-262-2050 x 0.",
-   "url": "https://azparenting.com/event/the-night-before-christmas-2/2026-12-26/1/",
-   "image": "https://azparenting.com/wp-content/uploads/2026/12/thenightbefore.jpg",
-   "imageCredit": "Arizona Parenting",
-   "sources": [
-    "Arizona Parenting"
-   ],
-   "map": "The Great Arizona Puppet Theater, 302 W. Latham St., Phoenix, AZ",
-   "calendar": {
-    "allDay": true,
     "start": "2026-12-26",
-    "end": "2026-12-28",
-    "notes": "A joyful celebration of Christmas with multiple stories, lots of music, and an amazing array of puppets.\n\nhttps://azparenting.com/event/the-night-before-christmas-2/2026-12-26/1/"
+    "end": "2027-01-04",
+    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-26/"
    },
-   "firstSeen": "2026-12-02T09:09:00Z"
+   "firstSeen": "2026-12-28T21:35:54Z"
   },
   {
    "id": "e474bb6c5b",
