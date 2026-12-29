@@ -3,10 +3,10 @@
  "app": "Phoenix Happenings",
  "area": "Phoenix",
  "zone": "America/Phoenix",
- "generatedAt": "2026-12-28T21:35:54Z",
+ "generatedAt": "2026-12-29T18:57:03Z",
  "since": "2026-10-16T07:58:53Z",
- "from": "2026-12-28",
- "until": "2027-03-22",
+ "from": "2026-12-29",
+ "until": "2027-03-23",
  "regions": [
   {
    "id": "PHOENIX",
@@ -127,7 +127,7 @@
   },
   {
    "name": "Town of Carefree",
-   "events": 12
+   "events": 13
   },
   {
    "name": "Willo Historic District",
@@ -136,16 +136,16 @@
  ],
  "events": [
   {
-   "id": "6ddd8be6d3",
+   "id": "5a0afed71e",
    "series": "0cdcd4f74b",
    "title": "2026 Guide to AZ Holiday Happenings",
-   "start": "2026-12-26",
+   "start": "2026-12-27",
    "end": "2027-01-03",
-   "dates": "Dec 26–Jan 3",
+   "dates": "Dec 27–Jan 3",
    "category": "SEASONAL",
    "summary": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.",
    "description": "Your 2026 Guide to Holiday Events\n\nArizona is full of holiday cheer this time of year. Join these local events for a fun-filled holiday season!\n\nView the entire guide here: azparenting.com/2026-holiday-events/\n\nEvents are subject to change, and some sell out, so we encourage you to check event websites before planning your visit.",
-   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-26/",
+   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-27/",
    "image": "https://azparenting.com/wp-content/uploads/2025/11/AZP_Slider_5-2-1.jpg",
    "imageCredit": "Arizona Parenting",
    "sources": [
@@ -153,21 +153,21 @@
    ],
    "calendar": {
     "allDay": true,
-    "start": "2026-12-26",
+    "start": "2026-12-27",
     "end": "2027-01-04",
-    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-26/"
+    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-27/"
    },
-   "firstSeen": "2026-12-28T21:35:54Z"
+   "firstSeen": "2026-12-29T18:57:03Z"
   },
   {
    "id": "e474bb6c5b",
    "series": "4fb3ff4144",
    "title": "Kwanzaa Placemat",
-   "start": "2026-12-26",
+   "start": "2026-12-27",
    "end": "2026-12-30",
    "startMinute": 540,
    "endMinute": 960,
-   "dates": "Dec 26–30",
+   "dates": "Dec 27–30",
    "time": "9 AM–4 PM",
    "place": "Children’s Museum of Phoenix",
    "placeLines": "Children’s Museum of Phoenix\n215 N. 7th Street, Phoenix, AZ, 85034",
@@ -176,28 +176,30 @@
    "kids": true,
    "summary": "Make a place mat to decorate your Kwanzaa celebration table.",
    "description": "Make a place mat to decorate your Kwanzaa celebration table. These simple-to-make woven construction paper place mats represent a straw place mat (called mkeka in Swahili).",
-   "url": "https://childrensmuseumofphoenix.org/event/kwanzaa-placemat/2026-12-26/",
+   "url": "https://childrensmuseumofphoenix.org/event/kwanzaa-placemat/2026-12-27/",
    "sources": [
     "Children's Museum of Phoenix"
    ],
    "map": "Children’s Museum of Phoenix, 215 N. 7th Street, Phoenix, AZ, 85034",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-26",
+    "start": "2026-12-27",
     "end": "2026-12-31",
-    "notes": "Hours: 9 AM–4 PM\n\nMake a place mat to decorate your Kwanzaa celebration table.\n\nhttps://childrensmuseumofphoenix.org/event/kwanzaa-placemat/2026-12-26/"
+    "notes": "Hours: 9 AM–4 PM\n\nMake a place mat to decorate your Kwanzaa celebration table.\n\nhttps://childrensmuseumofphoenix.org/event/kwanzaa-placemat/2026-12-27/"
    },
-   "firstSeen": "2026-12-10T01:35:26Z"
+   "firstSeen": "2026-12-10T01:35:26Z",
+   "revision": 1,
+   "changed": "2026-12-29T18:57:03Z"
   },
   {
    "id": "0b1f752cbd",
    "series": "99534e90cf",
    "title": "Las Noches de las Luminarias",
-   "start": "2026-12-26",
+   "start": "2026-12-27",
    "end": "2027-01-03",
    "startMinute": 1020,
    "endMinute": 1290,
-   "dates": "Dec 26–Jan 3",
+   "dates": "Dec 27–Jan 3",
    "time": "5–9:30 PM",
    "place": "Desert Botanical Garden, Phoenix",
    "placeLines": "Desert Botanical Garden, Phoenix\n1201 N. Galvin Parkway, Phoenix, AZ, 85008",
@@ -205,7 +207,7 @@
    "category": "SEASONAL",
    "summary": "Experience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…",
    "description": "Experience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias, radiant light displays, expanded live entertainment and performances and festive moments around every Garden corner.",
-   "url": "https://dbg.org/events/las-noches-de-las-luminarias/2026-12-26/",
+   "url": "https://dbg.org/events/las-noches-de-las-luminarias/2026-12-27/",
    "image": "https://dbg.org/wp-content/uploads/2026/08/Lumi-1.jpg",
    "imageCredit": "Desert Botanical Garden",
    "sources": [
@@ -214,44 +216,46 @@
    "map": "Desert Botanical Garden, 1201 N. Galvin Parkway, Phoenix, AZ, 85008",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-26",
+    "start": "2026-12-27",
     "end": "2027-01-04",
-    "notes": "Hours: 5–9:30 PM\n\nExperience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…\n\nhttps://dbg.org/events/las-noches-de-las-luminarias/2026-12-26/"
+    "notes": "Hours: 5–9:30 PM\n\nExperience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…\n\nhttps://dbg.org/events/las-noches-de-las-luminarias/2026-12-27/"
    },
-   "firstSeen": "2026-10-23T15:47:42Z"
+   "firstSeen": "2026-10-23T15:47:42Z",
+   "revision": 1,
+   "changed": "2026-12-29T18:57:03Z"
   },
   {
    "id": "89657258fa",
    "series": "05eb5d23e0",
-   "title": "Live Christmas Trees Accepted For Composting (FREE!)",
-   "start": "2026-12-28",
+   "title": "Live Christmas Trees Accepted For Composting (FREE)",
+   "start": "2026-12-29",
    "end": "2027-01-11",
    "startMinute": 480,
    "endMinute": 1080,
-   "dates": "Dec 28–Jan 11",
+   "dates": "Dec 29–Jan 11",
    "time": "8 AM–6 PM",
-   "place": "Select city parks",
-   "placeLines": "Select city parks",
+   "place": "Select City Parks",
+   "placeLines": "Select City Parks",
    "region": "PHOENIX",
    "category": "SEASONAL",
    "cost": "Free",
    "free": true,
    "summary": "Drop off live Christmas trees, wreaths, and garlands to be composted.",
    "description": "Drop off live Christmas trees, wreaths, and garlands to be composted. Please remove all lights and decorations!",
-   "url": "https://www.phoenix.gov/calendar/public-works-events/live-christmas-trees-accepted-for-composting--free--.html",
+   "url": "https://www.phoenix.gov/calendar/public-works-events/live-christmas-trees-accepted-for-composting--free-.html",
    "sources": [
     "City of Phoenix"
    ],
-   "map": "Select city parks, AZ",
+   "map": "Select City Parks, AZ",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-28",
+    "start": "2026-12-29",
     "end": "2027-01-12",
-    "notes": "Hours: 8 AM–6 PM\n\nDrop off live Christmas trees, wreaths, and garlands to be composted.\n\nhttps://www.phoenix.gov/calendar/public-works-events/live-christmas-trees-accepted-for-composting--free--.html"
+    "notes": "Hours: 8 AM–6 PM\n\nDrop off live Christmas trees, wreaths, and garlands to be composted.\n\nhttps://www.phoenix.gov/calendar/public-works-events/live-christmas-trees-accepted-for-composting--free-.html"
    },
    "firstSeen": "2026-10-31T16:12:14Z",
-   "revision": 2,
-   "changed": "2026-11-05T00:00:26Z"
+   "revision": 3,
+   "changed": "2026-12-29T18:57:03Z"
   },
   {
    "id": "21e046493d",
@@ -689,6 +693,36 @@
    "firstSeen": "2026-10-23T15:47:42Z"
   },
   {
+   "id": "b851fd01e7",
+   "series": "063d49beb3",
+   "title": "34th Annual Winter Carefree Fine Art & Wine Festival",
+   "start": "2027-01-15",
+   "end": "2027-01-17",
+   "startMinute": 600,
+   "endMinute": 1020,
+   "dates": "Jan 15–17",
+   "time": "10 AM–5 PM",
+   "place": "Carefree",
+   "placeLines": "Carefree, AZ, USA",
+   "region": "NORTH",
+   "category": "SEASONAL",
+   "free": false,
+   "summary": "Admission: $5.00* Hours 10am - 5pm 101 Easy Street, Carefree, AZ, 85377 Souvenir Wine Glass with tasting tickets - $30.00 (cash preferred) Wine Tasting for Two…",
+   "description": "Admission: $5.00*\n\nHours 10am - 5pm\n\n101 Easy Street, Carefree, AZ, 85377\n\n• Souvenir Wine Glass with tasting tickets - $30.00 (cash preferred)\n\n• Wine Tasting for Two - Two Tastings, Two Admissions - $60.00 (This package includes two free admissions, two souvenir Thunderbird Artists wine glasses and 20 tasting tickets to sample fine wines)\n\n• *Cash only at the gate for tickets. Discounts available for online admission ticket purchases. Click link below.\n\nThe award-winning Carefree Fine Art & Wine Festival returns to the heart of downtown Carefree, showcasing the exceptional talent of 120+ juried fine artists from across the nation.\n\nFrom bold oil paintings and delicate watercolors to breathtaking sculptures in bronze, stone, metal, and wood—the festival is a feast for the senses. Watch light dance across hand-blown glass, discover one-of-a-kind jewelry, and explore stunning photography that captures timeless moments.\n\nSet against the beautiful backdrop of Easy and Ho Hum Streets, the festival immerses visitors in a weekend of creativity, live music, great food, decadent chocolates, and fine wine. Whether you’re an avid collector or simply love to be inspired, you’ll find something here that speaks to your soul.\n\nDon’t miss the Town of Carefree’s Signature Event—a vibrant celebration of art, flavor, and community. Mark your calendar for a weekend you’ll never forget!",
+   "url": "https://www.carefree.org/events",
+   "sources": [
+    "Town of Carefree"
+   ],
+   "map": "Carefree, AZ, USA",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-01-15",
+    "end": "2027-01-18",
+    "notes": "Hours: 10 AM–5 PM\n\nAdmission: $5.00* Hours 10am - 5pm 101 Easy Street, Carefree, AZ, 85377 Souvenir Wine Glass with tasting tickets - $30.00 (cash preferred) Wine Tasting for Two…\n\nhttps://www.carefree.org/events"
+   },
+   "firstSeen": "2026-12-29T18:57:03Z"
+  },
+  {
    "id": "5e2fc6cc42",
    "series": "ff0a7a820c",
    "title": "Desert Sol Festival",
@@ -704,7 +738,7 @@
    "category": "COMMUNITY",
    "summary": "We’re introducing six weekends of vibrant live music from day into night, festive food and drinks, hands-on adventures and breathtaking desert beauty.",
    "url": "https://dbg.org/events/desert-sol-festival/2027-01-15/",
-   "image": "https://dbg.org/wp-content/uploads/2026/11/desert-sol-festival-8.jpg",
+   "image": "https://dbg.org/wp-content/uploads/2026/11/desert-sol-festival-6.jpg",
    "imageCredit": "Desert Botanical Garden",
    "sources": [
     "Desert Botanical Garden"
@@ -859,7 +893,7 @@
    "category": "COMMUNITY",
    "summary": "We’re introducing six weekends of vibrant live music from day into night, festive food and drinks, hands-on adventures and breathtaking desert beauty.",
    "url": "https://dbg.org/events/desert-sol-festival/2027-01-22/",
-   "image": "https://dbg.org/wp-content/uploads/2026/11/desert-sol-festival-8.jpg",
+   "image": "https://dbg.org/wp-content/uploads/2026/11/desert-sol-festival-6.jpg",
    "imageCredit": "Desert Botanical Garden",
    "sources": [
     "Desert Botanical Garden"
@@ -977,7 +1011,7 @@
    "category": "COMMUNITY",
    "summary": "We’re introducing six weekends of vibrant live music from day into night, festive food and drinks, hands-on adventures and breathtaking desert beauty.",
    "url": "https://dbg.org/events/desert-sol-festival/2027-01-29/",
-   "image": "https://dbg.org/wp-content/uploads/2026/11/desert-sol-festival-8.jpg",
+   "image": "https://dbg.org/wp-content/uploads/2026/11/desert-sol-festival-6.jpg",
    "imageCredit": "Desert Botanical Garden",
    "sources": [
     "Desert Botanical Garden"
@@ -1130,7 +1164,7 @@
    "category": "COMMUNITY",
    "summary": "We’re introducing six weekends of vibrant live music from day into night, festive food and drinks, hands-on adventures and breathtaking desert beauty.",
    "url": "https://dbg.org/events/desert-sol-festival/2027-02-05/",
-   "image": "https://dbg.org/wp-content/uploads/2026/11/desert-sol-festival-8.jpg",
+   "image": "https://dbg.org/wp-content/uploads/2026/11/desert-sol-festival-6.jpg",
    "imageCredit": "Desert Botanical Garden",
    "sources": [
     "Desert Botanical Garden"
@@ -1250,7 +1284,7 @@
    "category": "COMMUNITY",
    "summary": "We’re introducing six weekends of vibrant live music from day into night, festive food and drinks, hands-on adventures and breathtaking desert beauty.",
    "url": "https://dbg.org/events/desert-sol-festival/2027-02-12/",
-   "image": "https://dbg.org/wp-content/uploads/2026/11/desert-sol-festival-8.jpg",
+   "image": "https://dbg.org/wp-content/uploads/2026/11/desert-sol-festival-6.jpg",
    "imageCredit": "Desert Botanical Garden",
    "sources": [
     "Desert Botanical Garden"
@@ -1374,7 +1408,7 @@
    "category": "COMMUNITY",
    "summary": "We’re introducing six weekends of vibrant live music from day into night, festive food and drinks, hands-on adventures and breathtaking desert beauty.",
    "url": "https://dbg.org/events/desert-sol-festival/2027-02-19/",
-   "image": "https://dbg.org/wp-content/uploads/2026/11/desert-sol-festival-8.jpg",
+   "image": "https://dbg.org/wp-content/uploads/2026/11/desert-sol-festival-6.jpg",
    "imageCredit": "Desert Botanical Garden",
    "sources": [
     "Desert Botanical Garden"

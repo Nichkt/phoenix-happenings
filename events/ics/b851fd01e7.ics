@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Phoenix Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b851fd01e7-phoenix-happenings@nichkt.github.io
+DTSTAMP:20261229T185703Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270118
+TRANSP:TRANSPARENT
+SUMMARY:34th Annual Winter Carefree Fine Art & Wine Festival
+LOCATION:Carefree\, AZ\, USA
+DESCRIPTION:Hours: 10 AM–5 PM\n\nAdmission: $5.00* Hours 10am - 5pm 101 E
+ asy Street\, Carefree\, AZ\, 85377 Souvenir Wine Glass with tasting ticket
+ s - $30.00 (cash preferred) Wine Tasting for Two…\n\nhttps://www.carefre
+ e.org/events
+URL:https://www.carefree.org/events
+END:VEVENT
+END:VCALENDAR

@@ -5,9 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e474bb6c5b-phoenix-happenings@nichkt.github.io
-DTSTAMP:20261210T013526Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261226
+DTSTAMP:20261229T185703Z
+SEQUENCE:1
+LAST-MODIFIED:20261229T185703Z
+DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261231
 TRANSP:TRANSPARENT
 SUMMARY:Kwanzaa Placemat
@@ -15,7 +16,7 @@ LOCATION:Children’s Museum of Phoenix\, 215 N. 7th Street\, Phoenix\, AZ\
  , 85034
 DESCRIPTION:Hours: 9 AM–4 PM\n\nMake a place mat to decorate your Kwanzaa
   celebration table.\n\nhttps://childrensmuseumofphoenix.org/event/kwanzaa-
- placemat/2026-12-26/
-URL:https://childrensmuseumofphoenix.org/event/kwanzaa-placemat/2026-12-26/
+ placemat/2026-12-27/
+URL:https://childrensmuseumofphoenix.org/event/kwanzaa-placemat/2026-12-27/
 END:VEVENT
 END:VCALENDAR

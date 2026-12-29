@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:89657258fa-phoenix-happenings@nichkt.github.io
-DTSTAMP:20261105T000026Z
-SEQUENCE:2
-LAST-MODIFIED:20261105T000026Z
-DTSTART;VALUE=DATE:20261228
+DTSTAMP:20261229T185703Z
+SEQUENCE:3
+LAST-MODIFIED:20261229T185703Z
+DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20270112
 TRANSP:TRANSPARENT
-SUMMARY:Live Christmas Trees Accepted For Composting (FREE!)
-LOCATION:Select city parks\, AZ
+SUMMARY:Live Christmas Trees Accepted For Composting (FREE)
+LOCATION:Select City Parks\, AZ
 DESCRIPTION:Hours: 8 AM–6 PM\n\nDrop off live Christmas trees\, wreaths\,
   and garlands to be composted.\n\nhttps://www.phoenix.gov/calendar/public-
- works-events/live-christmas-trees-accepted-for-composting--free--.html
+ works-events/live-christmas-trees-accepted-for-composting--free-.html
 URL:https://www.phoenix.gov/calendar/public-works-events/live-christmas-tre
- es-accepted-for-composting--free--.html
+ es-accepted-for-composting--free-.html
 END:VEVENT
 END:VCALENDAR
