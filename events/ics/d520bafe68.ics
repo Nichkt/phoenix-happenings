@@ -4,17 +4,16 @@ PRODID:-//Nicholas Ton//Phoenix Happenings//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:21e046493d-phoenix-happenings@nichkt.github.io
-DTSTAMP:20261218T165104Z
-SEQUENCE:1
-LAST-MODIFIED:20261218T165104Z
+UID:d520bafe68-phoenix-happenings@nichkt.github.io
+DTSTAMP:20261231T185359Z
+SEQUENCE:0
 DTSTART:20261231T160000Z
 DTEND:20261231T230000Z
-SUMMARY:Happy Noon Year Celebration!
+SUMMARY:Sold Out! Happy Noon Year Celebration
 LOCATION:Children’s Museum of Phoenix\, 215 N. 7th St.\, Phoenix\, AZ
-DESCRIPTION:Ring in the New Year at the Museum during our joyous Happy Noon
-  Year Celebration!\n\nhttps://childrensmuseumofphoenix.org/event/happy-noo
- n-year-celebration/
+DESCRIPTION:This event is SOLD OUT! Ring in the New Year at the Museum duri
+ ng our joyous Happy Noon Year Celebration!\n\nhttps://childrensmuseumofpho
+ enix.org/event/happy-noon-year-celebration/
 URL:https://childrensmuseumofphoenix.org/event/happy-noon-year-celebration/
 END:VEVENT
 END:VCALENDAR

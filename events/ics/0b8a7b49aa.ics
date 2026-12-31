@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Phoenix Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0b8a7b49aa-phoenix-happenings@nichkt.github.io
+DTSTAMP:20261231T185359Z
+SEQUENCE:0
+DTSTART:20270102T230000Z
+DTEND:20270103T023000Z
+SUMMARY:FREE Movie in the Park\, Food Trucks & More!
+LOCATION:DEER VALLEY PARK\, 19602 N 19TH AVE\, Phoenix\, 85027
+DESCRIPTION:Bring the whole family to West Valley Monthly Movies in the Par
+ k!\n\nhttps://azparenting.com/event/free-movie-in-the-park-food-trucks-mor
+ e-3/
+URL:https://azparenting.com/event/free-movie-in-the-park-food-trucks-more-3
+ /
+END:VEVENT
+END:VCALENDAR

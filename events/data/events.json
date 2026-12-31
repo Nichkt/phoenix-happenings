@@ -3,10 +3,10 @@
  "app": "Phoenix Happenings",
  "area": "Phoenix",
  "zone": "America/Phoenix",
- "generatedAt": "2026-12-30T18:34:16Z",
+ "generatedAt": "2026-12-31T18:53:59Z",
  "since": "2026-10-16T07:58:53Z",
- "from": "2026-12-30",
- "until": "2027-03-24",
+ "from": "2026-12-31",
+ "until": "2027-03-25",
  "regions": [
   {
    "id": "PHOENIX",
@@ -87,7 +87,7 @@
  "sources": [
   {
    "name": "Arizona Parenting",
-   "events": 8
+   "events": 10
   },
   {
    "name": "azmatsuri.org",
@@ -136,16 +136,16 @@
  ],
  "events": [
   {
-   "id": "2ee259b8f9",
+   "id": "b03c337d1a",
    "series": "0cdcd4f74b",
    "title": "2026 Guide to AZ Holiday Happenings",
-   "start": "2026-12-28",
+   "start": "2026-12-29",
    "end": "2027-01-03",
-   "dates": "Dec 28–Jan 3",
+   "dates": "Dec 29–Jan 3",
    "category": "SEASONAL",
    "summary": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.",
    "description": "Your 2026 Guide to Holiday Events\n\nArizona is full of holiday cheer this time of year. Join these local events for a fun-filled holiday season!\n\nView the entire guide here: azparenting.com/2026-holiday-events/\n\nEvents are subject to change, and some sell out, so we encourage you to check event websites before planning your visit.",
-   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-28/",
+   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-29/",
    "image": "https://azparenting.com/wp-content/uploads/2025/11/AZP_Slider_5-2-1.jpg",
    "imageCredit": "Arizona Parenting",
    "sources": [
@@ -153,76 +153,11 @@
    ],
    "calendar": {
     "allDay": true,
-    "start": "2026-12-28",
+    "start": "2026-12-29",
     "end": "2027-01-04",
-    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-28/"
+    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-29/"
    },
-   "firstSeen": "2026-12-30T18:34:16Z"
-  },
-  {
-   "id": "e474bb6c5b",
-   "series": "4fb3ff4144",
-   "title": "Kwanzaa Placemat",
-   "start": "2026-12-28",
-   "end": "2026-12-30",
-   "startMinute": 540,
-   "endMinute": 960,
-   "dates": "Dec 28–30",
-   "time": "9 AM–4 PM",
-   "place": "Children’s Museum of Phoenix",
-   "placeLines": "Children’s Museum of Phoenix\n215 N. 7th Street, Phoenix, AZ, 85034",
-   "region": "PHOENIX",
-   "category": "SEASONAL",
-   "kids": true,
-   "summary": "Make a place mat to decorate your Kwanzaa celebration table.",
-   "description": "Make a place mat to decorate your Kwanzaa celebration table. These simple-to-make woven construction paper places mats represent a straw place mat (called mkeka in Swahili).\n\nPrograms generously supported by",
-   "url": "https://childrensmuseumofphoenix.org/event/kwanzaa-placemat-2/2026-12-28/",
-   "sources": [
-    "Children's Museum of Phoenix"
-   ],
-   "map": "Children’s Museum of Phoenix, 215 N. 7th Street, Phoenix, AZ, 85034",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-28",
-    "end": "2026-12-31",
-    "notes": "Hours: 9 AM–4 PM\n\nMake a place mat to decorate your Kwanzaa celebration table.\n\nhttps://childrensmuseumofphoenix.org/event/kwanzaa-placemat-2/2026-12-28/"
-   },
-   "firstSeen": "2026-12-10T01:35:26Z",
-   "revision": 2,
-   "changed": "2026-12-30T18:34:16Z"
-  },
-  {
-   "id": "0b1f752cbd",
-   "series": "99534e90cf",
-   "title": "Las Noches de las Luminarias",
-   "start": "2026-12-28",
-   "end": "2027-01-03",
-   "startMinute": 1020,
-   "endMinute": 1290,
-   "dates": "Dec 28–Jan 3",
-   "time": "5–9:30 PM",
-   "place": "Desert Botanical Garden, Phoenix",
-   "placeLines": "Desert Botanical Garden, Phoenix\n1201 N. Galvin Parkway, Phoenix, AZ, 85008",
-   "region": "PHOENIX",
-   "category": "SEASONAL",
-   "summary": "Experience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…",
-   "description": "Experience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias, radiant light displays, expanded live entertainment and performances and festive moments around every Garden corner.",
-   "url": "https://dbg.org/events/las-noches-de-las-luminarias/2026-12-28/",
-   "image": "https://dbg.org/wp-content/uploads/2026/08/Lumi-1.jpg",
-   "imageCredit": "Desert Botanical Garden",
-   "sources": [
-    "Desert Botanical Garden"
-   ],
-   "map": "Desert Botanical Garden, 1201 N. Galvin Parkway, Phoenix, AZ, 85008",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-28",
-    "end": "2027-01-04",
-    "notes": "Hours: 5–9:30 PM\n\nExperience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…\n\nhttps://dbg.org/events/las-noches-de-las-luminarias/2026-12-28/"
-   },
-   "firstSeen": "2026-10-23T15:47:42Z",
-   "revision": 2,
-   "changed": "2026-12-30T18:34:16Z"
+   "firstSeen": "2026-12-31T18:53:59Z"
   },
   {
    "id": "89657258fa",
@@ -259,39 +194,37 @@
    "keptSince": "2026-12-30T18:34:16Z"
   },
   {
-   "id": "21e046493d",
-   "series": "493e09b355",
-   "title": "Happy Noon Year Celebration!",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "startMinute": 540,
-   "endMinute": 960,
-   "dates": "Thu, Dec 31",
-   "time": "9 AM–4 PM",
-   "place": "Children’s Museum of Phoenix, Phoenix, AZ",
-   "placeLines": "Children’s Museum of Phoenix, Phoenix, AZ\n215 N. 7th St., Phoenix, AZ",
+   "id": "0b1f752cbd",
+   "series": "99534e90cf",
+   "title": "Las Noches de las Luminarias",
+   "start": "2026-12-29",
+   "end": "2027-01-03",
+   "startMinute": 1020,
+   "endMinute": 1290,
+   "dates": "Dec 29–Jan 3",
+   "time": "5–9:30 PM",
+   "place": "Desert Botanical Garden, Phoenix",
+   "placeLines": "Desert Botanical Garden, Phoenix\n1201 N. Galvin Parkway, Phoenix, AZ, 85008",
    "region": "PHOENIX",
-   "category": "COMMUNITY",
-   "kids": true,
-   "summary": "Ring in the New Year at the Museum during our joyous Happy Noon Year Celebration!",
-   "description": "Ring in the New Year at the Museum during our joyous Happy Noon Year Celebration!\n\nTWO EXCLUSIVE EVENTS TO CHOOSE FROM:\n\n9:00am-Noon (SOLD OUT) or 1:00pm-4:00pm\n\nSip sparkling cider, move & groove on the dance floor, create a colorful noisemaker, and count down to our festive balloon drop!\n\nTICKETS FOR THIS SPECIAL EVENT will be $29 per non-member and $10 per Museum member. Tickets to our Happy Noon Year Celebration must be purchased online in advance. Capacity is limited.\n\nBUY TICKETS!\n\nGeneral admission tickets will not be valid or accepted on December 31st due to our Happy Noon Year Celebration. If you’d like to visit the Museum on December 31st, you must purchase a Happy Noon Year Celebration special event ticket.",
-   "url": "https://childrensmuseumofphoenix.org/event/happy-noon-year-celebration/",
-   "image": "https://childrensmuseumofphoenix.org/wp-content/uploads/2026/12/HappyNOONyear-768x769.png",
-   "imageCredit": "Children's Museum of Phoenix",
+   "category": "SEASONAL",
+   "summary": "Experience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…",
+   "description": "Experience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias, radiant light displays, expanded live entertainment and performances and festive moments around every Garden corner.",
+   "url": "https://dbg.org/events/las-noches-de-las-luminarias/2026-12-29/",
+   "image": "https://dbg.org/wp-content/uploads/2026/08/Lumi-1.jpg",
+   "imageCredit": "Desert Botanical Garden",
    "sources": [
-    "Children's Museum of Phoenix",
-    "Arizona Parenting"
+    "Desert Botanical Garden"
    ],
-   "map": "Children’s Museum of Phoenix, 215 N. 7th St., Phoenix, AZ",
+   "map": "Desert Botanical Garden, 1201 N. Galvin Parkway, Phoenix, AZ, 85008",
    "calendar": {
-    "allDay": false,
-    "start": "2026-12-31T16:00:00Z",
-    "end": "2026-12-31T23:00:00Z",
-    "notes": "Ring in the New Year at the Museum during our joyous Happy Noon Year Celebration!\n\nhttps://childrensmuseumofphoenix.org/event/happy-noon-year-celebration/"
+    "allDay": true,
+    "start": "2026-12-29",
+    "end": "2027-01-04",
+    "notes": "Hours: 5–9:30 PM\n\nExperience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…\n\nhttps://dbg.org/events/las-noches-de-las-luminarias/2026-12-29/"
    },
-   "firstSeen": "2026-12-04T19:48:13Z",
-   "revision": 1,
-   "changed": "2026-12-18T16:51:04Z"
+   "firstSeen": "2026-10-23T15:47:42Z",
+   "revision": 3,
+   "changed": "2026-12-31T18:53:59Z"
   },
   {
    "id": "36dae8d459",
@@ -323,6 +256,39 @@
     "notes": "Ring in the New Year with a special New Year’s Eve celebration!\n\nhttps://azparenting.com/event/noon-years-eve/"
    },
    "firstSeen": "2026-12-19T15:57:49Z"
+  },
+  {
+   "id": "d520bafe68",
+   "series": "0237370899",
+   "title": "Sold Out! Happy Noon Year Celebration",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "startMinute": 540,
+   "endMinute": 960,
+   "dates": "Thu, Dec 31",
+   "time": "9 AM–4 PM",
+   "place": "Children’s Museum of Phoenix, Phoenix, AZ",
+   "placeLines": "Children’s Museum of Phoenix, Phoenix, AZ\n215 N. 7th St., Phoenix, AZ",
+   "region": "PHOENIX",
+   "category": "COMMUNITY",
+   "kids": true,
+   "summary": "This event is SOLD OUT! Ring in the New Year at the Museum during our joyous Happy Noon Year Celebration!",
+   "description": "This event is SOLD OUT!\n\nRing in the New Year at the Museum during our joyous Happy Noon Year Celebration!\n\nTWO EXCLUSIVE EVENTS TO CHOOSE FROM:\n\n9:00am-Noon (SOLD OUT) or 1:00pm-4:00pm (SOLD OUT)\n\nSip sparkling cider, move & groove on the dance floor, create a colorful noisemaker, and count down to our festive balloon drop!\n\nTICKETS FOR THIS SPECIAL EVENT will be $29 per non-member and $10 per Museum member. Tickets to our Happy Noon Year Celebration must be purchased online in advance. Capacity is limited.\n\nGeneral admission tickets will not be valid or accepted on December 31st due to our Happy Noon Year Celebration. If you’d like to visit the Museum on December 31st, you must purchase a Happy Noon Year Celebration special event ticket.",
+   "url": "https://childrensmuseumofphoenix.org/event/happy-noon-year-celebration/",
+   "image": "https://childrensmuseumofphoenix.org/wp-content/uploads/2026/12/HappyNOONyear-768x769.png",
+   "imageCredit": "Children's Museum of Phoenix",
+   "sources": [
+    "Children's Museum of Phoenix",
+    "Arizona Parenting"
+   ],
+   "map": "Children’s Museum of Phoenix, 215 N. 7th St., Phoenix, AZ",
+   "calendar": {
+    "allDay": false,
+    "start": "2026-12-31T16:00:00Z",
+    "end": "2026-12-31T23:00:00Z",
+    "notes": "This event is SOLD OUT! Ring in the New Year at the Museum during our joyous Happy Noon Year Celebration!\n\nhttps://childrensmuseumofphoenix.org/event/happy-noon-year-celebration/"
+   },
+   "firstSeen": "2026-12-31T18:53:59Z"
   },
   {
    "id": "174c3a494a",
@@ -445,6 +411,39 @@
    },
    "firstSeen": "2026-12-08T00:36:51Z",
    "keptSince": "2026-12-30T18:34:16Z"
+  },
+  {
+   "id": "0b8a7b49aa",
+   "series": "008af70a19",
+   "title": "FREE Movie in the Park, Food Trucks & More!",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "startMinute": 960,
+   "endMinute": 1170,
+   "dates": "Sat, Jan 2",
+   "time": "4–7:30 PM",
+   "place": "DEER VALLEY PARK, Phoenix",
+   "placeLines": "DEER VALLEY PARK, Phoenix\n19602 N 19TH AVE, Phoenix, 85027",
+   "region": "PHOENIX",
+   "category": "OUTDOOR",
+   "cost": "Free",
+   "free": true,
+   "summary": "Bring the whole family to West Valley Monthly Movies in the Park!",
+   "description": "Bring the whole family to West Valley Monthly Movies in the Park!\n\nIt’s the perfect time of year to snuggle up in your warm PJs, drink some tasty hot chocolate at a movie in the park. Highlights include:\n\n🎥FREE Screening of Big Hero 6\n👕PJ Party\n👸Character Visits\n🎵Kids Dance Party\n🎨Face Painting\n🎈Balloon Animals\n🪎Night Market\n🎶Family Friendly Music\n🚛Specialty Food Trucks*\n🧒🏻Kids Activities\n🎯Games, FUN & More!",
+   "url": "https://azparenting.com/event/free-movie-in-the-park-food-trucks-more-3/",
+   "image": "https://azparenting.com/wp-content/uploads/2026/12/bighero.jpg",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "DEER VALLEY PARK, 19602 N 19TH AVE, Phoenix, 85027",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-02T23:00:00Z",
+    "end": "2027-01-03T02:30:00Z",
+    "notes": "Bring the whole family to West Valley Monthly Movies in the Park!\n\nhttps://azparenting.com/event/free-movie-in-the-park-food-trucks-more-3/"
+   },
+   "firstSeen": "2026-12-31T18:53:59Z"
   },
   {
    "id": "0d1d13e479",
@@ -940,14 +939,46 @@
    "firstSeen": "2026-12-10T01:35:26Z"
   },
   {
+   "id": "49e3ee1def",
+   "series": "8f3ba80772",
+   "title": "Bubble Fest",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "startMinute": 720,
+   "endMinute": 900,
+   "dates": "Sat, Jan 23",
+   "time": "12–3 PM",
+   "place": "Arizona Boardwalk",
+   "placeLines": "Arizona Boardwalk\n9500 E. Via de Ventura, AZ",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "A one-of-a-kind, highly interactive family event based around a bubble theme.",
+   "description": "A one-of-a-kind, highly interactive family event based around a bubble theme. Millions of bubbles fill the air while guests enjoy live bubble entertainment and a variety of hands-on stations where they can learn about the science of bubbles, create a take- home project and more. There will also be a hands-on fun zone featuring music, bubble-themed contests, scientific demonstrations, and gigantic bubbles as long as a bus! This event is free and open to the public. Bubble stations are available on a first come, first serve basis.",
+   "url": "https://azparenting.com/event/bubble-fest-5/",
+   "image": "https://azparenting.com/wp-content/uploads/2024/10/bubblefest.jpg",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "Arizona Boardwalk, 9500 E. Via de Ventura, AZ",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-23T19:00:00Z",
+    "end": "2027-01-23T22:00:00Z",
+    "notes": "A one-of-a-kind, highly interactive family event based around a bubble theme.\n\nhttps://azparenting.com/event/bubble-fest-5/"
+   },
+   "firstSeen": "2026-12-31T18:53:59Z"
+  },
+  {
    "id": "edd162d346",
    "series": "3b55cc36a8",
    "title": "“Personalized License Plates”",
-   "start": "2027-01-25",
+   "start": "2027-01-26",
    "end": "2027-01-31",
    "startMinute": 540,
    "endMinute": 960,
-   "dates": "Jan 25–31",
+   "dates": "Jan 26–31",
    "time": "9 AM–4 PM",
    "place": "Children’s Museum of Phoenix",
    "placeLines": "Children’s Museum of Phoenix\n215 N. 7th Street, Phoenix, AZ, 85034",
@@ -955,18 +986,20 @@
    "category": "COMMUNITY",
    "kids": true,
    "summary": "Make your own personalized license plate for your stroller, bike or other toy vehicle in celebration of Transportation Month!",
-   "url": "https://childrensmuseumofphoenix.org/event/personalized-license-plates/2027-01-25/",
+   "url": "https://childrensmuseumofphoenix.org/event/personalized-license-plates/2027-01-26/",
    "sources": [
     "Children's Museum of Phoenix"
    ],
    "map": "Children’s Museum of Phoenix, 215 N. 7th Street, Phoenix, AZ, 85034",
    "calendar": {
     "allDay": true,
-    "start": "2027-01-25",
+    "start": "2027-01-26",
     "end": "2027-02-01",
-    "notes": "Hours: 9 AM–4 PM\n\nMake your own personalized license plate for your stroller, bike or other toy vehicle in celebration of Transportation Month!\n\nhttps://childrensmuseumofphoenix.org/event/personalized-license-plates/2027-01-25/"
+    "notes": "Hours: 9 AM–4 PM\n\nMake your own personalized license plate for your stroller, bike or other toy vehicle in celebration of Transportation Month!\n\nhttps://childrensmuseumofphoenix.org/event/personalized-license-plates/2027-01-26/"
    },
-   "firstSeen": "2026-12-17T17:15:44Z"
+   "firstSeen": "2026-12-17T17:15:44Z",
+   "revision": 1,
+   "changed": "2026-12-31T18:53:59Z"
   },
   {
    "id": "084bf79115",
@@ -1056,6 +1089,36 @@
     "notes": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.\n\nhttps://www.discovergilbert.com/events/heritage-district-farmers-market/"
    },
    "firstSeen": "2026-12-11T04:30:43Z"
+  },
+  {
+   "id": "3a0120e273",
+   "series": "67627795bb",
+   "title": "CARnival",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "startMinute": 540,
+   "endMinute": 840,
+   "dates": "Sat, Jan 30",
+   "time": "9 AM–2 PM",
+   "place": "Children’s Museum of Phoenix",
+   "placeLines": "Children’s Museum of Phoenix\n215 N. 7th Street, Phoenix, AZ, 85034",
+   "region": "PHOENIX",
+   "category": "COMMUNITY",
+   "kids": true,
+   "summary": "Rev up the fun at CARnival an epic car show for kids at the Children’s Museum of Phoenix!",
+   "description": "Rev up the fun at CARnival an epic car show for kids at the Children’s Museum of Phoenix!\nSaturday, January 30th | 9am-2pm\n\nCARnival will take place in the Museum’s north parking lot, where kids and adults can get up close and personal with a variety of vehicles.\n\nStay tuned for a full list of CARnival participants who will be presenting vehicles!\n\nAttendees will be able to grab a bite from the Museum’s Delish Café, which will move outdoors for the day with hot dogs, chips, and drinks available for purchase. Visitors can enjoy the Café’s full menu inside the Museum.\n\nAdmission to this event is free with paid Museum admission of $19.00 per person.\n\nCARnival is generously supported by AIM Recycling!",
+   "url": "https://childrensmuseumofphoenix.org/event/carnival/",
+   "sources": [
+    "Children's Museum of Phoenix"
+   ],
+   "map": "Children’s Museum of Phoenix, 215 N. 7th Street, Phoenix, AZ, 85034",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-30T16:00:00Z",
+    "end": "2027-01-30T21:00:00Z",
+    "notes": "Rev up the fun at CARnival an epic car show for kids at the Children’s Museum of Phoenix!\n\nhttps://childrensmuseumofphoenix.org/event/carnival/"
+   },
+   "firstSeen": "2026-12-31T18:53:59Z"
   },
   {
    "id": "71afa44805",

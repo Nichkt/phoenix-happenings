@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Phoenix Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3a0120e273-phoenix-happenings@nichkt.github.io
+DTSTAMP:20261231T185359Z
+SEQUENCE:0
+DTSTART:20270130T160000Z
+DTEND:20270130T210000Z
+SUMMARY:CARnival
+LOCATION:Children’s Museum of Phoenix\, 215 N. 7th Street\, Phoenix\, AZ\
+ , 85034
+DESCRIPTION:Rev up the fun at CARnival an epic car show for kids at the Chi
+ ldren’s Museum of Phoenix!\n\nhttps://childrensmuseumofphoenix.org/event
+ /carnival/
+URL:https://childrensmuseumofphoenix.org/event/carnival/
+END:VEVENT
+END:VCALENDAR
