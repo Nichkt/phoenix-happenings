@@ -3,10 +3,10 @@
  "app": "Phoenix Happenings",
  "area": "Phoenix",
  "zone": "America/Phoenix",
- "generatedAt": "2027-01-01T18:55:51Z",
+ "generatedAt": "2027-01-02T17:28:20Z",
  "since": "2026-10-16T07:58:53Z",
- "from": "2027-01-01",
- "until": "2027-03-26",
+ "from": "2027-01-02",
+ "until": "2027-03-27",
  "regions": [
   {
    "id": "PHOENIX",
@@ -87,7 +87,7 @@
  "sources": [
   {
    "name": "Arizona Parenting",
-   "events": 8
+   "events": 9
   },
   {
    "name": "azmatsuri.org",
@@ -115,7 +115,7 @@
   },
   {
    "name": "Discover Gilbert",
-   "events": 2
+   "events": 1
   },
   {
    "name": "Musical Instrument Museum",
@@ -127,7 +127,7 @@
   },
   {
    "name": "Town of Carefree",
-   "events": 14
+   "events": 13
   },
   {
    "name": "Willo Historic District",
@@ -170,16 +170,16 @@
    "keptSince": "2026-12-30T18:34:16Z"
   },
   {
-   "id": "b53c202667",
+   "id": "a06bf60372",
    "series": "0cdcd4f74b",
    "title": "2026 Guide to AZ Holiday Happenings",
-   "start": "2026-12-30",
+   "start": "2026-12-31",
    "end": "2027-01-03",
-   "dates": "Dec 30–Jan 3",
+   "dates": "Dec 31–Jan 3",
    "category": "SEASONAL",
    "summary": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.",
    "description": "Your 2026 Guide to Holiday Events\n\nArizona is full of holiday cheer this time of year. Join these local events for a fun-filled holiday season!\n\nView the entire guide here: azparenting.com/2026-holiday-events/\n\nEvents are subject to change, and some sell out, so we encourage you to check event websites before planning your visit.",
-   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-30/",
+   "url": "https://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-31/",
    "image": "https://azparenting.com/wp-content/uploads/2025/11/AZP_Slider_5-2-1.jpg",
    "imageCredit": "Arizona Parenting",
    "sources": [
@@ -187,21 +187,21 @@
    ],
    "calendar": {
     "allDay": true,
-    "start": "2026-12-30",
+    "start": "2026-12-31",
     "end": "2027-01-04",
-    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-30/"
+    "notes": "Your 2026 Guide to Holiday Events Arizona is full of holiday cheer this time of year.\n\nhttps://azparenting.com/event/2026-guide-to-az-holiday-happenings/2026-12-31/"
    },
-   "firstSeen": "2027-01-01T18:55:51Z"
+   "firstSeen": "2027-01-02T17:28:20Z"
   },
   {
    "id": "0b1f752cbd",
    "series": "99534e90cf",
    "title": "Las Noches de las Luminarias",
-   "start": "2026-12-30",
+   "start": "2026-12-31",
    "end": "2027-01-03",
    "startMinute": 1020,
    "endMinute": 1290,
-   "dates": "Dec 30–Jan 3",
+   "dates": "Dec 31–Jan 3",
    "time": "5–9:30 PM",
    "place": "Desert Botanical Garden, Phoenix",
    "placeLines": "Desert Botanical Garden, Phoenix\n1201 N. Galvin Parkway, Phoenix, AZ, 85008",
@@ -209,7 +209,7 @@
    "category": "SEASONAL",
    "summary": "Experience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…",
    "description": "Experience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias, radiant light displays, expanded live entertainment and performances and festive moments around every Garden corner.",
-   "url": "https://dbg.org/events/las-noches-de-las-luminarias/2026-12-30/",
+   "url": "https://dbg.org/events/las-noches-de-las-luminarias/2026-12-31/",
    "image": "https://dbg.org/wp-content/uploads/2026/08/Lumi-1.jpg",
    "imageCredit": "Desert Botanical Garden",
    "sources": [
@@ -218,105 +218,13 @@
    "map": "Desert Botanical Garden, 1201 N. Galvin Parkway, Phoenix, AZ, 85008",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-30",
+    "start": "2026-12-31",
     "end": "2027-01-04",
-    "notes": "Hours: 5–9:30 PM\n\nExperience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…\n\nhttps://dbg.org/events/las-noches-de-las-luminarias/2026-12-30/"
+    "notes": "Hours: 5–9:30 PM\n\nExperience more nights, more music and more twinkle as the Garden transforms into a dazzling holiday escape filled with thousands of glowing luminarias,…\n\nhttps://dbg.org/events/las-noches-de-las-luminarias/2026-12-31/"
    },
    "firstSeen": "2026-10-23T15:47:42Z",
-   "revision": 4,
-   "changed": "2027-01-01T18:55:51Z"
-  },
-  {
-   "id": "174c3a494a",
-   "series": "2b89e34a34",
-   "title": "Carefree Friday Farmers Market",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "startMinute": 540,
-   "endMinute": 780,
-   "dates": "Fri, Jan 1",
-   "time": "9 AM–1 PM",
-   "place": "Carefree",
-   "placeLines": "101 Easy St, Carefree, AZ 85377, USA",
-   "region": "NORTH",
-   "category": "FARMERS",
-   "summary": "Join us every Friday from 9 a.m.",
-   "description": "Join us every Friday from 9 a.m. - 1 p.m. (October - May) in the Carefree Desert Gardens and Sanderson Lincoln Pavilion!\n\nMeet local vendors at our Carefree Town Center and explore a variety of fresh produce, delectable baked goods, handcrafted jewelry, unique home goods, and so much more.\n\nFrom your grocery essentials to several handmade accessories our Carefree Famers Market has it all!\n\nLearn More at https://www.instagram.com/carefreefarmersmarket?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw%3D%3D",
-   "url": "https://www.carefree.org/events",
-   "sources": [
-    "Town of Carefree"
-   ],
-   "map": "101 Easy St, Carefree, AZ 85377, USA",
-   "calendar": {
-    "allDay": false,
-    "start": "2027-01-01T16:00:00Z",
-    "end": "2027-01-01T20:00:00Z",
-    "notes": "Join us every Friday from 9 a.m.\n\nhttps://www.carefree.org/events"
-   },
-   "firstSeen": "2026-10-16T07:58:53Z"
-  },
-  {
-   "id": "f1c8409147",
-   "series": "6fa3c0b398",
-   "title": "Gilbert Art Walk – Heritage District",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "startMinute": 480,
-   "endMinute": 780,
-   "dates": "Sat, Jan 2",
-   "time": "8 AM–1 PM",
-   "place": "Gilbert Farmers Market",
-   "placeLines": "Gilbert Farmers Market",
-   "region": "EAST_VALLEY",
-   "category": "ARTS",
-   "cost": "Free",
-   "free": true,
-   "summary": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public.",
-   "description": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public. We have a large array of art mediums such as jewelry, painting, ceramic, woodworking, photography and much more!",
-   "url": "https://www.discovergilbert.com/events/gilbert-art-walk/",
-   "image": "https://www.discovergilbert.com/wp-content/uploads/2024/08/Gilbert-Art-Walk.jpg",
-   "imageCredit": "Discover Gilbert",
-   "sources": [
-    "Discover Gilbert"
-   ],
-   "map": "Gilbert Farmers Market, AZ",
-   "calendar": {
-    "allDay": false,
-    "start": "2027-01-02T15:00:00Z",
-    "end": "2027-01-02T20:00:00Z",
-    "notes": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public.\n\nhttps://www.discovergilbert.com/events/gilbert-art-walk/"
-   },
-   "firstSeen": "2026-12-23T17:59:14Z"
-  },
-  {
-   "id": "d43a1a18d8",
-   "series": "199b910d7b",
-   "title": "Heritage District Farmers Market",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "startMinute": 480,
-   "endMinute": 720,
-   "dates": "Sat, Jan 2",
-   "time": "8 AM–12 PM",
-   "place": "Heritage District (University Building)",
-   "placeLines": "Heritage District (University Building)",
-   "region": "EAST_VALLEY",
-   "category": "FARMERS",
-   "summary": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.",
-   "url": "https://www.discovergilbert.com/events/heritage-district-farmers-market/",
-   "image": "https://www.discovergilbert.com/wp-content/uploads/2025/10/2026-5-Discover-Gilbert-Heritage-District-03759-scaled.jpg",
-   "imageCredit": "Discover Gilbert",
-   "sources": [
-    "Discover Gilbert"
-   ],
-   "map": "Heritage District (University Building), AZ",
-   "calendar": {
-    "allDay": false,
-    "start": "2027-01-02T15:00:00Z",
-    "end": "2027-01-02T19:00:00Z",
-    "notes": "Downtown Gilbert farmers' market featuring Arizona growers, local vendors, and food trucks on Saturdays in the Heritage District.\n\nhttps://www.discovergilbert.com/events/heritage-district-farmers-market/"
-   },
-   "firstSeen": "2026-12-10T01:35:26Z"
+   "revision": 5,
+   "changed": "2027-01-02T17:28:20Z"
   },
   {
    "id": "6a9f6e3439",
@@ -380,39 +288,6 @@
     "notes": "Bring the whole family to West Valley Monthly Movies in the Park!\n\nhttps://azparenting.com/event/free-movie-in-the-park-food-trucks-more-3/"
    },
    "firstSeen": "2026-12-31T18:53:59Z"
-  },
-  {
-   "id": "0d1d13e479",
-   "series": "2f35094f64",
-   "title": "Concert in the Park - Exit 40",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "startMinute": 1050,
-   "endMinute": 1140,
-   "dates": "Sat, Jan 2",
-   "time": "5:30–7 PM",
-   "place": "Flatiron Community Park, Apache Junction",
-   "placeLines": "Flatiron Community Park, Apache Junction",
-   "region": "EAST_VALLEY",
-   "category": "OUTDOOR",
-   "cost": "Free",
-   "free": true,
-   "summary": "Bring your blanket or lawn chair and enjoy a nice evening outside listening to some great music from a local band!",
-   "description": "Bring your blanket or lawn chair and enjoy a nice evening outside listening to some great music from a local band! The Spring Series of Concerts in The Park is providing you with live entertainment. Exit 40 will be taking the stage at 5:30pm and playing until 7:00pm! Concerts in The Park are free to attend and will be held at Flatiron Park located at 100 N Apache Trail, Apache Junction, AZ 85119, unless noted otherwise.\n\nFor more information on this program or other programs and services, please contact the Parks and Recreation Department at 480-474-5240 or visit our website at www.apachejunctionaz/parks. https://www.apachejunctionaz.gov/calendar.aspx?EID=2594",
-   "url": "https://www.apachejunctionaz.gov/calendar.aspx?EID=2594",
-   "sources": [
-    "City of Apache Junction"
-   ],
-   "map": "Flatiron Community Park, Flatiron Community Park - 100 N Apache Trail Apache Junction AZ 85119",
-   "calendar": {
-    "allDay": false,
-    "start": "2027-01-03T00:30:00Z",
-    "end": "2027-01-03T02:00:00Z",
-    "notes": "Bring your blanket or lawn chair and enjoy a nice evening outside listening to some great music from a local band!\n\nhttps://www.apachejunctionaz.gov/calendar.aspx?EID=2594"
-   },
-   "firstSeen": "2026-10-16T07:58:53Z",
-   "revision": 2,
-   "changed": "2026-11-26T20:17:42Z"
   },
   {
    "id": "0680221629",
@@ -693,6 +568,39 @@
    "firstSeen": "2026-10-23T15:47:42Z",
    "revision": 1,
    "changed": "2026-12-16T05:06:06Z"
+  },
+  {
+   "id": "1da04b8f96",
+   "series": "6fa3c0b398",
+   "title": "Gilbert Art Walk – Heritage District",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "startMinute": 480,
+   "endMinute": 780,
+   "dates": "Sat, Jan 16",
+   "time": "8 AM–1 PM",
+   "place": "Gilbert Farmers Market",
+   "placeLines": "Gilbert Farmers Market",
+   "region": "EAST_VALLEY",
+   "category": "ARTS",
+   "cost": "Free",
+   "free": true,
+   "summary": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public.",
+   "description": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public. We have a large array of art mediums such as jewelry, painting, ceramic, woodworking, photography and much more!",
+   "url": "https://www.discovergilbert.com/events/gilbert-art-walk/",
+   "image": "https://www.discovergilbert.com/wp-content/uploads/2024/08/Gilbert-Art-Walk.jpg",
+   "imageCredit": "Discover Gilbert",
+   "sources": [
+    "Discover Gilbert"
+   ],
+   "map": "Gilbert Farmers Market, AZ",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-16T15:00:00Z",
+    "end": "2027-01-16T20:00:00Z",
+    "notes": "The Gilbert Art Walk is a family friendly, pet friendly, art show with live music that is free to the public.\n\nhttps://www.discovergilbert.com/events/gilbert-art-walk/"
+   },
+   "firstSeen": "2027-01-02T17:28:20Z"
   },
   {
    "id": "ebd48f0d35",
@@ -1651,6 +1559,63 @@
     "notes": "Join us every Friday from 9 a.m.\n\nhttps://www.carefree.org/events"
    },
    "firstSeen": "2027-01-01T18:55:51Z"
+  },
+  {
+   "id": "04bfa80df5",
+   "series": "f22169c998",
+   "title": "Easter Egg Hunt",
+   "start": "2027-03-27",
+   "end": "2027-03-27",
+   "dates": "Sat, Mar 27",
+   "place": "Apache Junction",
+   "placeLines": "Apache Junction",
+   "region": "EAST_VALLEY",
+   "category": "SEASONAL",
+   "kids": true,
+   "summary": "https://www.apachejunctionaz.gov/calendar.aspx?EID=2584",
+   "url": "https://www.apachejunctionaz.gov/calendar.aspx?EID=2584",
+   "sources": [
+    "City of Apache Junction"
+   ],
+   "map": "Apache Junction",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-03-27",
+    "end": "2027-03-28",
+    "notes": "https://www.apachejunctionaz.gov/calendar.aspx?EID=2584\n\nhttps://www.apachejunctionaz.gov/calendar.aspx?EID=2584"
+   },
+   "firstSeen": "2027-01-02T17:28:20Z"
+  },
+  {
+   "id": "67c8407e4b",
+   "series": "a83bec171a",
+   "title": "3rd Annual Doggie Street Festival & Adopt-A-Thon Scottsdale",
+   "start": "2027-03-27",
+   "end": "2027-03-27",
+   "startMinute": 600,
+   "endMinute": 900,
+   "dates": "Sat, Mar 27",
+   "time": "10 AM–3 PM",
+   "place": "CHAPARRAL PLAZA, Scottsdale",
+   "placeLines": "CHAPARRAL PLAZA, Scottsdale\n7908 E. Chaparral Rd., Scottsdale, 85250",
+   "region": "NORTH",
+   "category": "COMMUNITY",
+   "summary": "You are warmly invited to a fur-tastic event celebrating beloved companion animals at this exciting public service bark haven.",
+   "description": "You are warmly invited to a fur-tastic event celebrating beloved companion animals at this exciting public service bark haven. Being brought together are paw some pet professionals, vets, trainers, sitters, groomers, walkers, a dazzling selection of critter comforts, leashes, paw covers, bandanas, chew toys, organic treats and kibble, delish festival food, tuneful music, and—of course—plenty of wagging tails and belly rubs! 🐕",
+   "url": "https://azparenting.com/event/3rd-annual-doggie-street-festival-adopt-a-thon-scottsdale/",
+   "image": "https://azparenting.com/wp-content/uploads/2026/12/doggie.jpg",
+   "imageCredit": "Arizona Parenting",
+   "sources": [
+    "Arizona Parenting"
+   ],
+   "map": "CHAPARRAL PLAZA, 7908 E. Chaparral Rd., Scottsdale, 85250",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-03-27T17:00:00Z",
+    "end": "2027-03-27T22:00:00Z",
+    "notes": "You are warmly invited to a fur-tastic event celebrating beloved companion animals at this exciting public service bark haven.\n\nhttps://azparenting.com/event/3rd-annual-doggie-street-festival-adopt-a-thon-scottsdale/"
+   },
+   "firstSeen": "2027-01-02T17:28:20Z"
   }
  ],
  "gemini": {

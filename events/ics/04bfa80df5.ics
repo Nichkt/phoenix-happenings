@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Phoenix Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:04bfa80df5-phoenix-happenings@nichkt.github.io
+DTSTAMP:20270102T172820Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+TRANSP:TRANSPARENT
+SUMMARY:Easter Egg Hunt
+LOCATION:Apache Junction
+DESCRIPTION:https://www.apachejunctionaz.gov/calendar.aspx?EID=2584\n\nhttp
+ s://www.apachejunctionaz.gov/calendar.aspx?EID=2584
+URL:https://www.apachejunctionaz.gov/calendar.aspx?EID=2584
+END:VEVENT
+END:VCALENDAR

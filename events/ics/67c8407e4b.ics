@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Phoenix Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:67c8407e4b-phoenix-happenings@nichkt.github.io
+DTSTAMP:20270102T172820Z
+SEQUENCE:0
+DTSTART:20270327T170000Z
+DTEND:20270327T220000Z
+SUMMARY:3rd Annual Doggie Street Festival & Adopt-A-Thon Scottsdale
+LOCATION:CHAPARRAL PLAZA\, 7908 E. Chaparral Rd.\, Scottsdale\, 85250
+DESCRIPTION:You are warmly invited to a fur-tastic event celebrating belove
+ d companion animals at this exciting public service bark haven.\n\nhttps:/
+ /azparenting.com/event/3rd-annual-doggie-street-festival-adopt-a-thon-scot
+ tsdale/
+URL:https://azparenting.com/event/3rd-annual-doggie-street-festival-adopt-a
+ -thon-scottsdale/
+END:VEVENT
+END:VCALENDAR
